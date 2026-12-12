@@ -1,4 +1,4 @@
-notebook,governing_entry,entry_written_utc,what_it_ran,kaggle_version_date,kaggle_version_link
+notebook,governing_entry,entry_written_utc,what_it_ran,kaggle_version_date_local_UTC+6,kaggle_version_link
 "EDA Parts 1, 2, 2b and split",before any entry,--,"Data cleaning, duplicate groups and split (no model results)","December 5, 2026 at 4:23 PM",Version-4
 Step 1,Pre-registration (original),2026-12-05T13:27:59+00:00,"Stage 1: resolution, frequency, leave-one-background-out","December 5, 2026 at 7:27 PM",Version-1
 Step 1b,A1,2026-12-05T16:36:45+00:00,Stage 1: background swap rebuilt without inpainting,"December 5, 2026 at 10:36 PM",Version-2
