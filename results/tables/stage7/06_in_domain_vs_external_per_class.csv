@@ -1,0 +1,25 @@
+model,class,F1_in_domain_test,F1_external,drop
+LeafFocusNet,algal_spot,92.3,27.1,65.2
+LeafFocusNet,brown_blight,98.4,36.1,62.3
+LeafFocusNet,gray_blight,95.4,35.4,60.0
+LeafFocusNet,healthy,97.7,65.6,32.1
+MobileNetV3-S + BroadRand,algal_spot,91.7,19.5,72.2
+MobileNetV3-S + BroadRand,brown_blight,97.8,6.2,91.6
+MobileNetV3-S + BroadRand,gray_blight,94.4,35.4,59.0
+MobileNetV3-S + BroadRand,healthy,98.2,60.7,37.5
+LabCrop + MobileNetV3-L,algal_spot,94.9,36.8,58.1
+LabCrop + MobileNetV3-L,brown_blight,97.9,42.2,55.7
+LabCrop + MobileNetV3-L,gray_blight,97.3,32.9,64.4
+LabCrop + MobileNetV3-L,healthy,98.3,60.5,37.8
+LabCrop + MobileNetV3-S,algal_spot,92.8,28.7,64.1
+LabCrop + MobileNetV3-S,brown_blight,97.4,31.0,66.4
+LabCrop + MobileNetV3-S,gray_blight,96.0,35.2,60.8
+LabCrop + MobileNetV3-S,healthy,97.4,66.5,30.9
+m-EfficientNetB0-ECA (Lien & Lai),algal_spot,95.1,12.8,82.4
+m-EfficientNetB0-ECA (Lien & Lai),brown_blight,98.9,22.8,76.0
+m-EfficientNetB0-ECA (Lien & Lai),gray_blight,98.3,35.6,62.7
+m-EfficientNetB0-ECA (Lien & Lai),healthy,98.5,53.3,45.3
+MobileNetV3-L,algal_spot,96.8,23.4,73.4
+MobileNetV3-L,brown_blight,98.3,25.1,73.2
+MobileNetV3-L,gray_blight,98.6,36.0,62.7
+MobileNetV3-L,healthy,99.2,59.0,40.3

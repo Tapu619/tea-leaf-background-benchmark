@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, data split or results, please cite the software below and both datasets."
+title: "Randomise or isolate? Background robustness and cross-dataset failure in lightweight tea leaf disease recognition: code, data split and pre-registration record"
+type: software
+authors:
+  - given-names: "Md Zahedul Islam"
+    family-names: "Tapu"
+  - given-names: "Md. Abrar"
+    family-names: "Labib"
+  - given-names: "Md. Tanzidul Islam"
+    family-names: "Tanzid"
+  - given-names: "Tanvir"
+    family-names: "Ahmed"
+  - given-names: "Rifath"
+    family-names: "Mahmud"
+  - given-names: "Syeda Anika"
+    family-names: "Tasnim"
+repository-code: "https://github.com/tapu619/tea-leaf-background-benchmark"
+license: MIT
+version: "1.0.0"
+keywords:
+  - tea leaf disease
+  - shortcut learning
+  - background bias
+  - domain shift
+  - data leakage
+  - pre-registration
+# After the Zenodo release, add these two lines (Zenodo shows the DOI):
+# doi: "10.5281/zenodo.XXXXXXX"
+# date-released: "YYYY-MM-DD"
+# Optional: add "orcid: https://orcid.org/XXXX-XXXX-XXXX-XXXX" under any author.

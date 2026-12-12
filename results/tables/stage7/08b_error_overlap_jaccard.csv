@@ -1,0 +1,7 @@
+,LeafFocusNet,MobileNetV3-S + BroadRand,LabCrop + MobileNetV3-L,LabCrop + MobileNetV3-S,m-EfficientNetB0-ECA (Lien & Lai),MobileNetV3-L
+LeafFocusNet,1.0,0.75,0.64,0.65,0.75,0.71
+MobileNetV3-S + BroadRand,0.75,1.0,0.62,0.65,0.77,0.8
+LabCrop + MobileNetV3-L,0.64,0.62,1.0,0.71,0.67,0.66
+LabCrop + MobileNetV3-S,0.65,0.65,0.71,1.0,0.64,0.61
+m-EfficientNetB0-ECA (Lien & Lai),0.75,0.77,0.67,0.64,1.0,0.81
+MobileNetV3-L,0.71,0.8,0.66,0.61,0.81,1.0

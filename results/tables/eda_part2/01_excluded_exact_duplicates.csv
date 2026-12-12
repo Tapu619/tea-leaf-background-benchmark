@@ -1,0 +1,52 @@
+dataset,class_raw,filename,exclude_reason,md5_file
+external,Tea Healthy,Healthy (40).png,exact_duplicate_conflicting_labels,6c05aca47c612ad168ff448c4fbf08c2
+external,Tea Red Spot,Red Spot (35).png,exact_duplicate_conflicting_labels,6c05aca47c612ad168ff448c4fbf08c2
+external,Tea Algal Spot,Algal Spot (35).png,exact_duplicate_copy,0a359a22554e2ada5a8b9d48fb73cf1b
+external,Tea Algal Spot,Algal Spot (38).png,exact_duplicate_copy,0a97648a1f228212260c459d284f2deb
+external,Tea Algal Spot,Algal Spot (60).png,exact_duplicate_copy,0c76231e148126d4523039c58e466d44
+external,Tea Algal Spot,Algal Spot (73).png,exact_duplicate_copy,1fcccabf1fe744e21bf484437793c97d
+external,Tea Algal Spot,Algal Spot (75).png,exact_duplicate_copy,2357957cc5752b4e1dec810cf0178c08
+external,Tea Algal Spot,Algal Spot (40).png,exact_duplicate_copy,2a6a147924a80dae6c9df7346ce9bdca
+primary,Gray Blight,Gray Blight 296.jpg,exact_duplicate_copy,2c84c115273c9217fe1b940a2d42c638
+external,Tea Algal Spot,Algal Spot (78).png,exact_duplicate_copy,2dab7ec21d2ff9af0eb872eee8f89ab6
+external,Tea Algal Spot,Algal Spot (54).png,exact_duplicate_copy,3ae42ddf2a586efca7188b4007bea40c
+external,Tea Algal Spot,Algal Spot (62).png,exact_duplicate_copy,44788ab891872b8d1fea15e096eba5b5
+external,Tea Algal Spot,Algal Spot (50).png,exact_duplicate_copy,45f9a5874764e8c7773e0d7618eba5d6
+external,Tea Algal Spot,Algal Spot (76).png,exact_duplicate_copy,46f4ccc689407e78218998cb0eb569f5
+external,Tea Algal Spot,Algal Spot (89).png,exact_duplicate_copy,4b472c1efe15b767426f3548b978e501
+external,Tea Algal Spot,Algal Spot (91).png,exact_duplicate_copy,4dd6cc57cf9e9697695d1d063f83154e
+external,Tea Algal Spot,Algal Spot (63).png,exact_duplicate_copy,517d539cdb46206f0f7bf724fe0659e9
+external,Tea Algal Spot,Algal Spot (7).png,exact_duplicate_copy,5c224a26b2bf1f3f8b46d89faad430bd
+external,Tea Algal Spot,Algal Spot (8).png,exact_duplicate_copy,5c224a26b2bf1f3f8b46d89faad430bd
+external,Tea Algal Spot,Algal Spot (9).png,exact_duplicate_copy,5c224a26b2bf1f3f8b46d89faad430bd
+external,Tea Algal Spot,Algal Spot (82).png,exact_duplicate_copy,62deeade8682768297835c25d160706b
+external,Tea Algal Spot,Algal Spot (5).png,exact_duplicate_copy,67778a74b5effb9eb9f9c3f22cd756c9
+external,Tea Algal Spot,Algal Spot (67).png,exact_duplicate_copy,685fee4656b6596aba53dcfbed461c7a
+external,Tea Algal Spot,Algal Spot (42).png,exact_duplicate_copy,76799d00d7325b082f389b9759fb96dc
+external,Tea Algal Spot,Algal Spot (86).png,exact_duplicate_copy,77dc6277800f9058606ae531f70a278e
+external,Tea Grey Blight,Grey Blight (46).png,exact_duplicate_copy,7b4cd5e012112cd02392b64cce900da8
+external,Tea Algal Spot,Algal Spot (77).png,exact_duplicate_copy,934095859047b5e19e64c73857a3248b
+primary,Red Spider,Red Spider 1027.jpg,exact_duplicate_copy,9385df595f72b80fc2273746a074eeff
+external,Tea Algal Spot,Algal Spot (47).png,exact_duplicate_copy,96430ad299ad7ab66ee5793e2ca08429
+external,Tea Algal Spot,Algal Spot (72).png,exact_duplicate_copy,9a66523820b7f9a41f7be13653577d26
+external,Tea Algal Spot,Algal Spot (97).png,exact_duplicate_copy,9ab0add2b04e89b146b15082aee4b765
+external,Tea Algal Spot,Algal Spot (93).png,exact_duplicate_copy,a922c8ab855394edee3580ad63a3f896
+external,Tea Algal Spot,Algal Spot (61).png,exact_duplicate_copy,ac6672ae9d09772a621e734d03326c49
+external,Tea Algal Spot,Algal Spot (80).png,exact_duplicate_copy,adbdca73e14853e184510ecc4b2cae80
+external,Tea Algal Spot,Algal Spot (74).png,exact_duplicate_copy,b00993afd0edefb855a9c27a8266e3b7
+external,Tea Algal Spot,Algal Spot (46).png,exact_duplicate_copy,b1016d4d0b99d4c3443334a6d9294cde
+external,Tea Algal Spot,Algal Spot (64).png,exact_duplicate_copy,b1d60754fc36ad09e0c0490445380918
+external,Tea Algal Spot,Algal Spot (32).png,exact_duplicate_copy,bb8343299a97345f8d470994e195f87f
+external,Tea Algal Spot,Algal Spot (68).png,exact_duplicate_copy,c70c03ea4fa4ba96f01383730f88b97c
+external,Tea Algal Spot,Algal Spot (44).png,exact_duplicate_copy,c78e17fc1641317d4447a988274f7063
+external,Tea Algal Spot,Algal Spot (36).png,exact_duplicate_copy,c80f82db54fcb198cbb4cd6726aac4d5
+external,Tea Algal Spot,Algal Spot (52).png,exact_duplicate_copy,d3c38a3eac242f4481b560912e013aca
+external,Tea Algal Spot,Algal Spot (34).png,exact_duplicate_copy,da80520a948aef7f8d543bb0daad5e50
+external,Tea Algal Spot,Algal Spot (3).png,exact_duplicate_copy,df94b566923fc1c1096f8b01f4c49568
+external,Tea Algal Spot,Algal Spot (33).png,exact_duplicate_copy,e22c0c41aeb7b44fe70507e7fd1f6b99
+external,Tea Algal Spot,Algal Spot (99).png,exact_duplicate_copy,e8b6d67506d4775b095c9f759a85645c
+external,Tea Algal Spot,Algal Spot (43).png,exact_duplicate_copy,f45f3ab89717a9a5416175450d23637c
+external,Tea Algal Spot,Algal Spot (84).png,exact_duplicate_copy,f9bc2ff83a6e58ce322016da6a6fefc8
+external,Tea Algal Spot,Algal Spot (66).png,exact_duplicate_copy,fb13b020ffb8bae2b9bb7859affeef9a
+external,Tea Algal Spot,Algal Spot (49).png,exact_duplicate_copy,fe68a7992a3fc5d3b04b804c5883d566
+external,Tea Algal Spot,Algal Spot (95).png,exact_duplicate_copy,fe85b44519b88e896fe20e02a47203d1

@@ -1,0 +1,17 @@
+locator,surface,mean_IoU,median_IoU,IoU_below_0_5_pct,empty_pct,leaf_share_of_box,leaf_inside_box,LFN_accuracy
+loc32 (LeafFocusNet),clean,0.906,0.918,0.0,0.0,0.631,0.987,97.0
+loc32 (LeafFocusNet),bright,0.927,0.933,0.0,0.0,0.628,0.99,97.1
+loc32 (LeafFocusNet),black,0.925,0.931,0.0,0.0,0.628,0.99,97.1
+loc32 (LeafFocusNet),HS1_dtd,0.393,0.294,69.707,0.0,0.272,0.982,54.3
+loc32 (LeafFocusNet),HS2_dtd_tight,0.376,0.287,70.453,0.0,0.289,0.966,48.1
+loc32 (LeafFocusNet),HS3_stripes,0.348,0.229,75.1,0.0,0.265,0.984,64.5
+loc32 (LeafFocusNet),HS4_checker,0.384,0.314,70.052,0.0,0.336,0.985,67.7
+loc32 (LeafFocusNet),HS5_noise,0.207,0.167,93.976,0.0,0.174,0.988,44.9
+norand (Ab3),clean,0.915,0.925,0.0,0.0,0.631,0.988,
+norand (Ab3),bright,0.697,0.739,9.811,0.0,0.506,0.985,
+norand (Ab3),black,0.901,0.914,0.0,0.0,0.613,0.987,
+norand (Ab3),HS1_dtd,0.342,0.238,73.896,0.0,0.249,0.979,
+norand (Ab3),HS2_dtd_tight,0.338,0.238,74.355,0.0,0.262,0.97,
+norand (Ab3),HS3_stripes,0.276,0.142,80.379,0.0,0.224,0.988,
+norand (Ab3),HS4_checker,0.264,0.15,82.96,0.0,0.225,0.987,
+norand (Ab3),HS5_noise,0.219,0.161,91.107,0.0,0.184,0.986,

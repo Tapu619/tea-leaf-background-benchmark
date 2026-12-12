@@ -1,0 +1,13 @@
+dataset,label,n_raw,n_after_dedup,n_removed,used_in_external_test
+external,algal_spot,198,152,46,152
+external,brown_blight,192,192,0,192
+external,gray_blight,186,185,1,185
+external,healthy,200,199,1,199
+external,red_spot,191,190,1,0
+primary,algal_spot,1799,1799,0,0
+primary,brown_blight,1957,1957,0,0
+primary,gray_blight,1949,1948,1,0
+primary,healthy,1782,1782,0,0
+primary,helopeltis,1879,1879,0,0
+primary,red_rust,2131,2131,0,0
+primary,red_spider,1588,1587,1,0

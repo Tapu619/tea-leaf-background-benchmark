@@ -1,0 +1,7 @@
+stage,n
+val images,1951
+failed mask QC,136
+passed mask QC but no own leaf-free square,3
+own square contained leaf-like pixels,69
+no clean donor found,0
+USED in OOD1 v2 + control,1743

@@ -1,0 +1,9 @@
+label,dataset,brightness,contrast,sharpness,mean_r,mean_g,mean_b,megapixels
+algal_spot,external,82.659,34.252,136.021,83.723,83.779,74.624,12.0
+algal_spot,primary,100.525,34.123,670.53,95.62,102.269,98.167,1.049
+brown_blight,external,174.009,44.198,133.781,176.88,173.941,167.102,12.0
+brown_blight,primary,103.727,32.513,626.154,103.952,104.41,99.977,1.049
+gray_blight,external,165.31,43.593,118.216,167.469,165.68,158.472,12.0
+gray_blight,primary,43.936,27.961,224.07,44.758,44.308,38.1,1.049
+healthy,external,172.324,46.334,106.69,173.264,173.35,163.398,12.0
+healthy,primary,61.13,39.923,382.529,58.405,63.786,57.808,1.049

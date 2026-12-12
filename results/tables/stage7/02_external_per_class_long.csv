@@ -1,0 +1,73 @@
+model,subset,class,recall,precision,F1,n_true
+LeafFocusNet,all,algal_spot,21.5,36.8,27.1,152
+LeafFocusNet,all,brown_blight,24.5,68.4,36.1,192
+LeafFocusNet,all,gray_blight,45.6,29.0,35.4,185
+LeafFocusNet,all,healthy,78.9,56.1,65.6,199
+LeafFocusNet,white paper,algal_spot,26.9,35.4,30.6,99
+LeafFocusNet,white paper,brown_blight,21.1,68.4,32.2,144
+LeafFocusNet,white paper,gray_blight,36.1,28.3,31.7,133
+LeafFocusNet,white paper,healthy,83.6,53.2,65.0,152
+LeafFocusNet,background removed,algal_spot,11.3,45.0,18.1,53
+LeafFocusNet,background removed,brown_blight,34.7,68.5,46.1,48
+LeafFocusNet,background removed,gray_blight,69.9,29.9,41.9,52
+LeafFocusNet,background removed,healthy,63.8,73.2,68.2,47
+MobileNetV3-S + BroadRand,all,algal_spot,12.5,44.2,19.5,152
+MobileNetV3-S + BroadRand,all,brown_blight,3.3,48.7,6.2,192
+MobileNetV3-S + BroadRand,all,gray_blight,51.5,26.9,35.4,185
+MobileNetV3-S + BroadRand,all,healthy,78.9,49.4,60.7,199
+MobileNetV3-S + BroadRand,white paper,algal_spot,19.2,48.7,27.5,99
+MobileNetV3-S + BroadRand,white paper,brown_blight,3.2,53.8,6.1,144
+MobileNetV3-S + BroadRand,white paper,gray_blight,40.1,27.0,32.3,133
+MobileNetV3-S + BroadRand,white paper,healthy,85.1,45.8,59.5,152
+MobileNetV3-S + BroadRand,background removed,algal_spot,0.0,0.0,0.0,53
+MobileNetV3-S + BroadRand,background removed,brown_blight,3.5,38.5,6.4,48
+MobileNetV3-S + BroadRand,background removed,gray_blight,80.8,26.9,40.3,52
+MobileNetV3-S + BroadRand,background removed,healthy,58.9,78.3,67.2,47
+LabCrop + MobileNetV3-L,all,algal_spot,30.3,46.9,36.8,152
+LabCrop + MobileNetV3-L,all,brown_blight,31.4,64.4,42.2,192
+LabCrop + MobileNetV3-L,all,gray_blight,33.7,32.1,32.9,185
+LabCrop + MobileNetV3-L,all,healthy,82.2,47.9,60.5,199
+LabCrop + MobileNetV3-L,white paper,algal_spot,19.9,33.3,24.9,99
+LabCrop + MobileNetV3-L,white paper,brown_blight,30.1,66.7,41.5,144
+LabCrop + MobileNetV3-L,white paper,gray_blight,27.3,32.3,29.6,133
+LabCrop + MobileNetV3-L,white paper,healthy,87.1,45.4,59.7,152
+LabCrop + MobileNetV3-L,background removed,algal_spot,49.7,67.5,57.2,53
+LabCrop + MobileNetV3-L,background removed,brown_blight,35.4,59.3,44.3,48
+LabCrop + MobileNetV3-L,background removed,gray_blight,50.0,31.7,38.8,52
+LabCrop + MobileNetV3-L,background removed,healthy,66.7,62.3,64.4,47
+LabCrop + MobileNetV3-S,all,algal_spot,23.2,37.5,28.7,152
+LabCrop + MobileNetV3-S,all,brown_blight,21.7,54.3,31.0,192
+LabCrop + MobileNetV3-S,all,gray_blight,46.8,28.2,35.2,185
+LabCrop + MobileNetV3-S,all,healthy,75.0,59.7,66.5,199
+LabCrop + MobileNetV3-S,white paper,algal_spot,19.9,32.1,24.5,99
+LabCrop + MobileNetV3-S,white paper,brown_blight,16.2,59.8,25.5,144
+LabCrop + MobileNetV3-S,white paper,gray_blight,47.6,28.7,35.8,133
+LabCrop + MobileNetV3-S,white paper,healthy,79.2,58.1,67.0,152
+LabCrop + MobileNetV3-S,background removed,algal_spot,29.6,47.5,36.4,53
+LabCrop + MobileNetV3-S,background removed,brown_blight,38.2,48.7,42.8,48
+LabCrop + MobileNetV3-S,background removed,gray_blight,44.9,27.0,33.7,52
+LabCrop + MobileNetV3-S,background removed,healthy,61.7,67.4,64.4,47
+m-EfficientNetB0-ECA (Lien & Lai),all,algal_spot,7.5,44.2,12.8,152
+m-EfficientNetB0-ECA (Lien & Lai),all,brown_blight,13.4,77.8,22.8,192
+m-EfficientNetB0-ECA (Lien & Lai),all,gray_blight,45.8,29.2,35.6,185
+m-EfficientNetB0-ECA (Lien & Lai),all,healthy,77.4,40.6,53.3,199
+m-EfficientNetB0-ECA (Lien & Lai),white paper,algal_spot,10.1,42.9,16.3,99
+m-EfficientNetB0-ECA (Lien & Lai),white paper,brown_blight,10.4,78.9,18.4,144
+m-EfficientNetB0-ECA (Lien & Lai),white paper,gray_blight,33.3,30.6,31.9,133
+m-EfficientNetB0-ECA (Lien & Lai),white paper,healthy,84.4,37.7,52.1,152
+m-EfficientNetB0-ECA (Lien & Lai),background removed,algal_spot,2.5,57.1,4.8,53
+m-EfficientNetB0-ECA (Lien & Lai),background removed,brown_blight,22.2,76.2,34.4,48
+m-EfficientNetB0-ECA (Lien & Lai),background removed,gray_blight,77.6,27.8,40.9,52
+m-EfficientNetB0-ECA (Lien & Lai),background removed,healthy,54.6,66.4,59.9,47
+MobileNetV3-L,all,algal_spot,18.4,32.2,23.4,152
+MobileNetV3-L,all,brown_blight,15.1,74.4,25.1,192
+MobileNetV3-L,all,gray_blight,47.0,29.1,36.0,185
+MobileNetV3-L,all,healthy,74.4,48.8,59.0,199
+MobileNetV3-L,white paper,algal_spot,28.3,33.7,30.8,99
+MobileNetV3-L,white paper,brown_blight,16.7,72.7,27.1,144
+MobileNetV3-L,white paper,gray_blight,33.8,31.9,32.8,133
+MobileNetV3-L,white paper,healthy,81.6,45.8,58.6,152
+MobileNetV3-L,background removed,algal_spot,0.0,0.0,0.0,53
+MobileNetV3-L,background removed,brown_blight,10.4,83.3,18.5,48
+MobileNetV3-L,background removed,gray_blight,80.8,26.6,40.0,52
+MobileNetV3-L,background removed,healthy,51.1,75.0,60.8,47

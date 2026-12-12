@@ -1,0 +1,27 @@
+{
+  "held_out_sets": [
+    "HS1_dtd",
+    "HS2_dtd_tight",
+    "HS3_stripes",
+    "HS4_checker",
+    "HS5_noise"
+  ],
+  "n_images": 1743,
+  "dtd_textures": 5520,
+  "H9a_pilot (NOT the formal test)": {
+    "LFN_unseen_worst": 44.87,
+    "Ab1_unseen_worst": 53.71,
+    "difference": -7.85,
+    "CI95": [
+      -12.62,
+      -1.38
+    ],
+    "meets_+2.0": false,
+    "CI_excludes_0": false
+  },
+  "secondary_H3_H5_with_unseen_worst": {
+    "H3_unseen_worst>=ref_clean-2": false,
+    "H5_unseen_worst>=C_unseen_worst-1": false
+  },
+  "note": "seed 42 pilot; formal H9(a) on 3-seed means (Part 2b), H9(b) on the external white-paper subgroup (Notebook 4)"
+}

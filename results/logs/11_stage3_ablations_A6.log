@@ -1,0 +1,237 @@
+8.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s 3 0.00s - to python to disable frozen modules.
+8.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s 7 0.00s - to python to disable frozen modules.
+8.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.7s 9 Amendment A6 appended (UTC 2026-12-06T17:54:09+00:00)
+48.4s 10 device=cuda | train=9204 val=1951 | sw2 recipients=1743
+97.6s 11 mask_pass: train 91.7% | val 93.0% (failed-mask val subset: 136 images)
+198.4s 12 {'clean_all': 1951, 'control': 1743, 'swap2': 1743, 'bright': 1743, 'black': 1743, 'failed_mask': 136, 'bright_tight': 1743}
+198.6s 13 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+198.7s 14 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+198.8s 15 0%|          | 0.00/9.83M [00:00<?, ?B/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 187MB/s]
+198.9s 16 100%|██████████| 9.83M/9.83M [00:00<00:00, 187MB/s]
+198.9s 17 
+198.9s 18 
+200.9s 19 loaded /kaggle/input/notebooks/tishitapu/notebook-3-part-1/nb3a_checkpoints/locator_e30.pt
+462.3s 20 1024-px cache: 11155 images in 4.3 min
+943.4s 21 === Full: LeafFocusNet (A5 design) ===
+945.3s 22 loaded /kaggle/input/notebooks/tishitapu/notebook-3-part-1c/nb3c_checkpoints/lfn_cls_bgrand_e30_loc32.pt
+991.7s 23 {'clean_all_F1': np.float64(96.88), 'control_F1': np.float64(96.86), 'swap2_F1': np.float64(96.95), 'bright_F1': np.float64(96.9), 'black_F1': np.float64(96.95), 'failed_mask_F1': np.float64(95.92), 'bright_tight_F1': np.float64(93.69), 'worst_case_F1': np.float64(96.9), 'cpu_ms_total': 22.9, 'params_M': 1.743}
+991.7s 24 === Ab0: no locator, no randomisation ===
+1041.7s 25 [Ab0_cls_e30_seed42] epoch 1/30 loss 1.1798 (0.8 min)
+1087.8s 26 [Ab0_cls_e30_seed42] epoch 2/30 loss 0.6539 (1.6 min)
+1134.2s 27 [Ab0_cls_e30_seed42] epoch 3/30 loss 0.5959 (2.4 min)
+1181.4s 28 [Ab0_cls_e30_seed42] epoch 4/30 loss 0.5685 (3.2 min)
+1228.2s 29 [Ab0_cls_e30_seed42] epoch 5/30 loss 0.5425 (3.9 min)
+1275.0s 30 [Ab0_cls_e30_seed42] epoch 6/30 loss 0.5279 (4.7 min)
+1321.4s 31 [Ab0_cls_e30_seed42] epoch 7/30 loss 0.5225 (5.5 min)
+1367.6s 32 [Ab0_cls_e30_seed42] epoch 8/30 loss 0.5166 (6.3 min)
+1413.7s 33 [Ab0_cls_e30_seed42] epoch 9/30 loss 0.5064 (7.0 min)
+1460.1s 34 [Ab0_cls_e30_seed42] epoch 10/30 loss 0.5009 (7.8 min)
+1506.6s 35 [Ab0_cls_e30_seed42] epoch 11/30 loss 0.4910 (8.6 min)
+1553.4s 36 [Ab0_cls_e30_seed42] epoch 12/30 loss 0.4871 (9.4 min)
+1600.0s 37 [Ab0_cls_e30_seed42] epoch 13/30 loss 0.4811 (10.1 min)
+1646.0s 38 [Ab0_cls_e30_seed42] epoch 14/30 loss 0.4775 (10.9 min)
+1692.5s 39 [Ab0_cls_e30_seed42] epoch 15/30 loss 0.4749 (11.7 min)
+1738.6s 40 [Ab0_cls_e30_seed42] epoch 16/30 loss 0.4709 (12.4 min)
+1785.1s 41 [Ab0_cls_e30_seed42] epoch 17/30 loss 0.4721 (13.2 min)
+1831.9s 42 [Ab0_cls_e30_seed42] epoch 18/30 loss 0.4659 (14.0 min)
+1877.9s 43 [Ab0_cls_e30_seed42] epoch 19/30 loss 0.4644 (14.8 min)
+1924.0s 44 [Ab0_cls_e30_seed42] epoch 20/30 loss 0.4632 (15.5 min)
+1970.4s 45 [Ab0_cls_e30_seed42] epoch 21/30 loss 0.4621 (16.3 min)
+2017.3s 46 [Ab0_cls_e30_seed42] epoch 22/30 loss 0.4621 (17.1 min)
+2063.6s 47 [Ab0_cls_e30_seed42] epoch 23/30 loss 0.4592 (17.9 min)
+2110.4s 48 [Ab0_cls_e30_seed42] epoch 24/30 loss 0.4593 (18.6 min)
+2157.0s 49 [Ab0_cls_e30_seed42] epoch 25/30 loss 0.4576 (19.4 min)
+2203.8s 50 [Ab0_cls_e30_seed42] epoch 26/30 loss 0.4581 (20.2 min)
+2250.5s 51 [Ab0_cls_e30_seed42] epoch 27/30 loss 0.4579 (21.0 min)
+2297.2s 52 [Ab0_cls_e30_seed42] epoch 28/30 loss 0.4573 (21.8 min)
+2343.8s 53 [Ab0_cls_e30_seed42] epoch 29/30 loss 0.4578 (22.5 min)
+2390.2s 54 [Ab0_cls_e30_seed42] epoch 30/30 loss 0.4570 (23.3 min)
+2431.1s 55 {'clean_all_F1': np.float64(97.64), 'control_F1': np.float64(95.86), 'swap2_F1': np.float64(57.59), 'bright_F1': np.float64(69.94), 'black_F1': np.float64(46.29), 'failed_mask_F1': np.float64(97.15), 'bright_tight_F1': np.float64(66.1), 'worst_case_F1': np.float64(46.29), 'cpu_ms_total': 15.7, 'params_M': 1.525}
+2431.1s 56 === Ab1: no locator, classifier randomisation ===
+2434.1s 57 /tmp/ipykernel_23/3653708532.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2434.1s 58 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+2434.1s 59 
+2434.1s 60 /tmp/ipykernel_23/3653708532.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2434.1s 61 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+2516.8s 62 [Ab1_cls_e30_seed42] epoch 1/30 loss 1.4052 (1.4 min)
+2597.4s 63 [Ab1_cls_e30_seed42] epoch 2/30 loss 0.7995 (2.8 min)
+2679.6s 64 [Ab1_cls_e30_seed42] epoch 3/30 loss 0.7084 (4.1 min)
+2761.3s 65 [Ab1_cls_e30_seed42] epoch 4/30 loss 0.6709 (5.5 min)
+2844.4s 66 [Ab1_cls_e30_seed42] epoch 5/30 loss 0.6298 (6.9 min)
+2929.1s 67 [Ab1_cls_e30_seed42] epoch 6/30 loss 0.6154 (8.3 min)
+3012.8s 68 [Ab1_cls_e30_seed42] epoch 7/30 loss 0.6009 (9.7 min)
+3094.7s 69 [Ab1_cls_e30_seed42] epoch 8/30 loss 0.5902 (11.1 min)
+3177.4s 70 [Ab1_cls_e30_seed42] epoch 9/30 loss 0.5777 (12.4 min)
+3261.5s 71 [Ab1_cls_e30_seed42] epoch 10/30 loss 0.5702 (13.8 min)
+3344.6s 72 [Ab1_cls_e30_seed42] epoch 11/30 loss 0.5603 (15.2 min)
+3428.3s 73 [Ab1_cls_e30_seed42] epoch 12/30 loss 0.5512 (16.6 min)
+3510.6s 74 [Ab1_cls_e30_seed42] epoch 13/30 loss 0.5441 (18.0 min)
+3593.9s 75 [Ab1_cls_e30_seed42] epoch 14/30 loss 0.5337 (19.4 min)
+3674.6s 76 [Ab1_cls_e30_seed42] epoch 15/30 loss 0.5311 (20.7 min)
+3755.5s 77 [Ab1_cls_e30_seed42] epoch 16/30 loss 0.5238 (22.1 min)
+3837.0s 78 [Ab1_cls_e30_seed42] epoch 17/30 loss 0.5160 (23.4 min)
+3918.3s 79 [Ab1_cls_e30_seed42] epoch 18/30 loss 0.5094 (24.8 min)
+3999.5s 80 [Ab1_cls_e30_seed42] epoch 19/30 loss 0.5119 (26.1 min)
+4080.9s 81 [Ab1_cls_e30_seed42] epoch 20/30 loss 0.5055 (27.5 min)
+4160.1s 82 [Ab1_cls_e30_seed42] epoch 21/30 loss 0.5064 (28.8 min)
+4241.3s 83 [Ab1_cls_e30_seed42] epoch 22/30 loss 0.5003 (30.2 min)
+4321.5s 84 [Ab1_cls_e30_seed42] epoch 23/30 loss 0.4949 (31.5 min)
+4401.9s 85 [Ab1_cls_e30_seed42] epoch 24/30 loss 0.4909 (32.8 min)
+4483.4s 86 [Ab1_cls_e30_seed42] epoch 25/30 loss 0.4907 (34.2 min)
+4564.2s 87 [Ab1_cls_e30_seed42] epoch 26/30 loss 0.4885 (35.5 min)
+4645.9s 88 [Ab1_cls_e30_seed42] epoch 27/30 loss 0.4902 (36.9 min)
+4726.5s 89 [Ab1_cls_e30_seed42] epoch 28/30 loss 0.4900 (38.3 min)
+4806.7s 90 [Ab1_cls_e30_seed42] epoch 29/30 loss 0.4895 (39.6 min)
+4887.9s 91 [Ab1_cls_e30_seed42] epoch 30/30 loss 0.4869 (40.9 min)
+4928.1s 92 {'clean_all_F1': np.float64(97.1), 'control_F1': np.float64(97.01), 'swap2_F1': np.float64(96.56), 'bright_F1': np.float64(96.62), 'black_F1': np.float64(96.34), 'failed_mask_F1': np.float64(97.15), 'bright_tight_F1': np.float64(84.06), 'worst_case_F1': np.float64(96.34), 'cpu_ms_total': 15.0, 'params_M': 1.525}
+4928.1s 93 === Ab2: box crop, no masking ===
+4931.1s 94 /tmp/ipykernel_23/3653708532.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+4931.1s 95 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+4931.1s 96 
+4931.1s 97 /tmp/ipykernel_23/3653708532.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+4931.1s 98 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+5018.2s 99 [Ab2_cls_e30_seed42] epoch 1/30 loss 1.2374 (1.5 min)
+5104.7s 100 [Ab2_cls_e30_seed42] epoch 2/30 loss 0.7025 (2.9 min)
+5192.7s 101 [Ab2_cls_e30_seed42] epoch 3/30 loss 0.6346 (4.4 min)
+5279.1s 102 [Ab2_cls_e30_seed42] epoch 4/30 loss 0.6052 (5.8 min)
+5367.4s 103 [Ab2_cls_e30_seed42] epoch 5/30 loss 0.5823 (7.3 min)
+5455.5s 104 [Ab2_cls_e30_seed42] epoch 6/30 loss 0.5743 (8.8 min)
+5545.4s 105 [Ab2_cls_e30_seed42] epoch 7/30 loss 0.5546 (10.3 min)
+5634.7s 106 [Ab2_cls_e30_seed42] epoch 8/30 loss 0.5477 (11.8 min)
+5726.1s 107 [Ab2_cls_e30_seed42] epoch 9/30 loss 0.5366 (13.3 min)
+5818.5s 108 [Ab2_cls_e30_seed42] epoch 10/30 loss 0.5305 (14.8 min)
+5911.5s 109 [Ab2_cls_e30_seed42] epoch 11/30 loss 0.5189 (16.4 min)
+6003.4s 110 [Ab2_cls_e30_seed42] epoch 12/30 loss 0.5116 (17.9 min)
+6098.1s 111 [Ab2_cls_e30_seed42] epoch 13/30 loss 0.5136 (19.5 min)
+6192.1s 112 [Ab2_cls_e30_seed42] epoch 14/30 loss 0.5024 (21.1 min)
+6288.5s 113 [Ab2_cls_e30_seed42] epoch 15/30 loss 0.4967 (22.7 min)
+6383.4s 114 [Ab2_cls_e30_seed42] epoch 16/30 loss 0.4937 (24.3 min)
+6476.9s 115 [Ab2_cls_e30_seed42] epoch 17/30 loss 0.4933 (25.8 min)
+6567.3s 116 [Ab2_cls_e30_seed42] epoch 18/30 loss 0.4875 (27.3 min)
+6658.0s 117 [Ab2_cls_e30_seed42] epoch 19/30 loss 0.4892 (28.8 min)
+6747.8s 118 [Ab2_cls_e30_seed42] epoch 20/30 loss 0.4840 (30.3 min)
+6839.9s 119 [Ab2_cls_e30_seed42] epoch 21/30 loss 0.4807 (31.9 min)
+6933.1s 120 [Ab2_cls_e30_seed42] epoch 22/30 loss 0.4802 (33.4 min)
+7025.8s 121 [Ab2_cls_e30_seed42] epoch 23/30 loss 0.4772 (35.0 min)
+7118.0s 122 [Ab2_cls_e30_seed42] epoch 24/30 loss 0.4747 (36.5 min)
+7211.3s 123 [Ab2_cls_e30_seed42] epoch 25/30 loss 0.4734 (38.1 min)
+7304.2s 124 [Ab2_cls_e30_seed42] epoch 26/30 loss 0.4738 (39.6 min)
+7397.5s 125 [Ab2_cls_e30_seed42] epoch 27/30 loss 0.4706 (41.2 min)
+7489.1s 126 [Ab2_cls_e30_seed42] epoch 28/30 loss 0.4707 (42.7 min)
+7583.1s 127 [Ab2_cls_e30_seed42] epoch 29/30 loss 0.4732 (44.2 min)
+7675.8s 128 [Ab2_cls_e30_seed42] epoch 30/30 loss 0.4718 (45.8 min)
+7726.1s 129 {'clean_all_F1': np.float64(96.93), 'control_F1': np.float64(96.62), 'swap2_F1': np.float64(96.72), 'bright_F1': np.float64(96.41), 'black_F1': np.float64(96.75), 'failed_mask_F1': np.float64(95.91), 'bright_tight_F1': np.float64(94.03), 'worst_case_F1': np.float64(96.41), 'cpu_ms_total': 25.8, 'params_M': 1.743}
+7726.1s 130 === Ab3: locator trained without randomisation ===
+7740.6s 131 [locator_norand_e30] epoch 1/30 loss 1.1595 (0.2 min)
+7754.6s 132 [locator_norand_e30] epoch 2/30 loss 0.6984 (0.5 min)
+7768.8s 133 [locator_norand_e30] epoch 3/30 loss 0.3937 (0.7 min)
+7782.9s 134 [locator_norand_e30] epoch 4/30 loss 0.2387 (0.9 min)
+7797.0s 135 [locator_norand_e30] epoch 5/30 loss 0.1789 (1.2 min)
+7811.1s 136 [locator_norand_e30] epoch 6/30 loss 0.1546 (1.4 min)
+7825.1s 137 [locator_norand_e30] epoch 7/30 loss 0.1426 (1.6 min)
+7839.3s 138 [locator_norand_e30] epoch 8/30 loss 0.1358 (1.9 min)
+7853.3s 139 [locator_norand_e30] epoch 9/30 loss 0.1303 (2.1 min)
+7867.4s 140 [locator_norand_e30] epoch 10/30 loss 0.1261 (2.4 min)
+7881.5s 141 [locator_norand_e30] epoch 11/30 loss 0.1248 (2.6 min)
+7895.6s 142 [locator_norand_e30] epoch 12/30 loss 0.1227 (2.8 min)
+7909.7s 143 [locator_norand_e30] epoch 13/30 loss 0.1207 (3.1 min)
+7923.7s 144 [locator_norand_e30] epoch 14/30 loss 0.1191 (3.3 min)
+7937.7s 145 [locator_norand_e30] epoch 15/30 loss 0.1182 (3.5 min)
+7951.8s 146 [locator_norand_e30] epoch 16/30 loss 0.1178 (3.8 min)
+7965.8s 147 [locator_norand_e30] epoch 17/30 loss 0.1163 (4.0 min)
+7979.9s 148 [locator_norand_e30] epoch 18/30 loss 0.1159 (4.2 min)
+7994.1s 149 [locator_norand_e30] epoch 19/30 loss 0.1154 (4.5 min)
+8008.2s 150 [locator_norand_e30] epoch 20/30 loss 0.1148 (4.7 min)
+8022.4s 151 [locator_norand_e30] epoch 21/30 loss 0.1143 (4.9 min)
+8036.5s 152 [locator_norand_e30] epoch 22/30 loss 0.1139 (5.2 min)
+8050.6s 153 [locator_norand_e30] epoch 23/30 loss 0.1136 (5.4 min)
+8064.9s 154 [locator_norand_e30] epoch 24/30 loss 0.1130 (5.6 min)
+8078.9s 155 [locator_norand_e30] epoch 25/30 loss 0.1127 (5.9 min)
+8093.0s 156 [locator_norand_e30] epoch 26/30 loss 0.1126 (6.1 min)
+8107.1s 157 [locator_norand_e30] epoch 27/30 loss 0.1123 (6.3 min)
+8121.2s 158 [locator_norand_e30] epoch 28/30 loss 0.1125 (6.6 min)
+8135.3s 159 [locator_norand_e30] epoch 29/30 loss 0.1125 (6.8 min)
+8149.3s 160 [locator_norand_e30] epoch 30/30 loss 0.1123 (7.1 min)
+8259.3s 161 [Ab3_cls_e30_seed42] epoch 1/30 loss 1.2799 (1.6 min)
+8355.2s 162 [Ab3_cls_e30_seed42] epoch 2/30 loss 0.7540 (3.2 min)
+8451.1s 163 [Ab3_cls_e30_seed42] epoch 3/30 loss 0.6908 (4.8 min)
+8548.1s 164 [Ab3_cls_e30_seed42] epoch 4/30 loss 0.6526 (6.4 min)
+8646.0s 165 [Ab3_cls_e30_seed42] epoch 5/30 loss 0.6215 (8.0 min)
+8742.0s 166 [Ab3_cls_e30_seed42] epoch 6/30 loss 0.6034 (9.6 min)
+8836.3s 167 [Ab3_cls_e30_seed42] epoch 7/30 loss 0.5987 (11.2 min)
+8930.9s 168 [Ab3_cls_e30_seed42] epoch 8/30 loss 0.5797 (12.8 min)
+9026.4s 169 [Ab3_cls_e30_seed42] epoch 9/30 loss 0.5749 (14.4 min)
+9120.3s 170 [Ab3_cls_e30_seed42] epoch 10/30 loss 0.5698 (16.0 min)
+9213.5s 171 [Ab3_cls_e30_seed42] epoch 11/30 loss 0.5533 (17.5 min)
+9307.3s 172 [Ab3_cls_e30_seed42] epoch 12/30 loss 0.5470 (19.1 min)
+9400.8s 173 [Ab3_cls_e30_seed42] epoch 13/30 loss 0.5475 (20.6 min)
+9493.2s 174 [Ab3_cls_e30_seed42] epoch 14/30 loss 0.5399 (22.2 min)
+9587.8s 175 [Ab3_cls_e30_seed42] epoch 15/30 loss 0.5282 (23.7 min)
+9683.5s 176 [Ab3_cls_e30_seed42] epoch 16/30 loss 0.5226 (25.3 min)
+9775.2s 177 [Ab3_cls_e30_seed42] epoch 17/30 loss 0.5186 (26.9 min)
+9863.2s 178 [Ab3_cls_e30_seed42] epoch 18/30 loss 0.5110 (28.3 min)
+9954.1s 179 [Ab3_cls_e30_seed42] epoch 19/30 loss 0.5100 (29.8 min)
+10045.4s 180 [Ab3_cls_e30_seed42] epoch 20/30 loss 0.5045 (31.4 min)
+10135.0s 181 [Ab3_cls_e30_seed42] epoch 21/30 loss 0.5017 (32.9 min)
+10225.8s 182 [Ab3_cls_e30_seed42] epoch 22/30 loss 0.5044 (34.4 min)
+10314.7s 183 [Ab3_cls_e30_seed42] epoch 23/30 loss 0.5008 (35.9 min)
+10406.5s 184 [Ab3_cls_e30_seed42] epoch 24/30 loss 0.4956 (37.4 min)
+10498.7s 185 [Ab3_cls_e30_seed42] epoch 25/30 loss 0.4976 (38.9 min)
+10587.3s 186 [Ab3_cls_e30_seed42] epoch 26/30 loss 0.4958 (40.4 min)
+10679.5s 187 [Ab3_cls_e30_seed42] epoch 27/30 loss 0.4922 (41.9 min)
+10770.3s 188 [Ab3_cls_e30_seed42] epoch 28/30 loss 0.4921 (43.5 min)
+10860.3s 189 [Ab3_cls_e30_seed42] epoch 29/30 loss 0.4899 (45.0 min)
+10950.2s 190 [Ab3_cls_e30_seed42] epoch 30/30 loss 0.4921 (46.4 min)
+11000.5s 191 {'clean_all_F1': np.float64(96.77), 'control_F1': np.float64(96.52), 'swap2_F1': np.float64(96.42), 'bright_F1': np.float64(96.65), 'black_F1': np.float64(96.6), 'failed_mask_F1': np.float64(94.34), 'bright_tight_F1': np.float64(91.06), 'worst_case_F1': np.float64(96.42), 'cpu_ms_total': 24.4, 'params_M': 1.743}
+11000.5s 192 === Ab4: classifier without randomisation (pilot) ===
+11002.6s 193 loaded /kaggle/input/notebooks/tishitapu/notebook-3-part-1/nb3a_checkpoints/lfn_cls_e30_loc30.pt
+11052.3s 194 {'clean_all_F1': np.float64(97.32), 'control_F1': np.float64(96.77), 'swap2_F1': np.float64(95.58), 'bright_F1': np.float64(86.7), 'black_F1': np.float64(96.66), 'failed_mask_F1': np.float64(97.83), 'bright_tight_F1': np.float64(83.6), 'worst_case_F1': np.float64(86.7), 'cpu_ms_total': 24.3, 'params_M': 1.743}
+11052.3s 195 === Ab5: crop from a 1024-px source ===
+11450.8s 196 [Ab5_cls_e30_seed42] epoch 1/30 loss 1.2057 (6.6 min)
+11838.7s 197 [Ab5_cls_e30_seed42] epoch 2/30 loss 0.6982 (13.1 min)
+12233.2s 198 [Ab5_cls_e30_seed42] epoch 3/30 loss 0.6300 (19.7 min)
+12623.5s 199 [Ab5_cls_e30_seed42] epoch 4/30 loss 0.6068 (26.2 min)
+13011.6s 200 [Ab5_cls_e30_seed42] epoch 5/30 loss 0.5779 (32.7 min)
+13397.9s 201 [Ab5_cls_e30_seed42] epoch 6/30 loss 0.5651 (39.1 min)
+13782.6s 202 [Ab5_cls_e30_seed42] epoch 7/30 loss 0.5560 (45.5 min)
+14163.1s 203 [Ab5_cls_e30_seed42] epoch 8/30 loss 0.5418 (51.8 min)
+14546.3s 204 [Ab5_cls_e30_seed42] epoch 9/30 loss 0.5370 (58.2 min)
+14930.5s 205 [Ab5_cls_e30_seed42] epoch 10/30 loss 0.5269 (64.6 min)
+15313.1s 206 [Ab5_cls_e30_seed42] epoch 11/30 loss 0.5165 (71.0 min)
+15697.7s 207 [Ab5_cls_e30_seed42] epoch 12/30 loss 0.5150 (77.4 min)
+16085.7s 208 [Ab5_cls_e30_seed42] epoch 13/30 loss 0.5061 (83.9 min)
+16468.3s 209 [Ab5_cls_e30_seed42] epoch 14/30 loss 0.5019 (90.3 min)
+16853.0s 210 [Ab5_cls_e30_seed42] epoch 15/30 loss 0.4973 (96.7 min)
+17244.1s 211 [Ab5_cls_e30_seed42] epoch 16/30 loss 0.4913 (103.2 min)
+17642.6s 212 [Ab5_cls_e30_seed42] epoch 17/30 loss 0.4929 (109.8 min)
+18031.6s 213 [Ab5_cls_e30_seed42] epoch 18/30 loss 0.4861 (116.3 min)
+18418.9s 214 [Ab5_cls_e30_seed42] epoch 19/30 loss 0.4859 (122.8 min)
+18809.9s 215 [Ab5_cls_e30_seed42] epoch 20/30 loss 0.4794 (129.3 min)
+19201.3s 216 [Ab5_cls_e30_seed42] epoch 21/30 loss 0.4786 (135.8 min)
+19595.8s 217 [Ab5_cls_e30_seed42] epoch 22/30 loss 0.4772 (142.4 min)
+19982.5s 218 [Ab5_cls_e30_seed42] epoch 23/30 loss 0.4755 (148.8 min)
+20366.0s 219 [Ab5_cls_e30_seed42] epoch 24/30 loss 0.4688 (155.2 min)
+20749.1s 220 [Ab5_cls_e30_seed42] epoch 25/30 loss 0.4706 (161.6 min)
+21130.6s 221 [Ab5_cls_e30_seed42] epoch 26/30 loss 0.4713 (168.0 min)
+21517.1s 222 [Ab5_cls_e30_seed42] epoch 27/30 loss 0.4684 (174.4 min)
+21900.2s 223 [Ab5_cls_e30_seed42] epoch 28/30 loss 0.4706 (180.8 min)
+22278.3s 224 [Ab5_cls_e30_seed42] epoch 29/30 loss 0.4684 (187.1 min)
+22654.6s 225 [Ab5_cls_e30_seed42] epoch 30/30 loss 0.4702 (193.4 min)
+22772.4s 226 {'clean_all_F1': np.float64(97.32), 'bright_F1': np.float64(97.26), 'black_F1': np.float64(97.18), 'failed_mask_F1': np.float64(96.93), 'bright_tight_F1': np.float64(93.04), 'worst_case_F1': np.float64(97.18), 'cpu_ms_total': 34.8, 'params_M': 1.743}
+22773.7s 227 zipped → /kaggle/working/nb3d_outputs.zip | checkpoints: /kaggle/working/nb3d_checkpoints | 1024-px cache tar (re-use in Part 2b): /kaggle/working/tea_cache_hr.tar
+22779.2s 228 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+22779.2s 229 cells[i][c] = re.sub('\\\\\|', '|', cell)
+22779.3s 230 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+22779.3s 231 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+22780.1s 232 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+22780.2s 233 [NbConvertApp] Writing 146515 bytes to __notebook__.ipynb
+22782.7s 234 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+22783.5s 235 [NbConvertApp] Support files will be in __results___files/
+22783.5s 236 [NbConvertApp] Making directory __results___files
+22783.5s 237 [NbConvertApp] Writing 569818 bytes to __results__.html

@@ -1,0 +1,28 @@
+{
+  "amendment": "A1",
+  "resolution": 256,
+  "plan": "RETHINK \u2014 neither B nor C beats A by >= 1.0 on any proxy-OOD set",
+  "margins_macroF1": {
+    "C-B_lobo": 1.74,
+    "C-B_val": -0.45,
+    "B-A_swap_v2": -1.43,
+    "B-A_lobo": -3.2,
+    "C-A_lobo": -1.46
+  },
+  "margins_within_1_of_threshold (rerun seeds 43,44)": [],
+  "background_effect_self_minus_swap": {
+    "A": 31.14,
+    "B": 31.5
+  },
+  "pasting_effect_valqc_minus_self": {
+    "A": 1.57,
+    "B": 1.47
+  },
+  "lobo_mean_from_step1": {
+    "A": 80.83,
+    "B": 77.63,
+    "C": 79.37
+  },
+  "n_ood1v2_images": 1743,
+  "note": "test and external sets untouched"
+}

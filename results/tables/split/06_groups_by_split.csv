@@ -1,0 +1,8 @@
+label,train,val,test
+algal_spot,446,133,137
+brown_blight,748,158,161
+gray_blight,662,136,142
+healthy,372,44,82
+helopeltis,661,137,138
+red_rust,919,193,195
+red_spider,730,159,159

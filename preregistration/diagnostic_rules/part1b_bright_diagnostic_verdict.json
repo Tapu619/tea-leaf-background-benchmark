@@ -1,0 +1,23 @@
+{
+  "V0_gap_black_minus_bright": 8.88,
+  "share_of_gap_closed": {
+    "V1_fullres_soft": -0.15,
+    "V2_hard": -0.53,
+    "V3a_hard_shrink3": -0.32,
+    "V3b_hard_shrink6": -0.77,
+    "V4_labmask_soft": 0.03
+  },
+  "bright_tight_share_closed (V0)": -0.52,
+  "clean_change_vs_V0": {
+    "V1_fullres_soft": -0.14,
+    "V2_hard": -7.54,
+    "V3a_hard_shrink3": -11.96,
+    "V3b_hard_shrink6": -15.27,
+    "V4_labmask_soft": -8.82
+  },
+  "fringe_main_cause": false,
+  "fringe_variants_passing": [],
+  "outline_main_cause": false,
+  "locator_is_the_problem": false,
+  "none_closes_half": true
+}

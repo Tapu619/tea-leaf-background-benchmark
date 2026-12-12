@@ -1,0 +1,6 @@
+model,clean_all_F1,control_F1,swap2_F1,bright_F1,black_F1,bright_tight_F1,failed_mask_F1,seen_worst_F1,HS1_dtd_F1,HS2_dtd_tight_F1,HS3_stripes_F1,HS4_checker_F1,HS5_noise_F1,unseen_worst_F1,unseen_mean_F1
+LeafFocusNet,96.31,95.96,96.14,96.52,96.26,92.68,94.89,96.02,50.9,43.08,60.88,68.0,43.82,42.7,53.33
+MobileNetV3-S + BroadRand,96.58,96.4,96.28,96.26,95.61,84.8,96.84,95.61,66.36,55.36,78.44,77.93,77.04,55.36,71.03
+LabCrop + MobileNetV3-L,97.64,97.74,97.74,97.74,97.74,97.74,95.62,97.74,53.55,47.83,66.52,60.34,56.73,47.83,56.99
+LabCrop + MobileNetV3-S,96.36,96.52,96.52,96.52,96.52,96.52,92.97,96.52,47.92,43.8,56.33,50.76,46.77,43.8,49.11
+m-EfficientNetB0-ECA (Lien & Lai),97.74,96.51,72.62,76.42,77.33,71.94,97.42,72.62,42.68,35.53,33.9,25.93,23.05,23.05,32.22

@@ -1,0 +1,7 @@
+{
+  "purpose": "test whether locator mask failure explains the LeafFocusNet drop on held-out surfaces (Part 2a-ii, seed 42)",
+  "supported_if": "(a) mean IoU on held-out surfaces is below the A4 gate (0.80) while it passes on clean/bright/black, AND (b) LeafFocusNet accuracy on images with IoU >= 0.80 exceeds accuracy on images with IoU < 0.50 by >= 15 points",
+  "not_supported_if": "IoU stays >= 0.80 on held-out surfaces (then the classifier, not the locator, fails)",
+  "note": "descriptive diagnostic; no pre-registered decision depends on it",
+  "written_utc": "2026-12-07T07:52:36+00:00"
+}

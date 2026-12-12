@@ -1,0 +1,11 @@
+model,threshold,external_imgs_matched,n_external
+sscd,0.5,19,728
+sscd,0.6,1,728
+sscd,0.7,0,728
+sscd,0.75,0,728
+sscd,0.8,0,728
+sscd,0.9,0,728
+dino,0.85,637,728
+dino,0.9,268,728
+dino,0.94,6,728
+dino,0.97,0,728

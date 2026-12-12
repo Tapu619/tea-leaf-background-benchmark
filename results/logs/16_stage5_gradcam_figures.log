@@ -1,0 +1,27 @@
+9.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.5s 3 0.00s - to python to disable frozen modules.
+9.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.3s 7 0.00s - to python to disable frozen modules.
+10.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+55.9s 9 device=cpu | recipients=1743
+132.3s 10 LeafFocusNet: done (1.2 min)
+192.1s 11 MobileNetV3-S + BroadRand: done (2.2 min)
+352.2s 12 MobileNetV3-L: done (4.9 min)
+532.6s 13 MobileNetV3-L + ClothRand: done (7.9 min)
+565.0s 14 zipped → /kaggle/working/nb3h_outputs.zip
+571.4s 15 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+571.4s 16 cells[i][c] = re.sub('\\\\\|', '|', cell)
+571.6s 17 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+571.6s 18 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+572.6s 19 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+572.8s 20 [NbConvertApp] Writing 7098682 bytes to __notebook__.ipynb
+576.1s 21 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+576.9s 22 [NbConvertApp] Support files will be in __results___files/
+576.9s 23 [NbConvertApp] Making directory __results___files
+576.9s 24 [NbConvertApp] Making directory __results___files
+576.9s 25 [NbConvertApp] Making directory __results___files
+576.9s 26 [NbConvertApp] Making directory __results___files
+576.9s 27 [NbConvertApp] Writing 367488 bytes to __results__.html

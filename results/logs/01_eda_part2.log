@@ -1,0 +1,246 @@
+8.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.0s 3 0.00s - to python to disable frozen modules.
+8.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.6s 7 0.00s - to python to disable frozen modules.
+8.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+18.8s 9 device: cuda | CPU workers: 4
+18.8s 10 primary exists: True | external exists: True
+23.1s 11 computing MD5 for 14052 files ...
+139.6s 12 dataset
+139.6s 13 external      967
+139.6s 14 primary     13085
+139.7s 15 exclude_reason
+139.7s 16 exact_duplicate_copy                  49
+139.7s 17 exact_duplicate_conflicting_labels     2
+140.2s 18 0%|          | 0.00/94.2M [00:00<?, ?B/s]
+140.3s 19 0%|          | 0.00/94.2M [00:00<?, ?B/s]  1%|          | 768k/94.2M [00:00<00:12, 7.83MB/s]
+140.4s 20 1%|          | 768k/94.2M [00:00<00:12, 7.83MB/s]  6%|▌         | 5.88M/94.2M [00:00<00:02, 34.7MB/s]
+140.5s 21 6%|▌         | 5.88M/94.2M [00:00<00:02, 34.7MB/s] 16%|█▌        | 15.2M/94.2M [00:00<00:01, 63.5MB/s]
+140.6s 22 16%|█▌        | 15.2M/94.2M [00:00<00:01, 63.5MB/s] 23%|██▎       | 21.4M/94.2M [00:00<00:01, 56.3MB/s]
+140.8s 23 23%|██▎       | 21.4M/94.2M [00:00<00:01, 56.3MB/s] 29%|██▊       | 26.9M/94.2M [00:00<00:01, 47.0MB/s]
+140.9s 24 29%|██▊       | 26.9M/94.2M [00:00<00:01, 47.0MB/s] 34%|███▍      | 32.0M/94.2M [00:00<00:01, 42.6MB/s]
+141.0s 25 34%|███▍      | 32.0M/94.2M [00:00<00:01, 42.6MB/s] 42%|████▏     | 39.6M/94.2M [00:00<00:01, 48.5MB/s]
+141.2s 26 42%|████▏     | 39.6M/94.2M [00:00<00:01, 48.5MB/s] 47%|████▋     | 44.5M/94.2M [00:01<00:01, 44.4MB/s]
+141.3s 27 47%|████▋     | 44.5M/94.2M [00:01<00:01, 44.4MB/s] 52%|█████▏    | 48.9M/94.2M [00:01<00:01, 40.0MB/s]
+141.5s 28 52%|█████▏    | 48.9M/94.2M [00:01<00:01, 40.0MB/s] 59%|█████▉    | 56.0M/94.2M [00:01<00:01, 39.8MB/s]
+141.7s 29 59%|█████▉    | 56.0M/94.2M [00:01<00:01, 39.8MB/s] 68%|██████▊   | 64.0M/94.2M [00:01<00:00, 44.3MB/s]
+141.9s 30 68%|██████▊   | 64.0M/94.2M [00:01<00:00, 44.3MB/s] 76%|███████▋  | 72.0M/94.2M [00:01<00:00, 44.4MB/s]
+142.0s 31 76%|███████▋  | 72.0M/94.2M [00:01<00:00, 44.4MB/s] 85%|████████▍ | 80.0M/94.2M [00:01<00:00, 46.0MB/s]
+142.2s 32 85%|████████▍ | 80.0M/94.2M [00:01<00:00, 46.0MB/s] 93%|█████████▎| 88.0M/94.2M [00:02<00:00, 47.3MB/s]
+142.3s 33 93%|█████████▎| 88.0M/94.2M [00:02<00:00, 47.3MB/s]100%|██████████| 94.2M/94.2M [00:02<00:00, 47.1MB/s]
+142.8s 34 100%|██████████| 94.2M/94.2M [00:02<00:00, 47.1MB/s]
+142.8s 35 
+142.8s 36 
+143.8s 37 Downloading: "https://github.com/facebookresearch/dinov2/zipball/main" to /root/.cache/torch/hub/main.zip
+144.5s 38 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+144.5s 39 warnings.warn("xFormers is not available (SwiGLU)")
+144.5s 40 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+144.5s 41 warnings.warn("xFormers is not available (Attention)")
+144.5s 42 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+144.5s 43 warnings.warn("xFormers is not available (Block)")
+144.5s 44 
+144.5s 45 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+144.5s 46 warnings.warn("xFormers is not available (SwiGLU)")
+144.5s 47 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+144.5s 48 warnings.warn("xFormers is not available (Attention)")
+144.5s 49 /root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+144.5s 50 warnings.warn("xFormers is not available (Block)")
+144.9s 51 Downloading: "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth" to /root/.cache/torch/hub/checkpoints/dinov2_vits14_pretrain.pth
+145.1s 52 0%|          | 0.00/84.2M [00:00<?, ?B/s]
+145.2s 53 0%|          | 0.00/84.2M [00:00<?, ?B/s]  1%|          | 768k/84.2M [00:00<00:11, 7.46MB/s]
+145.3s 54 1%|          | 768k/84.2M [00:00<00:11, 7.46MB/s]  8%|▊         | 6.88M/84.2M [00:00<00:02, 40.0MB/s]
+145.4s 55 8%|▊         | 6.88M/84.2M [00:00<00:02, 40.0MB/s] 13%|█▎        | 10.9M/84.2M [00:00<00:02, 37.3MB/s]
+145.6s 56 13%|█▎        | 10.9M/84.2M [00:00<00:02, 37.3MB/s] 19%|█▉        | 16.0M/84.2M [00:00<00:02, 35.0MB/s]
+145.7s 57 19%|█▉        | 16.0M/84.2M [00:00<00:02, 35.0MB/s] 29%|██▊       | 24.0M/84.2M [00:00<00:01, 39.2MB/s]
+146.0s 58 29%|██▊       | 24.0M/84.2M [00:00<00:01, 39.2MB/s] 38%|███▊      | 32.0M/84.2M [00:00<00:01, 40.0MB/s]
+146.1s 59 38%|███▊      | 32.0M/84.2M [00:00<00:01, 40.0MB/s] 48%|████▊     | 40.0M/84.2M [00:01<00:01, 44.3MB/s]
+146.3s 60 48%|████▊     | 40.0M/84.2M [00:01<00:01, 44.3MB/s] 57%|█████▋    | 48.0M/84.2M [00:01<00:00, 47.0MB/s]
+146.4s 61 57%|█████▋    | 48.0M/84.2M [00:01<00:00, 47.0MB/s] 67%|██████▋   | 56.0M/84.2M [00:01<00:00, 48.6MB/s]
+146.6s 62 67%|██████▋   | 56.0M/84.2M [00:01<00:00, 48.6MB/s] 76%|███████▌  | 64.0M/84.2M [00:01<00:00, 47.0MB/s]
+146.8s 63 76%|███████▌  | 64.0M/84.2M [00:01<00:00, 47.0MB/s] 86%|████████▌ | 72.0M/84.2M [00:01<00:00, 48.1MB/s]
+146.9s 64 86%|████████▌ | 72.0M/84.2M [00:01<00:00, 48.1MB/s] 95%|█████████▌| 80.0M/84.2M [00:01<00:00, 50.8MB/s]
+147.0s 65 95%|█████████▌| 80.0M/84.2M [00:01<00:00, 50.8MB/s]100%|██████████| 84.2M/84.2M [00:01<00:00, 45.0MB/s]
+147.1s 66 100%|██████████| 84.2M/84.2M [00:01<00:00, 45.0MB/s]
+147.1s 67 
+147.1s 68 
+227.8s 69 704/14052 |   1.3 min | ~ 25.5 min left
+268.5s 70 1408/14052 |   2.0 min | ~ 18.2 min left
+305.9s 71 2112/14052 |   2.6 min | ~ 15.0 min left
+342.8s 72 2816/14052 |   3.3 min | ~ 13.0 min left
+380.1s 73 3520/14052 |   3.9 min | ~ 11.6 min left
+417.3s 74 4224/14052 |   4.5 min | ~ 10.5 min left
+454.6s 75 4928/14052 |   5.1 min | ~  9.5 min left
+491.6s 76 5632/14052 |   5.7 min | ~  8.6 min left
+528.6s 77 6336/14052 |   6.4 min | ~  7.7 min left
+566.0s 78 7040/14052 |   7.0 min | ~  7.0 min left
+603.3s 79 7744/14052 |   7.6 min | ~  6.2 min left
+640.7s 80 8448/14052 |   8.2 min | ~  5.5 min left
+678.2s 81 9152/14052 |   8.8 min | ~  4.7 min left
+715.6s 82 9856/14052 |   9.5 min | ~  4.0 min left
+752.6s 83 10560/14052 |  10.1 min | ~  3.3 min left
+787.9s 84 11232/14052 |  10.7 min | ~  2.7 min left
+825.1s 85 11936/14052 |  11.3 min | ~  2.0 min left
+862.1s 86 12640/14052 |  11.9 min | ~  1.3 min left
+899.1s 87 13344/14052 |  12.5 min | ~  0.7 min left
+934.7s 88 14048/14052 |  13.1 min | ~  0.0 min left
+934.9s 89 14052/14052 |  13.1 min | ~  0.0 min left
+935.1s 90 unreadable: 0 | embeddings: (14052, 8, 512) (14052, 8, 384)
+958.3s 91 primary: 291494 candidate pairs stored
+959.0s 92 external: 20413 candidate pairs stored
+1015.2s 93 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 94 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 95 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 96 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 97 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 98 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 99 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 100 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 101 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 102 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 103 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 104 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 105 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 106 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 107 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 108 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 109 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 110 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 111 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 112 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 113 
+1015.2s 114 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 115 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 116 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 117 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 118 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 119 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 120 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 121 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 122 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 123 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 124 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 125 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 126 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 127 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 128 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 129 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 130 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 131 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.2s 132 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.2s 133 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 134 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 135 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 136 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 137 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 138 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 139 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 140 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 141 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 142 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 143 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 144 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 145 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 146 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 147 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 148 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 149 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 150 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 151 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 152 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 153 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 154 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 155 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 156 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 157 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 158 
+1015.3s 159 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 160 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 161 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 162 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 163 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 164 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 165 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 166 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 167 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 168 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 169 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 170 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 171 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 172 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 173 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 174 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 175 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 176 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 177 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 178 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 179 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 180 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.3s 181 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.3s 182 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.6s 183 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.6s 184 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.6s 185 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.6s 186 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.6s 187 
+1015.6s 188 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.6s 189 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.6s 190 /tmp/ipykernel_24/1309314335.py:32: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.
+1015.6s 191 e = ((P.sscd >= sscd_t) & (P.mutual_sscd | ~mutual)) | ((P.dino >= dino_t) & (P.mutual_dino | ~mutual))
+1015.8s 192 primary: 20 groups contain more than one label (inspect — possible label errors)
+1019.5s 193 external: 34 groups contain more than one label (inspect — possible label errors)
+1024.2s 194 WARNING: primary has a group of 4472 images — thresholds are probably too low (chaining). Raise SSCD_T / DINO_T and re-run from 7b.
+1024.2s 195 WARNING: external has a group of 355 images — thresholds are probably too low (chaining). Raise SSCD_T / DINO_T and re-run from 7b.
+1036.6s 196 external test images flagged as possible copies of primary images: 6
+1042.2s 197 WARNING [primary (7 classes)]: duplicate groups unusable (largest = 4472); using plain StratifiedKFold
+1044.4s 198 WARNING [primary (4 shared classes)]: duplicate groups unusable (largest = 3606); using plain StratifiedKFold
+1045.1s 199 WARNING [external (4 classes)]: duplicate groups unusable (largest = 299); using plain StratifiedKFold
+1056.5s 200 figures: 34 files
+1056.5s 201 tables: 21 files
+1056.5s 202 data: 6 files
+1056.5s 203 zipped → /kaggle/working/tea_eda2_outputs.zip
+1062.7s 204 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1062.7s 205 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1062.9s 206 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1062.9s 207 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1063.7s 208 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1064.2s 209 [NbConvertApp] Writing 23281011 bytes to __notebook__.ipynb
+1066.9s 210 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1067.8s 211 [NbConvertApp] Support files will be in __results___files/
+1067.8s 212 [NbConvertApp] Making directory __results___files
+1067.8s 213 [NbConvertApp] Making directory __results___files
+1067.8s 214 [NbConvertApp] Making directory __results___files
+1067.8s 215 [NbConvertApp] Making directory __results___files
+1067.8s 216 [NbConvertApp] Making directory __results___files
+1067.8s 217 [NbConvertApp] Making directory __results___files
+1067.8s 218 [NbConvertApp] Making directory __results___files
+1067.8s 219 [NbConvertApp] Making directory __results___files
+1067.8s 220 [NbConvertApp] Making directory __results___files
+1067.8s 221 [NbConvertApp] Making directory __results___files
+1067.8s 222 [NbConvertApp] Making directory __results___files
+1067.8s 223 [NbConvertApp] Making directory __results___files
+1067.8s 224 [NbConvertApp] Making directory __results___files
+1067.8s 225 [NbConvertApp] Making directory __results___files
+1067.8s 226 [NbConvertApp] Making directory __results___files
+1067.8s 227 [NbConvertApp] Making directory __results___files
+1067.8s 228 [NbConvertApp] Making directory __results___files
+1067.8s 229 [NbConvertApp] Making directory __results___files
+1067.8s 230 [NbConvertApp] Making directory __results___files
+1067.8s 231 [NbConvertApp] Making directory __results___files
+1067.8s 232 [NbConvertApp] Making directory __results___files
+1067.8s 233 [NbConvertApp] Making directory __results___files
+1067.8s 234 [NbConvertApp] Making directory __results___files
+1067.8s 235 [NbConvertApp] Making directory __results___files
+1067.8s 236 [NbConvertApp] Making directory __results___files
+1067.8s 237 [NbConvertApp] Making directory __results___files
+1067.8s 238 [NbConvertApp] Making directory __results___files
+1067.8s 239 [NbConvertApp] Making directory __results___files
+1067.8s 240 [NbConvertApp] Making directory __results___files
+1067.8s 241 [NbConvertApp] Making directory __results___files
+1067.8s 242 [NbConvertApp] Making directory __results___files
+1067.8s 243 [NbConvertApp] Making directory __results___files
+1067.8s 244 [NbConvertApp] Making directory __results___files
+1067.8s 245 [NbConvertApp] Making directory __results___files
+1067.8s 246 [NbConvertApp] Writing 545088 bytes to __results__.html

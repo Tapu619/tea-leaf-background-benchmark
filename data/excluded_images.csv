@@ -1,0 +1,54 @@
+dataset,class_raw,filename,exclude_reason
+external,Tea Healthy,Healthy (40).png,exact_duplicate_conflicting_labels
+external,Tea Red Spot,Red Spot (35).png,exact_duplicate_conflicting_labels
+external,Tea Algal Spot,Algal Spot (35).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (38).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (60).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (73).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (75).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (40).png,exact_duplicate_copy
+primary,Gray Blight,Gray Blight 296.jpg,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (78).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (54).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (62).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (50).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (76).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (89).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (91).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (63).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (7).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (8).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (9).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (82).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (5).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (67).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (42).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (86).png,exact_duplicate_copy
+external,Tea Grey Blight,Grey Blight (46).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (77).png,exact_duplicate_copy
+primary,Red Spider,Red Spider 1027.jpg,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (47).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (72).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (97).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (93).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (61).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (80).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (74).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (46).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (64).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (32).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (68).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (44).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (36).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (52).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (34).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (3).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (33).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (99).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (43).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (84).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (66).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (49).png,exact_duplicate_copy
+external,Tea Algal Spot,Algal Spot (95).png,exact_duplicate_copy
+primary,Gray Blight,Gray Blight 311.jpg,duplicate_group_with_two_labels
+primary,Helopelties,Helopelties 222.jpg,duplicate_group_with_two_labels

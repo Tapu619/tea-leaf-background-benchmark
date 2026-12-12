@@ -1,0 +1,248 @@
+8.1s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.1s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.1s 3 0.00s - to python to disable frozen modules.
+8.1s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.7s 7 0.00s - to python to disable frozen modules.
+8.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.2s 9 Amendment A2 appended (UTC 2026-12-05T17:37:29+00:00) → /kaggle/working/step1c/preregistration.md
+41.7s 10 cache unpacked from /kaggle/input/notebooks/tishitapu/notebook-1/tea_cache.tar
+41.7s 11 device=cuda | train=9204 val=1951
+95.7s 12 QC + squares in 0.9 min | mask_pass 92.0% | clean background square 92.9%
+336.6s 13 === fold 0: train 8083 images (clusters != 0), background pool 7451, test 1518 ===
+336.8s 14 Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_large-5c1a4163.pth
+336.9s 15 0%|          | 0.00/21.1M [00:00<?, ?B/s]
+337.0s 16 0%|          | 0.00/21.1M [00:00<?, ?B/s] 38%|███▊      | 8.00M/21.1M [00:00<00:00, 83.4MB/s]
+337.0s 17 38%|███▊      | 8.00M/21.1M [00:00<00:00, 83.4MB/s]100%|██████████| 21.1M/21.1M [00:00<00:00, 130MB/s]
+337.1s 18 100%|██████████| 21.1M/21.1M [00:00<00:00, 130MB/s]
+337.1s 19 
+337.1s 20 
+375.9s 21 [fold0_A] epoch 1/10 loss 0.9777 (0.6 min)
+404.6s 22 [fold0_A] epoch 2/10 loss 0.5559 (1.1 min)
+433.7s 23 [fold0_A] epoch 3/10 loss 0.5143 (1.6 min)
+462.7s 24 [fold0_A] epoch 4/10 loss 0.5035 (2.1 min)
+492.2s 25 [fold0_A] epoch 5/10 loss 0.4863 (2.6 min)
+521.7s 26 [fold0_A] epoch 6/10 loss 0.4724 (3.1 min)
+551.4s 27 [fold0_A] epoch 7/10 loss 0.4660 (3.6 min)
+580.9s 28 [fold0_A] epoch 8/10 loss 0.4592 (4.1 min)
+610.5s 29 [fold0_A] epoch 9/10 loss 0.4580 (4.6 min)
+639.8s 30 [fold0_A] epoch 10/10 loss 0.4565 (5.0 min)
+662.3s 31 {'fold': np.int64(0), 'arm': 'A', 'n_test': 1518, 'clean_macroF1': 97.74, 'ctrl_macroF1': 96.94, 'swap_macroF1': 82.8, 'swap_err_to_donor_pct': np.float64(39.2), 'bright_macroF1': 78.84, 'black_macroF1': 46.7, 'brighttight_macroF1': 73.55, 'bg_eff_unseen': 14.14, 'bg_eff_bright': 18.1, 'bg_eff_black': 50.24, 'ring_effect_bright_DIAG': -5.29}
+705.1s 32 [fold0_D] epoch 1/10 loss 1.0580 (0.7 min)
+746.9s 33 [fold0_D] epoch 2/10 loss 0.6112 (1.4 min)
+789.5s 34 [fold0_D] epoch 3/10 loss 0.5538 (2.1 min)
+831.0s 35 [fold0_D] epoch 4/10 loss 0.5363 (2.8 min)
+873.3s 36 [fold0_D] epoch 5/10 loss 0.5177 (3.5 min)
+915.8s 37 [fold0_D] epoch 6/10 loss 0.4957 (4.2 min)
+956.6s 38 [fold0_D] epoch 7/10 loss 0.4868 (4.9 min)
+997.6s 39 [fold0_D] epoch 8/10 loss 0.4793 (5.6 min)
+1038.7s 40 [fold0_D] epoch 9/10 loss 0.4763 (6.3 min)
+1080.0s 41 [fold0_D] epoch 10/10 loss 0.4734 (7.0 min)
+1101.5s 42 {'fold': np.int64(0), 'arm': 'D', 'n_test': 1518, 'clean_macroF1': 97.47, 'ctrl_macroF1': 96.77, 'swap_macroF1': 95.44, 'swap_err_to_donor_pct': np.float64(19.0), 'bright_macroF1': 89.91, 'black_macroF1': 75.05, 'brighttight_macroF1': 90.6, 'bg_eff_unseen': 1.33, 'bg_eff_bright': 6.86, 'bg_eff_black': 21.72, 'ring_effect_bright_DIAG': 0.69}
+1129.2s 43 [fold0_C] epoch 1/10 loss 1.0358 (0.5 min)
+1156.7s 44 [fold0_C] epoch 2/10 loss 0.5979 (0.9 min)
+1183.6s 45 [fold0_C] epoch 3/10 loss 0.5465 (1.4 min)
+1211.1s 46 [fold0_C] epoch 4/10 loss 0.5317 (1.8 min)
+1238.2s 47 [fold0_C] epoch 5/10 loss 0.5076 (2.3 min)
+1265.5s 48 [fold0_C] epoch 6/10 loss 0.4896 (2.7 min)
+1293.0s 49 [fold0_C] epoch 7/10 loss 0.4785 (3.2 min)
+1320.2s 50 [fold0_C] epoch 8/10 loss 0.4730 (3.6 min)
+1347.7s 51 [fold0_C] epoch 9/10 loss 0.4700 (4.1 min)
+1375.4s 52 [fold0_C] epoch 10/10 loss 0.4675 (4.6 min)
+1396.1s 53 {'fold': np.int64(0), 'arm': 'C', 'n_test': 1518, 'clean_macroF1': 97.27, 'ctrl_macroF1': 97.27, 'swap_macroF1': 97.27, 'swap_err_to_donor_pct': np.float64(22.2), 'bright_macroF1': 97.27, 'black_macroF1': 97.27, 'brighttight_macroF1': 97.27, 'bg_eff_unseen': 0.0, 'bg_eff_bright': 0.0, 'bg_eff_black': 0.0, 'ring_effect_bright_DIAG': 0.0}
+1396.2s 54 === fold 1: train 4802 images (clusters != 1), background pool 4352, test 876 ===
+1414.0s 55 [fold1_A] epoch 1/10 loss 1.2158 (0.3 min)
+1431.2s 56 [fold1_A] epoch 2/10 loss 0.6603 (0.6 min)
+1448.5s 57 [fold1_A] epoch 3/10 loss 0.5793 (0.9 min)
+1465.7s 58 [fold1_A] epoch 4/10 loss 0.5450 (1.2 min)
+1483.1s 59 [fold1_A] epoch 5/10 loss 0.5139 (1.4 min)
+1500.6s 60 [fold1_A] epoch 6/10 loss 0.5006 (1.7 min)
+1517.9s 61 [fold1_A] epoch 7/10 loss 0.4880 (2.0 min)
+1535.3s 62 [fold1_A] epoch 8/10 loss 0.4805 (2.3 min)
+1552.3s 63 [fold1_A] epoch 9/10 loss 0.4763 (2.6 min)
+1569.8s 64 [fold1_A] epoch 10/10 loss 0.4707 (2.9 min)
+1583.6s 65 {'fold': np.int64(1), 'arm': 'A', 'n_test': 876, 'clean_macroF1': 95.74, 'ctrl_macroF1': 95.16, 'swap_macroF1': 72.43, 'swap_err_to_donor_pct': np.float64(39.1), 'bright_macroF1': 82.04, 'black_macroF1': 2.41, 'brighttight_macroF1': 81.46, 'bg_eff_unseen': 22.73, 'bg_eff_bright': 13.12, 'bg_eff_black': 92.75, 'ring_effect_bright_DIAG': -0.58}
+1608.4s 66 [fold1_D] epoch 1/10 loss 1.2801 (0.4 min)
+1632.6s 67 [fold1_D] epoch 2/10 loss 0.7121 (0.8 min)
+1657.2s 68 [fold1_D] epoch 3/10 loss 0.6267 (1.2 min)
+1681.3s 69 [fold1_D] epoch 4/10 loss 0.5795 (1.6 min)
+1705.6s 70 [fold1_D] epoch 5/10 loss 0.5504 (2.0 min)
+1729.6s 71 [fold1_D] epoch 6/10 loss 0.5330 (2.4 min)
+1753.6s 72 [fold1_D] epoch 7/10 loss 0.5182 (2.8 min)
+1777.9s 73 [fold1_D] epoch 8/10 loss 0.4995 (3.2 min)
+1802.8s 74 [fold1_D] epoch 9/10 loss 0.5002 (3.6 min)
+1827.1s 75 [fold1_D] epoch 10/10 loss 0.4948 (4.1 min)
+1841.0s 76 {'fold': np.int64(1), 'arm': 'D', 'n_test': 876, 'clean_macroF1': 95.25, 'ctrl_macroF1': 93.94, 'swap_macroF1': 88.68, 'swap_err_to_donor_pct': np.float64(11.1), 'bright_macroF1': 86.12, 'black_macroF1': 5.18, 'brighttight_macroF1': 85.43, 'bg_eff_unseen': 5.26, 'bg_eff_bright': 7.82, 'bg_eff_black': 88.76, 'ring_effect_bright_DIAG': -0.69}
+1857.8s 77 [fold1_C] epoch 1/10 loss 1.2222 (0.3 min)
+1874.5s 78 [fold1_C] epoch 2/10 loss 0.6871 (0.6 min)
+1890.8s 79 [fold1_C] epoch 3/10 loss 0.5998 (0.8 min)
+1907.3s 80 [fold1_C] epoch 4/10 loss 0.5699 (1.1 min)
+1923.7s 81 [fold1_C] epoch 5/10 loss 0.5376 (1.4 min)
+1940.5s 82 [fold1_C] epoch 6/10 loss 0.5168 (1.7 min)
+1957.0s 83 [fold1_C] epoch 7/10 loss 0.4944 (1.9 min)
+1973.4s 84 [fold1_C] epoch 8/10 loss 0.4855 (2.2 min)
+1989.9s 85 [fold1_C] epoch 9/10 loss 0.4847 (2.5 min)
+2006.3s 86 [fold1_C] epoch 10/10 loss 0.4788 (2.8 min)
+2019.1s 87 {'fold': np.int64(1), 'arm': 'C', 'n_test': 876, 'clean_macroF1': 94.77, 'ctrl_macroF1': 94.77, 'swap_macroF1': 94.77, 'swap_err_to_donor_pct': np.float64(10.0), 'bright_macroF1': 94.77, 'black_macroF1': 94.77, 'brighttight_macroF1': 94.77, 'bg_eff_unseen': 0.0, 'bg_eff_bright': 0.0, 'bg_eff_black': 0.0, 'ring_effect_bright_DIAG': 0.0}
+2019.2s 88 === fold 2: train 8525 images (clusters != 2), background pool 7939, test 1652 ===
+2049.8s 89 [fold2_A] epoch 1/10 loss 0.9918 (0.5 min)
+2080.3s 90 [fold2_A] epoch 2/10 loss 0.5710 (1.0 min)
+2110.9s 91 [fold2_A] epoch 3/10 loss 0.5231 (1.5 min)
+2141.3s 92 [fold2_A] epoch 4/10 loss 0.5036 (2.0 min)
+2171.3s 93 [fold2_A] epoch 5/10 loss 0.4858 (2.5 min)
+2201.1s 94 [fold2_A] epoch 6/10 loss 0.4733 (3.0 min)
+2231.0s 95 [fold2_A] epoch 7/10 loss 0.4685 (3.5 min)
+2261.0s 96 [fold2_A] epoch 8/10 loss 0.4634 (4.0 min)
+2291.0s 97 [fold2_A] epoch 9/10 loss 0.4602 (4.5 min)
+2320.9s 98 [fold2_A] epoch 10/10 loss 0.4588 (5.0 min)
+2344.7s 99 {'fold': np.int64(2), 'arm': 'A', 'n_test': 1652, 'clean_macroF1': 97.57, 'ctrl_macroF1': 96.02, 'swap_macroF1': 78.67, 'swap_err_to_donor_pct': np.float64(23.5), 'bright_macroF1': 76.43, 'black_macroF1': 46.11, 'brighttight_macroF1': 76.98, 'bg_eff_unseen': 17.35, 'bg_eff_bright': 19.59, 'bg_eff_black': 49.91, 'ring_effect_bright_DIAG': 0.55}
+2388.1s 100 [fold2_D] epoch 1/10 loss 1.0908 (0.7 min)
+2431.0s 101 [fold2_D] epoch 2/10 loss 0.6222 (1.4 min)
+2474.5s 102 [fold2_D] epoch 3/10 loss 0.5637 (2.2 min)
+2517.1s 103 [fold2_D] epoch 4/10 loss 0.5359 (2.9 min)
+2560.2s 104 [fold2_D] epoch 5/10 loss 0.5148 (3.6 min)
+2603.0s 105 [fold2_D] epoch 6/10 loss 0.5010 (4.3 min)
+2645.9s 106 [fold2_D] epoch 7/10 loss 0.4889 (5.0 min)
+2689.4s 107 [fold2_D] epoch 8/10 loss 0.4815 (5.7 min)
+2732.6s 108 [fold2_D] epoch 9/10 loss 0.4767 (6.5 min)
+2776.0s 109 [fold2_D] epoch 10/10 loss 0.4748 (7.2 min)
+2799.8s 110 {'fold': np.int64(2), 'arm': 'D', 'n_test': 1652, 'clean_macroF1': 98.36, 'ctrl_macroF1': 97.51, 'swap_macroF1': 96.05, 'swap_err_to_donor_pct': np.float64(25.4), 'bright_macroF1': 91.92, 'black_macroF1': 88.02, 'brighttight_macroF1': 91.82, 'bg_eff_unseen': 1.46, 'bg_eff_bright': 5.59, 'bg_eff_black': 9.49, 'ring_effect_bright_DIAG': -0.1}
+2829.2s 111 [fold2_C] epoch 1/10 loss 1.0561 (0.5 min)
+2858.6s 112 [fold2_C] epoch 2/10 loss 0.6134 (1.0 min)
+2887.9s 113 [fold2_C] epoch 3/10 loss 0.5537 (1.5 min)
+2916.5s 114 [fold2_C] epoch 4/10 loss 0.5311 (1.9 min)
+2945.6s 115 [fold2_C] epoch 5/10 loss 0.5076 (2.4 min)
+2974.3s 116 [fold2_C] epoch 6/10 loss 0.4888 (2.9 min)
+3003.3s 117 [fold2_C] epoch 7/10 loss 0.4831 (3.4 min)
+3032.3s 118 [fold2_C] epoch 8/10 loss 0.4722 (3.9 min)
+3061.1s 119 [fold2_C] epoch 9/10 loss 0.4687 (4.3 min)
+3089.8s 120 [fold2_C] epoch 10/10 loss 0.4665 (4.8 min)
+3112.0s 121 {'fold': np.int64(2), 'arm': 'C', 'n_test': 1652, 'clean_macroF1': 96.63, 'ctrl_macroF1': 96.63, 'swap_macroF1': 96.63, 'swap_err_to_donor_pct': np.float64(18.0), 'bright_macroF1': 96.63, 'black_macroF1': 96.63, 'brighttight_macroF1': 96.63, 'bg_eff_unseen': 0.0, 'bg_eff_bright': 0.0, 'bg_eff_black': 0.0, 'ring_effect_bright_DIAG': 0.0}
+3112.0s 122 === fold 3: train 6202 images (clusters != 3), background pool 5875, test 1183 ===
+3134.2s 123 [fold3_A] epoch 1/10 loss 1.0194 (0.4 min)
+3156.2s 124 [fold3_A] epoch 2/10 loss 0.5758 (0.7 min)
+3177.8s 125 [fold3_A] epoch 3/10 loss 0.5229 (1.1 min)
+3199.6s 126 [fold3_A] epoch 4/10 loss 0.4959 (1.5 min)
+3221.3s 127 [fold3_A] epoch 5/10 loss 0.4809 (1.8 min)
+3243.2s 128 [fold3_A] epoch 6/10 loss 0.4679 (2.2 min)
+3264.8s 129 [fold3_A] epoch 7/10 loss 0.4628 (2.5 min)
+3286.5s 130 [fold3_A] epoch 8/10 loss 0.4573 (2.9 min)
+3308.1s 131 [fold3_A] epoch 9/10 loss 0.4553 (3.3 min)
+3330.0s 132 [fold3_A] epoch 10/10 loss 0.4553 (3.6 min)
+3347.7s 133 {'fold': np.int64(3), 'arm': 'A', 'n_test': 1183, 'clean_macroF1': 97.2, 'ctrl_macroF1': 95.31, 'swap_macroF1': 76.61, 'swap_err_to_donor_pct': np.float64(17.7), 'bright_macroF1': 76.25, 'black_macroF1': 58.87, 'brighttight_macroF1': 75.22, 'bg_eff_unseen': 18.7, 'bg_eff_bright': 19.06, 'bg_eff_black': 36.44, 'ring_effect_bright_DIAG': -1.03}
+3378.8s 134 [fold3_D] epoch 1/10 loss 1.1288 (0.5 min)
+3408.9s 135 [fold3_D] epoch 2/10 loss 0.6347 (1.0 min)
+3439.5s 136 [fold3_D] epoch 3/10 loss 0.5732 (1.5 min)
+3469.7s 137 [fold3_D] epoch 4/10 loss 0.5348 (2.0 min)
+3500.3s 138 [fold3_D] epoch 5/10 loss 0.5133 (2.5 min)
+3530.6s 139 [fold3_D] epoch 6/10 loss 0.5015 (3.0 min)
+3561.3s 140 [fold3_D] epoch 7/10 loss 0.4892 (3.6 min)
+3591.9s 141 [fold3_D] epoch 8/10 loss 0.4773 (4.1 min)
+3622.6s 142 [fold3_D] epoch 9/10 loss 0.4766 (4.6 min)
+3653.2s 143 [fold3_D] epoch 10/10 loss 0.4769 (5.1 min)
+3670.5s 144 {'fold': np.int64(3), 'arm': 'D', 'n_test': 1183, 'clean_macroF1': 96.88, 'ctrl_macroF1': 95.61, 'swap_macroF1': 95.67, 'swap_err_to_donor_pct': np.float64(2.3), 'bright_macroF1': 87.3, 'black_macroF1': 79.1, 'brighttight_macroF1': 88.12, 'bg_eff_unseen': -0.06, 'bg_eff_bright': 8.31, 'bg_eff_black': 16.51, 'ring_effect_bright_DIAG': 0.82}
+3692.1s 145 [fold3_C] epoch 1/10 loss 1.0898 (0.4 min)
+3712.7s 146 [fold3_C] epoch 2/10 loss 0.6304 (0.7 min)
+3733.3s 147 [fold3_C] epoch 3/10 loss 0.5561 (1.0 min)
+3753.9s 148 [fold3_C] epoch 4/10 loss 0.5158 (1.4 min)
+3774.8s 149 [fold3_C] epoch 5/10 loss 0.4952 (1.7 min)
+3795.4s 150 [fold3_C] epoch 6/10 loss 0.4830 (2.1 min)
+3816.1s 151 [fold3_C] epoch 7/10 loss 0.4727 (2.4 min)
+3836.7s 152 [fold3_C] epoch 8/10 loss 0.4649 (2.8 min)
+3857.6s 153 [fold3_C] epoch 9/10 loss 0.4629 (3.1 min)
+3878.3s 154 [fold3_C] epoch 10/10 loss 0.4622 (3.5 min)
+3894.8s 155 {'fold': np.int64(3), 'arm': 'C', 'n_test': 1183, 'clean_macroF1': 97.08, 'ctrl_macroF1': 97.08, 'swap_macroF1': 97.08, 'swap_err_to_donor_pct': np.float64(3.4), 'bright_macroF1': 97.08, 'black_macroF1': 97.08, 'brighttight_macroF1': 97.08, 'bg_eff_unseen': 0.0, 'bg_eff_bright': 0.0, 'bg_eff_black': 0.0, 'ring_effect_bright_DIAG': 0.0}
+3895.0s 156 {
+3895.0s 157 "amendment": "A2",
+3895.0s 158 "verdict": "ISOLATION_JUSTIFIED",
+3895.0s 159 "U_C": 96.44,
+3895.0s 160 "U_worst_D": 61.84,
+3895.0s 161 "fold_means": {
+3895.0s 162 "clean_macroF1": {
+3895.0s 163 "A": 97.06,
+3895.0s 164 "D": 96.99,
+3895.0s 165 "C": 96.44
+3895.0s 166 },
+3895.0s 167 "ctrl_macroF1": {
+3895.0s 168 "A": 95.86,
+3895.0s 169 "D": 95.96,
+3895.0s 170 "C": 96.44
+3895.0s 171 },
+3895.0s 172 "swap_macroF1": {
+3895.0s 173 "A": 77.63,
+3895.0s 174 "D": 93.96,
+3895.0s 175 "C": 96.44
+3895.0s 176 },
+3895.0s 177 "bright_macroF1": {
+3895.0s 178 "A": 78.39,
+3895.0s 179 "D": 88.81,
+3895.0s 180 "C": 96.44
+3895.0s 181 },
+3895.0s 182 "black_macroF1": {
+3895.0s 183 "A": 38.52,
+3895.0s 184 "D": 61.84,
+3895.0s 185 "C": 96.44
+3895.0s 186 },
+3895.0s 187 "bg_eff_unseen": {
+3895.0s 188 "A": 18.23,
+3895.0s 189 "D": 2.0,
+3895.0s 190 "C": 0.0
+3895.0s 191 },
+3895.0s 192 "bg_eff_bright": {
+3895.0s 193 "A": 17.47,
+3895.0s 194 "D": 7.14,
+3895.0s 195 "C": 0.0
+3895.0s 196 },
+3895.0s 197 "bg_eff_black": {
+3895.0s 198 "A": 57.34,
+3895.0s 199 "D": 34.12,
+3895.0s 200 "C": 0.0
+3895.0s 201 },
+3895.0s 202 "brighttight_macroF1": {
+3895.0s 203 "A": 76.8,
+3895.0s 204 "D": 88.99,
+3895.0s 205 "C": 96.44
+3895.0s 206 },
+3895.0s 207 "ring_effect_bright_DIAG": {
+3895.0s 208 "A": -1.59,
+3895.0s 209 "D": 0.18,
+3895.0s 210 "C": 0.0
+3895.0s 211 },
+3895.0s 212 "U_worst": {
+3895.0s 213 "A": 38.52,
+3895.0s 214 "D": 61.84,
+3895.0s 215 "C": 96.44
+3895.0s 216 }
+3895.0s 217 },
+3895.0s 218 "margins": {
+3895.0s 219 "U_C - swap_D (unseen primary cluster)": 2.48,
+3895.0s 220 "U_C - bright_D (bright luminance reversal)": 7.63,
+3895.0s 221 "U_C - black_D (pure black)": 34.6,
+3895.0s 222 "U_C - U_worst(D)": 34.6,
+3895.0s 223 "K_D - K_A": -0.07,
+3895.0s 224 "swap_D - swap_A (augmentation gain)": 16.33
+3895.0s 225 },
+3895.0s 226 "near_threshold (rerun seeds 43,44)": [
+3895.0s 227 "U_C - swap_D (unseen primary cluster)",
+3895.0s 228 "K_D - K_A"
+3895.0s 229 ],
+3895.0s 230 "DIAGNOSTIC_ring_effect_bright (bright_tight - bright; not used in the verdict)": {
+3895.0s 231 "A": -1.59,
+3895.0s 232 "D": 0.18
+3895.0s 233 },
+3895.0s 234 "note": "unseen backgrounds = held-out cluster k; test and external sets untouched"
+3895.0s 235 }
+3895.5s 236 zipped → /kaggle/working/step1c_outputs.zip | checkpoints + logits in /kaggle/working/step1c_checkpoints
+3901.2s 237 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+3901.2s 238 cells[i][c] = re.sub('\\\\\|', '|', cell)
+3901.4s 239 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+3901.4s 240 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+3902.2s 241 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+3902.3s 242 [NbConvertApp] Writing 2561786 bytes to __notebook__.ipynb
+3905.0s 243 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+3905.6s 244 [NbConvertApp] Support files will be in __results___files/
+3905.6s 245 [NbConvertApp] Making directory __results___files
+3905.6s 246 [NbConvertApp] Making directory __results___files
+3905.6s 247 [NbConvertApp] Making directory __results___files
+3905.6s 248 [NbConvertApp] Writing 465243 bytes to __results__.html

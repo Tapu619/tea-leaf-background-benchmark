@@ -1,0 +1,21 @@
+{
+  "mean_IoU_seen (clean/bright/black)": [
+    0.906,
+    0.927,
+    0.925
+  ],
+  "mean_IoU_heldout": {
+    "HS1_dtd": 0.393,
+    "HS2_dtd_tight": 0.376,
+    "HS3_stripes": 0.348,
+    "HS4_checker": 0.384,
+    "HS5_noise": 0.207
+  },
+  "share_heldout_images_IoU>=0.8_pct": 11.2,
+  "LFN_accuracy_heldout_IoU>=0.8": 92.63,
+  "LFN_accuracy_heldout_IoU<0.5": 45.97,
+  "criterion_a_heldout_below_gate": true,
+  "criterion_b_accuracy_gap>=15": true,
+  "locator_failure_supported": true,
+  "note": "accuracy here is per-image accuracy (not macro-F1); seed 42; diagnostic only"
+}

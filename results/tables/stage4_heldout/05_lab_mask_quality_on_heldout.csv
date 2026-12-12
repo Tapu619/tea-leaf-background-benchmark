@@ -1,0 +1,6 @@
+set,mask_area,IoU_vs_true_mask
+HS1_dtd,0.22,0.443
+HS2_dtd_tight,0.213,0.409
+HS3_stripes,0.387,0.464
+HS4_checker,0.585,0.404
+HS5_noise,0.149,0.5

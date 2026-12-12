@@ -1,0 +1,4 @@
+unit=duplicate group (Part 2b rule); greedy group assignment 70/15/15 within class x background-cluster strata (largest groups first); seeds 42..241; chosen seed=42 (min class+background share deviation)
+mixed-label groups excluded: [1963]
+cv_fold: StratifiedGroupKFold(5, seed=42) inside train+val
+external: 4 shared classes, exact duplicates removed

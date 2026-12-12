@@ -1,0 +1,79 @@
+7.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s 3 0.00s - to python to disable frozen modules.
+7.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 7 0.00s - to python to disable frozen modules.
+7.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.3s 9 Amendment A7 appended (UTC 2026-12-07T05:39:53+00:00)
+46.5s 10 device=cuda | train=9204 val=1951 | sw2 recipients=1743
+100.0s 11 mask_pass: train 91.7% | val 93.0% (failed-mask val subset: 136 images)
+202.7s 12 {'clean_all': 1951, 'control': 1743, 'swap2': 1743, 'bright': 1743, 'black': 1743, 'failed_mask': 136, 'bright_tight': 1743}
+229.8s 13 DTD textures: 5520
+1346.0s 14 held-out composites ready: ['HS1_dtd', 'HS2_dtd_tight', 'HS3_stripes', 'HS4_checker', 'HS5_noise'] × 1743 (18.6 min)
+1496.7s 15 C / C-Small crops ready (2.5 min)
+1500.5s 16 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+1500.5s 17 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+1500.5s 18 0%|          | 0.00/9.83M [00:00<?, ?B/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 207MB/s]
+1500.7s 19 100%|██████████| 9.83M/9.83M [00:00<00:00, 207MB/s]
+1500.7s 20 
+1500.7s 21 
+1504.4s 22 locators: ['loc32', 'norand']
+1561.1s 23 [LeafFocusNet] ref 96.84 | unseen worst 44.87 | mean 55.58 (0.9 min)
+1597.7s 24 [Ab0] ref 97.74 | unseen worst 17.7 | mean 27.51 (0.5 min)
+1634.2s 25 [Ab1] ref 97.04 | unseen worst 53.71 | mean 70.09 (0.5 min)
+1682.5s 26 [Ab2] ref 97.01 | unseen worst 47.03 | mean 65.63 (0.7 min)
+1735.6s 27 [Ab3] ref 96.9 | unseen worst 50.84 | mean 66.57 (0.8 min)
+1788.0s 28 [Ab4] ref 97.21 | unseen worst 22.36 | mean 34.73 (0.8 min)
+1963.1s 29 [Ab5] ref 97.28 | unseen worst 48.3 | mean 60.56 (2.9 min)
+2003.6s 30 [A] ref 98.22 | unseen worst 45.27 | mean 50.26 (0.6 min)
+2041.2s 31 [C] ref 96.84 | unseen worst 49.23 | mean 58.09 (0.6 min)
+2075.2s 32 [C_small] ref 95.76 | unseen worst 44.88 | mean 49.08 (0.5 min)
+2113.9s 33 [D] ref 97.34 | unseen worst 56.13 | mean 65.63 (0.6 min)
+2117.2s 34 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+2117.2s 35 0%|          | 0.00/20.5M [00:00<?, ?B/s]
+2117.3s 36 0%|          | 0.00/20.5M [00:00<?, ?B/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 231MB/s]
+2117.4s 37 100%|██████████| 20.5M/20.5M [00:00<00:00, 231MB/s]
+2117.4s 38 
+2117.4s 39 
+2155.0s 40 [tea_ownrecipe] ref 97.98 | unseen worst 22.96 | mean 34.75 (0.6 min)
+2161.7s 41 {
+2161.7s 42 "held_out_sets": [
+2161.7s 43 "HS1_dtd",
+2161.7s 44 "HS2_dtd_tight",
+2161.7s 45 "HS3_stripes",
+2161.7s 46 "HS4_checker",
+2161.7s 47 "HS5_noise"
+2161.7s 48 ],
+2161.7s 49 "n_images": 1743,
+2161.7s 50 "dtd_textures": 5520,
+2161.7s 51 "H9a_pilot (NOT the formal test)": {
+2161.7s 52 "LFN_unseen_worst": 44.87,
+2161.7s 53 "Ab1_unseen_worst": 53.71,
+2161.7s 54 "difference": -7.85,
+2161.7s 55 "CI95": [
+2161.7s 56 -12.62,
+2161.7s 57 -1.38
+2161.7s 58 ],
+2161.7s 59 "meets_+2.0": false,
+2161.7s 60 "CI_excludes_0": false
+2161.7s 61 },
+2161.7s 62 "secondary_H3_H5_with_unseen_worst": {
+2161.7s 63 "H3_unseen_worst>=ref_clean-2": false,
+2161.7s 64 "H5_unseen_worst>=C_unseen_worst-1": false
+2161.7s 65 },
+2161.7s 66 "note": "seed 42 pilot; formal H9(a) on 3-seed means (Part 2b), H9(b) on the external white-paper subgroup (Notebook 4)"
+2161.7s 67 }
+2162.2s 68 zipped → /kaggle/working/nb3e_outputs.zip
+2167.7s 69 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+2167.7s 70 cells[i][c] = re.sub('\\\\\|', '|', cell)
+2167.9s 71 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+2167.9s 72 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+2168.6s 73 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+2168.7s 74 [NbConvertApp] Writing 633652 bytes to __notebook__.ipynb
+2171.3s 75 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+2172.0s 76 [NbConvertApp] Support files will be in __results___files/
+2172.0s 77 [NbConvertApp] Making directory __results___files
+2172.0s 78 [NbConvertApp] Making directory __results___files
+2172.0s 79 [NbConvertApp] Writing 573695 bytes to __results__.html

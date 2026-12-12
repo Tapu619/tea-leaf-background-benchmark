@@ -1,0 +1,80 @@
+{
+  "amendment": "A2",
+  "verdict": "ISOLATION_JUSTIFIED",
+  "U_C": 96.44,
+  "U_worst_D": 61.84,
+  "fold_means": {
+    "clean_macroF1": {
+      "A": 97.06,
+      "D": 96.99,
+      "C": 96.44
+    },
+    "ctrl_macroF1": {
+      "A": 95.86,
+      "D": 95.96,
+      "C": 96.44
+    },
+    "swap_macroF1": {
+      "A": 77.63,
+      "D": 93.96,
+      "C": 96.44
+    },
+    "bright_macroF1": {
+      "A": 78.39,
+      "D": 88.81,
+      "C": 96.44
+    },
+    "black_macroF1": {
+      "A": 38.52,
+      "D": 61.84,
+      "C": 96.44
+    },
+    "bg_eff_unseen": {
+      "A": 18.23,
+      "D": 2.0,
+      "C": 0.0
+    },
+    "bg_eff_bright": {
+      "A": 17.47,
+      "D": 7.14,
+      "C": 0.0
+    },
+    "bg_eff_black": {
+      "A": 57.34,
+      "D": 34.12,
+      "C": 0.0
+    },
+    "brighttight_macroF1": {
+      "A": 76.8,
+      "D": 88.99,
+      "C": 96.44
+    },
+    "ring_effect_bright_DIAG": {
+      "A": -1.59,
+      "D": 0.18,
+      "C": 0.0
+    },
+    "U_worst": {
+      "A": 38.52,
+      "D": 61.84,
+      "C": 96.44
+    }
+  },
+  "margins": {
+    "U_C - swap_D (unseen primary cluster)": 2.48,
+    "U_C - bright_D (bright luminance reversal)": 7.63,
+    "U_C - black_D (pure black)": 34.6,
+    "U_C - U_worst(D)": 34.6,
+    "K_D - K_A": -0.07,
+    "swap_D - swap_A (augmentation gain)": 16.33
+  },
+  "near_threshold (rerun seeds 43,44)": [
+    "U_C - swap_D (unseen primary cluster)",
+    "K_D - K_A"
+  ],
+  "DIAGNOSTIC_ring_effect_bright (bright_tight - bright; not used in the verdict)": {
+    "A": -1.59,
+    "D": 0.18
+  },
+  "note": "unseen backgrounds = held-out cluster k; test and external sets untouched"
+}

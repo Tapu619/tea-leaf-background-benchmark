@@ -1,0 +1,10 @@
+{
+  "purpose": "diagnose the bright-background drop of the LeafFocusNet pilot (seed 42, Notebook 3a); validation data only",
+  "gap": "gap = black_F1 - bright_F1 under the same test-time variant",
+  "rule_fringe": "if V2 or V3 closes >= 50% of the V0 gap without lowering clean_all by > 0.5, soft-mask fringe leakage is a main cause -> candidate fix: hard / shrunk isolation mask (inference-only change)",
+  "rule_outline": "if V5 (bright_tight) closes >= 50% of the V0 gap, the dark cloth outline left by the bright-set construction is a main cause -> report it as a property of the stress test; candidate fix: classifier trained on background-randomised locator crops",
+  "rule_locator": "if V4 (Lab mask) does NOT close the gap, the problem is in the classifier, not the locator",
+  "rule_none": "if no variant closes >= 50%, the classifier is sensitive to the bright surroundings themselves -> candidate fix: train the classifier on locator crops of background-randomised images",
+  "note": "the fix will be fixed in Amendment A5 before it is trained; this notebook decides nothing on its own; test/external sealed",
+  "written_utc": "2026-12-06T15:42:43+00:00"
+}

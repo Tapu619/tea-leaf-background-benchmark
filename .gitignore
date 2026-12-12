@@ -1,0 +1,15 @@
+# images and large binaries never go to GitHub (checkpoints and predictions are on Zenodo)
+*.jpg
+*.jpeg
+*.png
+!results/figures/**/*.png
+*.pt
+*.pth
+*.npz
+*.tar
+*.zip
+# Kaggle credentials and local clutter
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

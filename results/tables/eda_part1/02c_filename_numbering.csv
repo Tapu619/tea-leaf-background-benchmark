@@ -1,0 +1,13 @@
+dataset,class_raw,n_files,min_num,max_num,n_unique_nums,n_missing_nums,n_nums_used_twice
+external,Tea Algal Spot,198,1,99,99,0,99
+external,Tea Brown Blight,192,1,144,144,0,48
+external,Tea Grey Blight,186,1,132,132,0,54
+external,Tea Healthy,200,1,152,152,0,48
+external,Tea Red Spot,191,1,148,148,0,43
+primary,Algal leaf spot,1799,1,1799,1799,0,0
+primary,Brown Blight,1957,1,1957,1957,0,0
+primary,Gray Blight,1949,1,1948,1948,0,1
+primary,Healthy,1782,1,1782,1782,0,0
+primary,Helopelties,1879,1,1879,1879,0,0
+primary,Red Rust,2131,1,2131,2131,0,0
+primary,Red Spider,1588,1,1588,1588,0,0

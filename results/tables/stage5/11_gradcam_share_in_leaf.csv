@@ -1,0 +1,5 @@
+,mean_share_in_leaf,median
+LeafFocusNet,0.607,0.616
+MobileNetV3-S + BroadRand,0.257,0.271
+MobileNetV3-L,0.434,0.431
+MobileNetV3-L + ClothRand,0.449,0.447

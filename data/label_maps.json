@@ -1,0 +1,17 @@
+{
+  "primary_7class": {
+    "algal_spot": 0,
+    "brown_blight": 1,
+    "gray_blight": 2,
+    "healthy": 3,
+    "helopeltis": 4,
+    "red_rust": 5,
+    "red_spider": 6
+  },
+  "shared_4class": {
+    "algal_spot": 0,
+    "brown_blight": 1,
+    "gray_blight": 2,
+    "healthy": 3
+  }
+}

@@ -1,0 +1,6 @@
+model,params_M,cpu_ms
+LeafFocusNet,1.743,24.1
+MobileNetV3-S + BroadRand,1.525,17.6
+LabCrop + MobileNetV3-L,4.211,45.7
+LabCrop + MobileNetV3-S,1.525,33.6
+m-EfficientNetB0-ECA (Lien & Lai),1.182,38.0

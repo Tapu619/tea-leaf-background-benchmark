@@ -1,0 +1,336 @@
+8.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.6s 3 0.00s - to python to disable frozen modules.
+8.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 7 0.00s - to python to disable frozen modules.
+9.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.3s 9 A8 found, written (UTC): 2026-12-07T14:01:10+00:00
+47.6s 10 device=cuda | train=9204 val=1951 | sw2 recipients=1743
+100.5s 11 mask_pass: train 91.7% | val 93.0% (failed-mask val subset: 136 images)
+204.1s 12 {'clean_all': 1951, 'control': 1743, 'swap2': 1743, 'bright': 1743, 'black': 1743, 'failed_mask': 136, 'bright_tight': 1743}
+215.7s 13 held-out surfaces restored from /kaggle/input/notebooks/tishitapu/notebook-3-part-2b1/heldout_surfaces.tar
+215.7s 14 held-out images complete — DTD and the 1024-px cache are not needed
+215.7s 15 
+215.7s 16 held-out composites ready: ['HS1_dtd', 'HS2_dtd_tight', 'HS3_stripes', 'HS4_checker', 'HS5_noise'] × 1743 (0.0 min)
+217.6s 17 C / C-Small crops ready (0.0 min)
+229.0s 18 restored 154 files from earlier 2b notebooks
+229.0s 19 seed 44: running LeafFocusNet, MobileNetV3-S + BroadRand, LabCrop + MobileNetV3-L, LabCrop + MobileNetV3-S, m-EfficientNetB0-ECA (Lien & Lai)
+229.0s 20 === LeafFocusNet | seed 44 ===
+229.2s 21 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+229.3s 22 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+229.4s 23 0%|          | 0.00/9.83M [00:00<?, ?B/s] 98%|█████████▊| 9.62M/9.83M [00:00<00:00, 101MB/s]
+229.4s 24 98%|█████████▊| 9.62M/9.83M [00:00<00:00, 101MB/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 100MB/s]
+229.5s 25 100%|██████████| 9.83M/9.83M [00:00<00:00, 100MB/s]
+229.5s 26 
+229.5s 27 
+291.9s 28 [locator_e30_seed44] epoch 1/30 loss 1.1108 (1.0 min)
+344.9s 29 [locator_e30_seed44] epoch 2/30 loss 0.7125 (1.9 min)
+397.5s 30 [locator_e30_seed44] epoch 3/30 loss 0.4211 (2.8 min)
+450.8s 31 [locator_e30_seed44] epoch 4/30 loss 0.2584 (3.7 min)
+503.6s 32 [locator_e30_seed44] epoch 5/30 loss 0.1857 (4.6 min)
+557.0s 33 [locator_e30_seed44] epoch 6/30 loss 0.1561 (5.5 min)
+610.2s 34 [locator_e30_seed44] epoch 7/30 loss 0.1421 (6.3 min)
+662.5s 35 [locator_e30_seed44] epoch 8/30 loss 0.1336 (7.2 min)
+716.2s 36 [locator_e30_seed44] epoch 9/30 loss 0.1279 (8.1 min)
+772.0s 37 [locator_e30_seed44] epoch 10/30 loss 0.1250 (9.0 min)
+827.0s 38 [locator_e30_seed44] epoch 11/30 loss 0.1220 (10.0 min)
+881.4s 39 [locator_e30_seed44] epoch 12/30 loss 0.1201 (10.9 min)
+930.7s 40 [locator_e30_seed44] epoch 13/30 loss 0.1184 (11.7 min)
+979.3s 41 [locator_e30_seed44] epoch 14/30 loss 0.1168 (12.5 min)
+1028.2s 42 [locator_e30_seed44] epoch 15/30 loss 0.1168 (13.3 min)
+1076.1s 43 [locator_e30_seed44] epoch 16/30 loss 0.1151 (14.1 min)
+1123.6s 44 [locator_e30_seed44] epoch 17/30 loss 0.1142 (14.9 min)
+1170.4s 45 [locator_e30_seed44] epoch 18/30 loss 0.1143 (15.7 min)
+1218.2s 46 [locator_e30_seed44] epoch 19/30 loss 0.1131 (16.5 min)
+1265.4s 47 [locator_e30_seed44] epoch 20/30 loss 0.1128 (17.3 min)
+1313.1s 48 [locator_e30_seed44] epoch 21/30 loss 0.1120 (18.1 min)
+1360.7s 49 [locator_e30_seed44] epoch 22/30 loss 0.1121 (18.8 min)
+1409.5s 50 [locator_e30_seed44] epoch 23/30 loss 0.1120 (19.7 min)
+1457.5s 51 [locator_e30_seed44] epoch 24/30 loss 0.1111 (20.5 min)
+1505.6s 52 [locator_e30_seed44] epoch 25/30 loss 0.1112 (21.3 min)
+1553.8s 53 [locator_e30_seed44] epoch 26/30 loss 0.1109 (22.1 min)
+1602.3s 54 [locator_e30_seed44] epoch 27/30 loss 0.1108 (22.9 min)
+1650.2s 55 [locator_e30_seed44] epoch 28/30 loss 0.1110 (23.7 min)
+1698.9s 56 [locator_e30_seed44] epoch 29/30 loss 0.1107 (24.5 min)
+1747.8s 57 [locator_e30_seed44] epoch 30/30 loss 0.1105 (25.3 min)
+1835.1s 58 [Full_cls_e30_seed44] epoch 1/30 loss 1.2287 (1.5 min)
+1919.2s 59 [Full_cls_e30_seed44] epoch 2/30 loss 0.7068 (2.9 min)
+2004.5s 60 [Full_cls_e30_seed44] epoch 3/30 loss 0.6359 (4.3 min)
+2089.7s 61 [Full_cls_e30_seed44] epoch 4/30 loss 0.6073 (5.7 min)
+2173.8s 62 [Full_cls_e30_seed44] epoch 5/30 loss 0.5902 (7.1 min)
+2258.6s 63 [Full_cls_e30_seed44] epoch 6/30 loss 0.5735 (8.5 min)
+2343.1s 64 [Full_cls_e30_seed44] epoch 7/30 loss 0.5569 (9.9 min)
+2427.5s 65 [Full_cls_e30_seed44] epoch 8/30 loss 0.5500 (11.3 min)
+2512.3s 66 [Full_cls_e30_seed44] epoch 9/30 loss 0.5423 (12.7 min)
+2596.6s 67 [Full_cls_e30_seed44] epoch 10/30 loss 0.5259 (14.1 min)
+2682.0s 68 [Full_cls_e30_seed44] epoch 11/30 loss 0.5223 (15.6 min)
+2766.8s 69 [Full_cls_e30_seed44] epoch 12/30 loss 0.5183 (17.0 min)
+2850.1s 70 [Full_cls_e30_seed44] epoch 13/30 loss 0.5162 (18.4 min)
+2932.6s 71 [Full_cls_e30_seed44] epoch 14/30 loss 0.5015 (19.7 min)
+3015.4s 72 [Full_cls_e30_seed44] epoch 15/30 loss 0.5092 (21.1 min)
+3098.3s 73 [Full_cls_e30_seed44] epoch 16/30 loss 0.4979 (22.5 min)
+3180.9s 74 [Full_cls_e30_seed44] epoch 17/30 loss 0.4917 (23.9 min)
+3263.0s 75 [Full_cls_e30_seed44] epoch 18/30 loss 0.4881 (25.3 min)
+3345.4s 76 [Full_cls_e30_seed44] epoch 19/30 loss 0.4876 (26.6 min)
+3427.4s 77 [Full_cls_e30_seed44] epoch 20/30 loss 0.4848 (28.0 min)
+3509.5s 78 [Full_cls_e30_seed44] epoch 21/30 loss 0.4795 (29.4 min)
+3590.9s 79 [Full_cls_e30_seed44] epoch 22/30 loss 0.4788 (30.7 min)
+3671.9s 80 [Full_cls_e30_seed44] epoch 23/30 loss 0.4776 (32.1 min)
+3751.7s 81 [Full_cls_e30_seed44] epoch 24/30 loss 0.4744 (33.4 min)
+3832.9s 82 [Full_cls_e30_seed44] epoch 25/30 loss 0.4727 (34.7 min)
+3914.6s 83 [Full_cls_e30_seed44] epoch 26/30 loss 0.4728 (36.1 min)
+3994.9s 84 [Full_cls_e30_seed44] epoch 27/30 loss 0.4718 (37.4 min)
+4075.9s 85 [Full_cls_e30_seed44] epoch 28/30 loss 0.4724 (38.8 min)
+4157.5s 86 [Full_cls_e30_seed44] epoch 29/30 loss 0.4706 (40.2 min)
+4238.9s 87 [Full_cls_e30_seed44] epoch 30/30 loss 0.4705 (41.5 min)
+4328.5s 88 [LeafFocusNet | seed 44] clean 96.59 | seen worst 96.2 | unseen worst 44.42 | failed-mask 94.11
+4328.5s 89 done in 68.3 min
+4328.6s 90 === MobileNetV3-S + BroadRand | seed 44 ===
+4330.8s 91 /tmp/ipykernel_23/1880518059.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+4330.8s 92 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+4330.8s 93 
+4330.8s 94 /tmp/ipykernel_23/1880518059.py:19: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+4330.8s 95 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+4399.5s 96 [Ab1_cls_e30_seed44] epoch 1/30 loss 1.4034 (1.2 min)
+4470.2s 97 [Ab1_cls_e30_seed44] epoch 2/30 loss 0.8065 (2.4 min)
+4540.4s 98 [Ab1_cls_e30_seed44] epoch 3/30 loss 0.7110 (3.5 min)
+4610.6s 99 [Ab1_cls_e30_seed44] epoch 4/30 loss 0.6732 (4.7 min)
+4680.4s 100 [Ab1_cls_e30_seed44] epoch 5/30 loss 0.6359 (5.9 min)
+4750.0s 101 [Ab1_cls_e30_seed44] epoch 6/30 loss 0.6194 (7.0 min)
+4819.5s 102 [Ab1_cls_e30_seed44] epoch 7/30 loss 0.5965 (8.2 min)
+4890.8s 103 [Ab1_cls_e30_seed44] epoch 8/30 loss 0.5833 (9.4 min)
+4960.5s 104 [Ab1_cls_e30_seed44] epoch 9/30 loss 0.5755 (10.5 min)
+5031.9s 105 [Ab1_cls_e30_seed44] epoch 10/30 loss 0.5641 (11.7 min)
+5103.5s 106 [Ab1_cls_e30_seed44] epoch 11/30 loss 0.5581 (12.9 min)
+5173.4s 107 [Ab1_cls_e30_seed44] epoch 12/30 loss 0.5463 (14.1 min)
+5242.9s 108 [Ab1_cls_e30_seed44] epoch 13/30 loss 0.5473 (15.2 min)
+5311.0s 109 [Ab1_cls_e30_seed44] epoch 14/30 loss 0.5366 (16.4 min)
+5378.5s 110 [Ab1_cls_e30_seed44] epoch 15/30 loss 0.5335 (17.5 min)
+5446.1s 111 [Ab1_cls_e30_seed44] epoch 16/30 loss 0.5238 (18.6 min)
+5513.8s 112 [Ab1_cls_e30_seed44] epoch 17/30 loss 0.5176 (19.8 min)
+5581.2s 113 [Ab1_cls_e30_seed44] epoch 18/30 loss 0.5089 (20.9 min)
+5649.3s 114 [Ab1_cls_e30_seed44] epoch 19/30 loss 0.5113 (22.0 min)
+5717.2s 115 [Ab1_cls_e30_seed44] epoch 20/30 loss 0.5047 (23.1 min)
+5786.1s 116 [Ab1_cls_e30_seed44] epoch 21/30 loss 0.5034 (24.3 min)
+5854.5s 117 [Ab1_cls_e30_seed44] epoch 22/30 loss 0.5012 (25.4 min)
+5923.1s 118 [Ab1_cls_e30_seed44] epoch 23/30 loss 0.4980 (26.6 min)
+5991.1s 119 [Ab1_cls_e30_seed44] epoch 24/30 loss 0.4927 (27.7 min)
+6059.2s 120 [Ab1_cls_e30_seed44] epoch 25/30 loss 0.4885 (28.8 min)
+6127.0s 121 [Ab1_cls_e30_seed44] epoch 26/30 loss 0.4884 (30.0 min)
+6194.6s 122 [Ab1_cls_e30_seed44] epoch 27/30 loss 0.4910 (31.1 min)
+6262.0s 123 [Ab1_cls_e30_seed44] epoch 28/30 loss 0.4880 (32.2 min)
+6329.6s 124 [Ab1_cls_e30_seed44] epoch 29/30 loss 0.4861 (33.3 min)
+6397.3s 125 [Ab1_cls_e30_seed44] epoch 30/30 loss 0.4910 (34.5 min)
+6459.3s 126 [MobileNetV3-S + BroadRand | seed 44] clean 96.43 | seen worst 95.58 | unseen worst 54.57 | failed-mask 96.52
+6459.3s 127 done in 35.5 min
+6459.3s 128 === LabCrop + MobileNetV3-L | seed 44 ===
+6459.4s 129 Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_large-5c1a4163.pth
+6459.4s 130 0%|          | 0.00/21.1M [00:00<?, ?B/s]
+6459.5s 131 0%|          | 0.00/21.1M [00:00<?, ?B/s] 52%|█████▏    | 11.0M/21.1M [00:00<00:00, 115MB/s]
+6459.6s 132 52%|█████▏    | 11.0M/21.1M [00:00<00:00, 115MB/s]100%|██████████| 21.1M/21.1M [00:00<00:00, 155MB/s]
+6459.6s 133 100%|██████████| 21.1M/21.1M [00:00<00:00, 155MB/s]
+6459.6s 134 
+6459.6s 135 
+6492.4s 136 [C_ep30_seed44] epoch 1/30 loss 1.0426 lr 5.0e-04 (0.5 min)
+6521.6s 137 [C_ep30_seed44] epoch 2/30 loss 0.6243 lr 4.9e-04 (1.0 min)
+6551.4s 138 [C_ep30_seed44] epoch 3/30 loss 0.5640 lr 4.9e-04 (1.5 min)
+6580.9s 139 [C_ep30_seed44] epoch 4/30 loss 0.5387 lr 4.8e-04 (2.0 min)
+6610.4s 140 [C_ep30_seed44] epoch 5/30 loss 0.5200 lr 4.7e-04 (2.5 min)
+6639.7s 141 [C_ep30_seed44] epoch 6/30 loss 0.5191 lr 4.5e-04 (3.0 min)
+6669.0s 142 [C_ep30_seed44] epoch 7/30 loss 0.4980 lr 4.4e-04 (3.5 min)
+6698.5s 143 [C_ep30_seed44] epoch 8/30 loss 0.4906 lr 4.2e-04 (4.0 min)
+6728.1s 144 [C_ep30_seed44] epoch 9/30 loss 0.4860 lr 4.0e-04 (4.5 min)
+6757.5s 145 [C_ep30_seed44] epoch 10/30 loss 0.4773 lr 3.8e-04 (5.0 min)
+6786.9s 146 [C_ep30_seed44] epoch 11/30 loss 0.4723 lr 3.5e-04 (5.5 min)
+6816.3s 147 [C_ep30_seed44] epoch 12/30 loss 0.4744 lr 3.3e-04 (5.9 min)
+6845.6s 148 [C_ep30_seed44] epoch 13/30 loss 0.4709 lr 3.0e-04 (6.4 min)
+6874.8s 149 [C_ep30_seed44] epoch 14/30 loss 0.4657 lr 2.8e-04 (6.9 min)
+6903.7s 150 [C_ep30_seed44] epoch 15/30 loss 0.4675 lr 2.5e-04 (7.4 min)
+6932.8s 151 [C_ep30_seed44] epoch 16/30 loss 0.4587 lr 2.2e-04 (7.9 min)
+6961.9s 152 [C_ep30_seed44] epoch 17/30 loss 0.4565 lr 2.0e-04 (8.4 min)
+6990.8s 153 [C_ep30_seed44] epoch 18/30 loss 0.4552 lr 1.7e-04 (8.9 min)
+7020.1s 154 [C_ep30_seed44] epoch 19/30 loss 0.4531 lr 1.5e-04 (9.3 min)
+7049.1s 155 [C_ep30_seed44] epoch 20/30 loss 0.4500 lr 1.3e-04 (9.8 min)
+7078.0s 156 [C_ep30_seed44] epoch 21/30 loss 0.4495 lr 1.0e-04 (10.3 min)
+7107.1s 157 [C_ep30_seed44] epoch 22/30 loss 0.4491 lr 8.3e-05 (10.8 min)
+7136.1s 158 [C_ep30_seed44] epoch 23/30 loss 0.4483 lr 6.4e-05 (11.3 min)
+7165.2s 159 [C_ep30_seed44] epoch 24/30 loss 0.4479 lr 4.8e-05 (11.8 min)
+7194.2s 160 [C_ep30_seed44] epoch 25/30 loss 0.4479 lr 3.3e-05 (12.2 min)
+7223.5s 161 [C_ep30_seed44] epoch 26/30 loss 0.4468 lr 2.2e-05 (12.7 min)
+7252.8s 162 [C_ep30_seed44] epoch 27/30 loss 0.4474 lr 1.2e-05 (13.2 min)
+7281.8s 163 [C_ep30_seed44] epoch 28/30 loss 0.4470 lr 5.5e-06 (13.7 min)
+7310.9s 164 [C_ep30_seed44] epoch 29/30 loss 0.4467 lr 1.4e-06 (14.2 min)
+7339.8s 165 [C_ep30_seed44] epoch 30/30 loss 0.4469 lr 0.0e+00 (14.7 min)
+7405.0s 166 [LabCrop + MobileNetV3-L | seed 44] clean 97.85 | seen worst 97.99 | unseen worst 48.03 | failed-mask 95.56
+7405.0s 167 done in 15.8 min
+7405.1s 168 === LabCrop + MobileNetV3-S | seed 44 ===
+7406.6s 169 /tmp/ipykernel_23/3417236077.py:53: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+7406.6s 170 if not plateau: sched.step()
+7406.6s 171 
+7406.6s 172 /tmp/ipykernel_23/3417236077.py:53: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+7406.6s 173 if not plateau: sched.step()
+7433.5s 174 [Csmall_ep30_seed44] epoch 1/30 loss 1.2091 lr 5.0e-04 (0.5 min)
+7461.3s 175 [Csmall_ep30_seed44] epoch 2/30 loss 0.6977 lr 4.9e-04 (0.9 min)
+7489.1s 176 [Csmall_ep30_seed44] epoch 3/30 loss 0.6252 lr 4.9e-04 (1.4 min)
+7517.1s 177 [Csmall_ep30_seed44] epoch 4/30 loss 0.5910 lr 4.8e-04 (1.9 min)
+7545.0s 178 [Csmall_ep30_seed44] epoch 5/30 loss 0.5731 lr 4.7e-04 (2.3 min)
+7572.9s 179 [Csmall_ep30_seed44] epoch 6/30 loss 0.5560 lr 4.5e-04 (2.8 min)
+7601.2s 180 [Csmall_ep30_seed44] epoch 7/30 loss 0.5351 lr 4.4e-04 (3.3 min)
+7629.1s 181 [Csmall_ep30_seed44] epoch 8/30 loss 0.5253 lr 4.2e-04 (3.7 min)
+7657.0s 182 [Csmall_ep30_seed44] epoch 9/30 loss 0.5202 lr 4.0e-04 (4.2 min)
+7685.0s 183 [Csmall_ep30_seed44] epoch 10/30 loss 0.5067 lr 3.8e-04 (4.7 min)
+7712.9s 184 [Csmall_ep30_seed44] epoch 11/30 loss 0.4955 lr 3.5e-04 (5.1 min)
+7740.8s 185 [Csmall_ep30_seed44] epoch 12/30 loss 0.4973 lr 3.3e-04 (5.6 min)
+7768.5s 186 [Csmall_ep30_seed44] epoch 13/30 loss 0.4875 lr 3.0e-04 (6.1 min)
+7796.6s 187 [Csmall_ep30_seed44] epoch 14/30 loss 0.4835 lr 2.8e-04 (6.5 min)
+7824.4s 188 [Csmall_ep30_seed44] epoch 15/30 loss 0.4821 lr 2.5e-04 (7.0 min)
+7852.5s 189 [Csmall_ep30_seed44] epoch 16/30 loss 0.4769 lr 2.2e-04 (7.5 min)
+7880.6s 190 [Csmall_ep30_seed44] epoch 17/30 loss 0.4728 lr 2.0e-04 (7.9 min)
+7908.9s 191 [Csmall_ep30_seed44] epoch 18/30 loss 0.4681 lr 1.7e-04 (8.4 min)
+7937.0s 192 [Csmall_ep30_seed44] epoch 19/30 loss 0.4674 lr 1.5e-04 (8.9 min)
+7965.1s 193 [Csmall_ep30_seed44] epoch 20/30 loss 0.4648 lr 1.3e-04 (9.3 min)
+7993.0s 194 [Csmall_ep30_seed44] epoch 21/30 loss 0.4643 lr 1.0e-04 (9.8 min)
+8021.2s 195 [Csmall_ep30_seed44] epoch 22/30 loss 0.4613 lr 8.3e-05 (10.3 min)
+8049.4s 196 [Csmall_ep30_seed44] epoch 23/30 loss 0.4609 lr 6.4e-05 (10.7 min)
+8077.2s 197 [Csmall_ep30_seed44] epoch 24/30 loss 0.4596 lr 4.8e-05 (11.2 min)
+8105.6s 198 [Csmall_ep30_seed44] epoch 25/30 loss 0.4587 lr 3.3e-05 (11.7 min)
+8134.6s 199 [Csmall_ep30_seed44] epoch 26/30 loss 0.4572 lr 2.2e-05 (12.2 min)
+8163.6s 200 [Csmall_ep30_seed44] epoch 27/30 loss 0.4571 lr 1.2e-05 (12.6 min)
+8191.8s 201 [Csmall_ep30_seed44] epoch 28/30 loss 0.4571 lr 5.5e-06 (13.1 min)
+8219.8s 202 [Csmall_ep30_seed44] epoch 29/30 loss 0.4573 lr 1.4e-06 (13.6 min)
+8248.3s 203 [Csmall_ep30_seed44] epoch 30/30 loss 0.4568 lr 0.0e+00 (14.1 min)
+8307.6s 204 [LabCrop + MobileNetV3-S | seed 44] clean 96.48 | seen worst 96.69 | unseen worst 44.08 | failed-mask 92.73
+8307.6s 205 done in 15.0 min
+8307.7s 206 === m-EfficientNetB0-ECA (Lien & Lai) | seed 44 ===
+8307.8s 207 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+8307.8s 208 0%|          | 0.00/20.5M [00:00<?, ?B/s]
+8307.9s 209 0%|          | 0.00/20.5M [00:00<?, ?B/s] 35%|███▌      | 7.25M/20.5M [00:00<00:00, 70.0MB/s]
+8308.0s 210 35%|███▌      | 7.25M/20.5M [00:00<00:00, 70.0MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 132MB/s]
+8308.0s 211 100%|██████████| 20.5M/20.5M [00:00<00:00, 132MB/s]
+8308.0s 212 
+8308.0s 213 
+8345.5s 214 [tea_ownrecipe_seed44] epoch 1/100 loss 0.7105 lr 1.0e-03 (0.6 min)
+8381.9s 215 [tea_ownrecipe_seed44] epoch 2/100 loss 0.3536 lr 1.0e-03 (1.2 min)
+8418.1s 216 [tea_ownrecipe_seed44] epoch 3/100 loss 0.2736 lr 1.0e-03 (1.8 min)
+8454.4s 217 [tea_ownrecipe_seed44] epoch 4/100 loss 0.2425 lr 1.0e-03 (2.4 min)
+8490.7s 218 [tea_ownrecipe_seed44] epoch 5/100 loss 0.2171 lr 1.0e-03 (3.0 min)
+8527.0s 219 [tea_ownrecipe_seed44] epoch 6/100 loss 0.1874 lr 1.0e-03 (3.6 min)
+8562.9s 220 [tea_ownrecipe_seed44] epoch 7/100 loss 0.1840 lr 1.0e-03 (4.2 min)
+8598.7s 221 [tea_ownrecipe_seed44] epoch 8/100 loss 0.1665 lr 1.0e-03 (4.8 min)
+8634.4s 222 [tea_ownrecipe_seed44] epoch 9/100 loss 0.1478 lr 1.0e-03 (5.4 min)
+8670.0s 223 [tea_ownrecipe_seed44] epoch 10/100 loss 0.1431 lr 1.0e-03 (6.0 min)
+8705.7s 224 [tea_ownrecipe_seed44] epoch 11/100 loss 0.1276 lr 1.0e-03 (6.6 min)
+8741.4s 225 [tea_ownrecipe_seed44] epoch 12/100 loss 0.1219 lr 1.0e-03 (7.2 min)
+8777.0s 226 [tea_ownrecipe_seed44] epoch 13/100 loss 0.1211 lr 1.0e-03 (7.8 min)
+8812.6s 227 [tea_ownrecipe_seed44] epoch 14/100 loss 0.1149 lr 1.0e-03 (8.4 min)
+8848.6s 228 [tea_ownrecipe_seed44] epoch 15/100 loss 0.1124 lr 1.0e-03 (9.0 min)
+8885.1s 229 [tea_ownrecipe_seed44] epoch 16/100 loss 0.0968 lr 1.0e-03 (9.6 min)
+8921.6s 230 [tea_ownrecipe_seed44] epoch 17/100 loss 0.1023 lr 1.0e-03 (10.2 min)
+8958.3s 231 [tea_ownrecipe_seed44] epoch 18/100 loss 0.0852 lr 1.0e-03 (10.8 min)
+8994.7s 232 [tea_ownrecipe_seed44] epoch 19/100 loss 0.0910 lr 1.0e-03 (11.4 min)
+9031.5s 233 [tea_ownrecipe_seed44] epoch 20/100 loss 0.0902 lr 1.0e-03 (12.1 min)
+9068.2s 234 [tea_ownrecipe_seed44] epoch 21/100 loss 0.0883 lr 1.0e-03 (12.7 min)
+9104.4s 235 [tea_ownrecipe_seed44] epoch 22/100 loss 0.0742 lr 1.0e-03 (13.3 min)
+9140.5s 236 [tea_ownrecipe_seed44] epoch 23/100 loss 0.0740 lr 1.0e-03 (13.9 min)
+9176.9s 237 [tea_ownrecipe_seed44] epoch 24/100 loss 0.0850 lr 1.0e-03 (14.5 min)
+9212.7s 238 [tea_ownrecipe_seed44] epoch 25/100 loss 0.0693 lr 1.0e-03 (15.1 min)
+9248.8s 239 [tea_ownrecipe_seed44] epoch 26/100 loss 0.0631 lr 1.0e-03 (15.7 min)
+9285.2s 240 [tea_ownrecipe_seed44] epoch 27/100 loss 0.0663 lr 1.0e-03 (16.3 min)
+9321.3s 241 [tea_ownrecipe_seed44] epoch 28/100 loss 0.0710 lr 1.0e-03 (16.9 min)
+9357.5s 242 [tea_ownrecipe_seed44] epoch 29/100 loss 0.0732 lr 1.0e-03 (17.5 min)
+9393.6s 243 [tea_ownrecipe_seed44] epoch 30/100 loss 0.0576 lr 1.0e-03 (18.1 min)
+9429.4s 244 [tea_ownrecipe_seed44] epoch 31/100 loss 0.0605 lr 1.0e-03 (18.7 min)
+9465.4s 245 [tea_ownrecipe_seed44] epoch 32/100 loss 0.0616 lr 1.0e-03 (19.3 min)
+9501.6s 246 [tea_ownrecipe_seed44] epoch 33/100 loss 0.0482 lr 1.0e-03 (19.9 min)
+9537.7s 247 [tea_ownrecipe_seed44] epoch 34/100 loss 0.0507 lr 1.0e-03 (20.5 min)
+9573.7s 248 [tea_ownrecipe_seed44] epoch 35/100 loss 0.0550 lr 1.0e-03 (21.1 min)
+9609.5s 249 [tea_ownrecipe_seed44] epoch 36/100 loss 0.0488 lr 1.0e-03 (21.7 min)
+9645.4s 250 [tea_ownrecipe_seed44] epoch 37/100 loss 0.0513 lr 1.0e-03 (22.3 min)
+9681.3s 251 [tea_ownrecipe_seed44] epoch 38/100 loss 0.0462 lr 1.0e-03 (22.9 min)
+9716.9s 252 [tea_ownrecipe_seed44] epoch 39/100 loss 0.0545 lr 1.0e-03 (23.5 min)
+9752.7s 253 [tea_ownrecipe_seed44] epoch 40/100 loss 0.0510 lr 1.0e-03 (24.1 min)
+9788.7s 254 [tea_ownrecipe_seed44] epoch 41/100 loss 0.0472 lr 1.0e-03 (24.7 min)
+9825.2s 255 [tea_ownrecipe_seed44] epoch 42/100 loss 0.0357 lr 1.0e-03 (25.3 min)
+9861.6s 256 [tea_ownrecipe_seed44] epoch 43/100 loss 0.0443 lr 1.0e-03 (25.9 min)
+9897.4s 257 [tea_ownrecipe_seed44] epoch 44/100 loss 0.0440 lr 1.0e-03 (26.5 min)
+9933.3s 258 [tea_ownrecipe_seed44] epoch 45/100 loss 0.0435 lr 1.0e-03 (27.1 min)
+9969.0s 259 [tea_ownrecipe_seed44] epoch 46/100 loss 0.0397 lr 1.0e-03 (27.7 min)
+10004.9s 260 [tea_ownrecipe_seed44] epoch 47/100 loss 0.0463 lr 1.0e-03 (28.3 min)
+10040.5s 261 [tea_ownrecipe_seed44] epoch 48/100 loss 0.0315 lr 1.0e-03 (28.9 min)
+10076.2s 262 [tea_ownrecipe_seed44] epoch 49/100 loss 0.0404 lr 1.0e-03 (29.5 min)
+10112.2s 263 [tea_ownrecipe_seed44] epoch 50/100 loss 0.0345 lr 1.0e-03 (30.1 min)
+10148.0s 264 [tea_ownrecipe_seed44] epoch 51/100 loss 0.0364 lr 1.0e-03 (30.7 min)
+10184.0s 265 [tea_ownrecipe_seed44] epoch 52/100 loss 0.0421 lr 1.0e-03 (31.3 min)
+10219.8s 266 [tea_ownrecipe_seed44] epoch 53/100 loss 0.0382 lr 1.0e-03 (31.9 min)
+10255.6s 267 [tea_ownrecipe_seed44] epoch 54/100 loss 0.0353 lr 1.0e-03 (32.5 min)
+10292.4s 268 [tea_ownrecipe_seed44] epoch 55/100 loss 0.0310 lr 1.0e-03 (33.1 min)
+10329.6s 269 [tea_ownrecipe_seed44] epoch 56/100 loss 0.0372 lr 1.0e-03 (33.7 min)
+10367.3s 270 [tea_ownrecipe_seed44] epoch 57/100 loss 0.0280 lr 1.0e-03 (34.3 min)
+10404.7s 271 [tea_ownrecipe_seed44] epoch 58/100 loss 0.0337 lr 1.0e-03 (34.9 min)
+10440.9s 272 [tea_ownrecipe_seed44] epoch 59/100 loss 0.0416 lr 1.0e-03 (35.5 min)
+10476.7s 273 [tea_ownrecipe_seed44] epoch 60/100 loss 0.0239 lr 1.0e-03 (36.1 min)
+10512.5s 274 [tea_ownrecipe_seed44] epoch 61/100 loss 0.0352 lr 1.0e-03 (36.7 min)
+10548.0s 275 [tea_ownrecipe_seed44] epoch 62/100 loss 0.0309 lr 1.0e-03 (37.3 min)
+10583.3s 276 [tea_ownrecipe_seed44] epoch 63/100 loss 0.0351 lr 1.0e-03 (37.9 min)
+10619.0s 277 [tea_ownrecipe_seed44] epoch 64/100 loss 0.0276 lr 1.0e-03 (38.5 min)
+10654.9s 278 [tea_ownrecipe_seed44] epoch 65/100 loss 0.0369 lr 1.0e-03 (39.1 min)
+10690.6s 279 [tea_ownrecipe_seed44] epoch 66/100 loss 0.0252 lr 1.0e-03 (39.7 min)
+10726.6s 280 [tea_ownrecipe_seed44] epoch 67/100 loss 0.0245 lr 1.0e-03 (40.3 min)
+10762.6s 281 [tea_ownrecipe_seed44] epoch 68/100 loss 0.0265 lr 1.0e-03 (40.9 min)
+10798.6s 282 [tea_ownrecipe_seed44] epoch 69/100 loss 0.0337 lr 1.0e-03 (41.5 min)
+10834.9s 283 [tea_ownrecipe_seed44] epoch 70/100 loss 0.0282 lr 1.0e-03 (42.1 min)
+10871.1s 284 [tea_ownrecipe_seed44] epoch 71/100 loss 0.0265 lr 1.0e-03 (42.7 min)
+10907.6s 285 [tea_ownrecipe_seed44] epoch 72/100 loss 0.0358 lr 1.0e-03 (43.3 min)
+10943.7s 286 [tea_ownrecipe_seed44] epoch 73/100 loss 0.0241 lr 1.0e-03 (43.9 min)
+10979.6s 287 [tea_ownrecipe_seed44] epoch 74/100 loss 0.0273 lr 1.0e-03 (44.5 min)
+11015.7s 288 [tea_ownrecipe_seed44] epoch 75/100 loss 0.0269 lr 1.0e-03 (45.1 min)
+11051.4s 289 [tea_ownrecipe_seed44] epoch 76/100 loss 0.0239 lr 5.0e-04 (45.7 min)
+11087.1s 290 [tea_ownrecipe_seed44] epoch 77/100 loss 0.0180 lr 5.0e-04 (46.3 min)
+11122.8s 291 [tea_ownrecipe_seed44] epoch 78/100 loss 0.0106 lr 5.0e-04 (46.9 min)
+11158.3s 292 [tea_ownrecipe_seed44] epoch 79/100 loss 0.0059 lr 5.0e-04 (47.5 min)
+11194.2s 293 [tea_ownrecipe_seed44] epoch 80/100 loss 0.0100 lr 5.0e-04 (48.1 min)
+11229.8s 294 [tea_ownrecipe_seed44] epoch 81/100 loss 0.0045 lr 5.0e-04 (48.7 min)
+11265.7s 295 [tea_ownrecipe_seed44] epoch 82/100 loss 0.0118 lr 5.0e-04 (49.3 min)
+11301.4s 296 [tea_ownrecipe_seed44] epoch 83/100 loss 0.0102 lr 5.0e-04 (49.9 min)
+11337.3s 297 [tea_ownrecipe_seed44] epoch 84/100 loss 0.0077 lr 5.0e-04 (50.5 min)
+11373.1s 298 [tea_ownrecipe_seed44] epoch 85/100 loss 0.0084 lr 5.0e-04 (51.1 min)
+11408.7s 299 [tea_ownrecipe_seed44] epoch 86/100 loss 0.0072 lr 5.0e-04 (51.7 min)
+11444.2s 300 [tea_ownrecipe_seed44] epoch 87/100 loss 0.0090 lr 5.0e-04 (52.3 min)
+11479.7s 301 [tea_ownrecipe_seed44] epoch 88/100 loss 0.0057 lr 5.0e-04 (52.9 min)
+11515.3s 302 [tea_ownrecipe_seed44] epoch 89/100 loss 0.0127 lr 5.0e-04 (53.5 min)
+11550.9s 303 [tea_ownrecipe_seed44] epoch 90/100 loss 0.0068 lr 5.0e-04 (54.0 min)
+11586.4s 304 [tea_ownrecipe_seed44] epoch 91/100 loss 0.0046 lr 5.0e-04 (54.6 min)
+11622.0s 305 [tea_ownrecipe_seed44] epoch 92/100 loss 0.0113 lr 5.0e-04 (55.2 min)
+11657.5s 306 [tea_ownrecipe_seed44] epoch 93/100 loss 0.0078 lr 5.0e-04 (55.8 min)
+11692.9s 307 [tea_ownrecipe_seed44] epoch 94/100 loss 0.0068 lr 5.0e-04 (56.4 min)
+11728.2s 308 [tea_ownrecipe_seed44] epoch 95/100 loss 0.0088 lr 5.0e-04 (57.0 min)
+11763.6s 309 [tea_ownrecipe_seed44] epoch 96/100 loss 0.0095 lr 5.0e-04 (57.6 min)
+11798.9s 310 [tea_ownrecipe_seed44] epoch 97/100 loss 0.0057 lr 2.5e-04 (58.2 min)
+11834.5s 311 [tea_ownrecipe_seed44] epoch 98/100 loss 0.0029 lr 2.5e-04 (58.8 min)
+11870.0s 312 [tea_ownrecipe_seed44] epoch 99/100 loss 0.0030 lr 2.5e-04 (59.4 min)
+11905.3s 313 [tea_ownrecipe_seed44] epoch 100/100 loss 0.0027 lr 2.5e-04 (60.0 min)
+11975.4s 314 [m-EfficientNetB0-ECA (Lien & Lai) | seed 44] clean 98.09 | seen worst 71.67 | unseen worst 26.3 | failed-mask 96.33
+11975.4s 315 done in 61.1 min
+11975.4s 316 runs finished in 195.8 min
+11995.5s 317 {
+11995.5s 318 "H3": true,
+11995.5s 319 "H4": "inconclusive",
+11995.5s 320 "H5": false,
+11995.5s 321 "H9a": false
+11995.5s 322 }
+12057.0s 323 H6: True | LFN attribution in box but outside leaf: 0.393
+12057.4s 324 sealed sets untouched: True
+12057.5s 325 zipped → /kaggle/working/nb3g2_outputs.zip
+12063.7s 326 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+12063.7s 327 cells[i][c] = re.sub('\\\\\|', '|', cell)
+12063.8s 328 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+12063.8s 329 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+12064.6s 330 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+12064.7s 331 [NbConvertApp] Writing 702473 bytes to __notebook__.ipynb
+12067.2s 332 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+12068.1s 333 [NbConvertApp] Support files will be in __results___files/
+12068.1s 334 [NbConvertApp] Making directory __results___files
+12068.1s 335 [NbConvertApp] Making directory __results___files
+12068.1s 336 [NbConvertApp] Writing 742590 bytes to __results__.html

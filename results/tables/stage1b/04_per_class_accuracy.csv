@@ -1,0 +1,8 @@
+label,A_self_qc,A_swap2_qc,B_self_qc,B_swap2_qc
+algal_spot,96.4,49.5,93.9,53.6
+brown_blight,96.0,47.4,96.8,47.0
+gray_blight,97.2,70.3,95.1,74.9
+healthy,91.8,89.9,89.2,88.4
+helopeltis,98.8,93.4,98.8,91.8
+red_rust,99.7,56.3,99.0,41.6
+red_spider,96.5,50.0,96.5,50.0

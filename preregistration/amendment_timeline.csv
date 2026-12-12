@@ -1,0 +1,17 @@
+notebook,governing_entry,entry_written_utc,what_it_ran,kaggle_version_date,kaggle_version_link
+"EDA Parts 1, 2, 2b and split",before any entry,--,"Data cleaning, duplicate groups and split (no model results)","December 5, 2026 at 4:23 PM",Version-4
+Step 1,Pre-registration (original),2026-12-05T13:27:59+00:00,"Stage 1: resolution, frequency, leave-one-background-out","December 5, 2026 at 7:27 PM",Version-1
+Step 1b,A1,2026-12-05T16:36:45+00:00,Stage 1: background swap rebuilt without inpainting,"December 5, 2026 at 10:36 PM",Version-2
+Step 1c,A2,2026-12-05T17:37:29+00:00,Stage 1: ClothRand on held-out background types,"December 5, 2026 at 11:37 PM",Version-1
+Notebook 2,A3,2026-12-05T19:27:41+00:00,Stage 2: twelve-model screening,"December 6, 2026 at 1:27 AM",Version-3
+Notebook 3 Part 1 (3a),A4,2026-12-06T02:28:05+00:00,"Stage 3: LeafFocusNet pilot, own-recipe tea model, LabCrop + MobileNetV3-S","December 6, 2026 at 8:27 AM",Version-2
+Notebook 3 Part 1b,diagnostic_rules/part1b_bright_diagnostic_rules.json,2026-12-06T15:42:43+00:00,Stage 3: diagnostic of the bright-surface drop; interpretation rules saved in a separate file before the results; decides nothing on its own (fix fixed in A5),"December 6, 2026 at 9:42 PM",Version-5
+Notebook 3 Part 1c,A5,2026-12-06T16:25:20+00:00,Stage 3: classifier retrained on randomised crops,"December 6, 2026 at 10:25 PM",Version-4
+Notebook 3 Part 2a,A6,2026-12-06T17:54:09+00:00,Stage 3: ablations Ab0-Ab5,"December 6, 2026 at 11:53 PM",Version-2
+Notebook 3 Part 2a-ii,A7,2026-12-07T05:39:53+00:00,Stage 4: held-out surfaces,"December 7, 2026 at 11:39 AM",Version-3
+Notebook 3 Part 2a-iii,diagnostic_rules/part2a_iii_locator_iou_rules.json,2026-12-07T07:52:36+00:00,"Stage 4: locator mask quality on held-out surfaces; rules saved in a separate file before the analysis; descriptive, no decision depends on it"," December 7, 2026 at 1:49 PM",Version-7
+Notebook 3 Part 2b-1,A8,2026-12-07T14:01:10+00:00,Stage 5: seeds 42 (LabCrop at 30 epochs) and 43,"December 7, 2026 at 8:00 PM",Version-2
+Notebook 3 Part 2b-2,A8,2026-12-07T14:01:10+00:00,"Stage 5: seed 44, three-seed aggregation, formal tests, latency, Grad-CAM","December 8, 2026 at 12:38 AM",Version-2
+Notebook 3 Part 2c,A8,2026-12-07T14:01:10+00:00,Stage 5: Grad-CAM figures (validation only),"December 8, 2026 at 10:09 AM",Version-1
+Notebook 4,A9,2026-12-08T04:47:55+00:00,"Stage 6: single evaluation of the sealed test and external sets; H7, H8, H9(b)","December 8, 2026 at 10:47 AM",Version-1
+Notebook 5,not pre-registered,--,Stage 7: post-hoc exploratory analysis of saved predictions,"December 8, 2026 at 9:19 PM",Version-1

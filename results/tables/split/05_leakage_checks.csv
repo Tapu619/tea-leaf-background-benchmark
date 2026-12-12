@@ -1,0 +1,9 @@
+check,value,out_of
+groups crossing splits,0.0,
+identical files across splits,0.0,
+candidate pairs with SSCD >= 0.90 split across train/val/test,0.0,66.0
+candidate pairs with SSCD >= 0.80 split across train/val/test,43.0,2978.0
+candidate pairs with DINOv2 >= 0.98 split across train/val/test,0.0,75.0
+candidate pairs with DINOv2 >= 0.97 split across train/val/test,13.0,344.0
+median of max SSCD val→train (among stored neighbours),0.688,
+median of max SSCD test→train (among stored neighbours),0.688,

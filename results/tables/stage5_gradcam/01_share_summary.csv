@@ -1,0 +1,5 @@
+model,mean_share,median_share,accuracy,chance_share (mean leaf area)
+LeafFocusNet,0.607,0.616,0.973,0.105
+MobileNetV3-S + BroadRand,0.257,0.271,0.972,0.105
+MobileNetV3-L,0.434,0.431,0.983,0.105
+MobileNetV3-L + ClothRand,0.449,0.447,0.975,0.105

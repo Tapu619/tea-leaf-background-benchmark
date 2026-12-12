@@ -1,0 +1,4 @@
+comparison,point_raw,boot_mean,ci_lo,ci_hi,ci_excludes_0,direction
+LeafFocusNet - MobileNetV3-S + BroadRand,0.35,0.35,0.334,0.368,True,above_0
+LeafFocusNet - MobileNetV3-L,0.174,0.174,0.153,0.198,True,above_0
+LeafFocusNet - MobileNetV3-L + ClothRand,0.158,0.158,0.143,0.175,True,above_0

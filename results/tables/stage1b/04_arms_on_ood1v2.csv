@@ -1,0 +1,4 @@
+arm,val_all_macroF1,val_all_n,val_qc_macroF1,val_qc_n,self_qc_macroF1,self_qc_n,swap2_qc_macroF1,swap2_qc_n,background_effect_self_minus_swap,pasting_effect_valqc_minus_self
+A,98.19,1951,98.22,1743,96.65,1743,65.51,1743,31.14,1.57
+B,97.14,1951,97.05,1743,95.58,1743,64.08,1743,31.5,1.47
+C,96.69,1951,96.84,1743,96.84,1743,96.84,1743,0.0,0.0

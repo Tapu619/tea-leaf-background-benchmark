@@ -1,0 +1,6 @@
+label,images,groups,imgs_per_group
+algal_spot,198,30,6.6
+brown_blight,192,58,3.31
+gray_blight,186,57,3.26
+healthy,200,59,3.39
+red_spot,191,57,3.35

@@ -1,0 +1,15 @@
+dataset,T,imgs_with_a_twin,pct_with_twin,n_groups,multi_img_groups,largest_group,groups_with_mixed_labels
+primary,0,388,2.97,12798,101,32,65
+primary,2,1873,14.31,11445,233,1241,155
+primary,4,4836,36.96,8565,316,4090,220
+primary,6,8673,66.28,4600,188,8233,114
+primary,8,11515,88.0,1624,54,11397,32
+primary,10,12687,96.96,406,8,12671,3
+primary,12,13019,99.5,70,4,13013,2
+external,0,111,11.48,906,50,6,9
+external,2,156,16.13,860,49,20,16
+external,4,288,29.78,753,74,57,44
+external,6,527,54.5,512,72,180,49
+external,8,760,78.59,235,28,441,14
+external,10,903,93.38,69,5,894,3
+external,12,951,98.35,17,1,951,1

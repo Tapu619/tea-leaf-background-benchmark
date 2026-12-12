@@ -1,0 +1,195 @@
+8.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 3 0.00s - to python to disable frozen modules.
+8.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 7 0.00s - to python to disable frozen modules.
+9.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.7s 9 Amendment A3 appended (UTC 2026-12-05T19:27:41+00:00)
+54.5s 10 device=cuda | train=9204 val=1951 | swap-v2 recipients=1743 | models: ALL
+99.0s 11 train QC in 0.7 min | mask_pass 91.7% | background pool sizes {np.int64(0): 7451, np.int64(1): 4352, np.int64(2): 7939, np.int64(3): 5875}
+159.4s 12 {'clean_all': 1951, 'clean_qc': 1743, 'control': 1743, 'swap2': 1743, 'bright': 1743, 'black': 1743}
+161.0s 13 === A: A: MobileNetV3-L ===
+161.2s 14 Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_large-5c1a4163.pth
+161.3s 15 0%|          | 0.00/21.1M [00:00<?, ?B/s]
+161.4s 16 0%|          | 0.00/21.1M [00:00<?, ?B/s] 53%|█████▎    | 11.2M/21.1M [00:00<00:00, 117MB/s]
+161.4s 17 53%|█████▎    | 11.2M/21.1M [00:00<00:00, 117MB/s]100%|██████████| 21.1M/21.1M [00:00<00:00, 155MB/s]
+161.5s 18 100%|██████████| 21.1M/21.1M [00:00<00:00, 155MB/s]
+161.5s 19 
+161.5s 20 
+164.2s 21 loaded checkpoint /kaggle/input/notebooks/tishitapu/notebook-1b/step1b_checkpoints/armA_256_seed42.pt
+206.8s 22 {'clean_all_F1': np.float64(98.19), 'swap2_F1': np.float64(65.51), 'bright_F1': np.float64(81.84), 'black_F1': np.float64(44.6), 'params_M': 4.211, 'gflops': 0.28, 'cpu_ms': 32.8}
+206.8s 23 === B: B: + mask-guided pooling ===
+209.0s 24 loaded checkpoint /kaggle/input/notebooks/tishitapu/notebook-1b/step1b_checkpoints/armB_256_seed42.pt
+245.2s 25 {'clean_all_F1': np.float64(97.14), 'swap2_F1': np.float64(64.08), 'bright_F1': np.float64(76.79), 'black_F1': np.float64(47.73), 'params_M': 4.211, 'gflops': 0.28, 'cpu_ms': 33.6}
+245.3s 26 === C: C: Lab-mask leaf crop ===
+247.5s 27 loaded checkpoint /kaggle/input/notebooks/tishitapu/notebook-1b/step1b_checkpoints/armC_256_seed42.pt
+302.7s 28 {'clean_all_F1': np.float64(96.69), 'swap2_F1': np.float64(96.84), 'bright_F1': np.float64(96.84), 'black_F1': np.float64(96.84), 'params_M': 4.211, 'gflops': 0.28, 'cpu_ms': 32.3}
+302.8s 29 === D: D: + background randomisation ===
+361.4s 30 [D] epoch 1/10 loss 1.0833 (0.9 min)
+416.1s 31 [D] epoch 2/10 loss 0.6305 (1.9 min)
+470.4s 32 [D] epoch 3/10 loss 0.5710 (2.8 min)
+524.9s 33 [D] epoch 4/10 loss 0.5415 (3.7 min)
+578.7s 34 [D] epoch 5/10 loss 0.5208 (4.6 min)
+632.6s 35 [D] epoch 6/10 loss 0.5070 (5.5 min)
+686.3s 36 [D] epoch 7/10 loss 0.4946 (6.4 min)
+740.3s 37 [D] epoch 8/10 loss 0.4874 (7.3 min)
+793.9s 38 [D] epoch 9/10 loss 0.4784 (8.2 min)
+847.4s 39 [D] epoch 10/10 loss 0.4762 (9.0 min)
+883.1s 40 {'clean_all_F1': np.float64(97.42), 'swap2_F1': np.float64(96.47), 'bright_F1': np.float64(92.36), 'black_F1': np.float64(61.97), 'params_M': 4.211, 'gflops': 0.28, 'cpu_ms': 31.8}
+883.2s 41 === mnv3S: mnv3S ===
+883.3s 42 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+883.3s 43 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+883.4s 44 0%|          | 0.00/9.83M [00:00<?, ?B/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 137MB/s]
+883.4s 45 100%|██████████| 9.83M/9.83M [00:00<00:00, 137MB/s]
+883.4s 46 
+883.4s 47 
+921.9s 48 [mnv3S] epoch 1/10 loss 1.1761 (0.6 min)
+958.8s 49 [mnv3S] epoch 2/10 loss 0.6548 (1.3 min)
+995.9s 50 [mnv3S] epoch 3/10 loss 0.5823 (1.9 min)
+1032.8s 51 [mnv3S] epoch 4/10 loss 0.5586 (2.5 min)
+1069.7s 52 [mnv3S] epoch 5/10 loss 0.5310 (3.1 min)
+1106.7s 53 [mnv3S] epoch 6/10 loss 0.5220 (3.7 min)
+1144.0s 54 [mnv3S] epoch 7/10 loss 0.5084 (4.3 min)
+1181.3s 55 [mnv3S] epoch 8/10 loss 0.5027 (5.0 min)
+1218.6s 56 [mnv3S] epoch 9/10 loss 0.4969 (5.6 min)
+1255.7s 57 [mnv3S] epoch 10/10 loss 0.4954 (6.2 min)
+1289.8s 58 {'clean_all_F1': np.float64(96.95), 'swap2_F1': np.float64(55.49), 'bright_F1': np.float64(67.19), 'black_F1': np.float64(36.79), 'params_M': 1.525, 'gflops': 0.072, 'cpu_ms': 13.7}
+1289.8s 59 === effb0: effb0 ===
+1290.0s 60 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+1290.0s 61 0%|          | 0.00/20.5M [00:00<?, ?B/s]
+1290.1s 62 0%|          | 0.00/20.5M [00:00<?, ?B/s] 60%|█████▉    | 12.2M/20.5M [00:00<00:00, 128MB/s]
+1290.1s 63 60%|█████▉    | 12.2M/20.5M [00:00<00:00, 128MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 160MB/s]
+1290.2s 64 100%|██████████| 20.5M/20.5M [00:00<00:00, 160MB/s]
+1290.2s 65 
+1290.2s 66 
+1332.5s 67 [effb0] epoch 1/10 loss 1.0781 (0.7 min)
+1372.5s 68 [effb0] epoch 2/10 loss 0.5972 (1.4 min)
+1412.9s 69 [effb0] epoch 3/10 loss 0.5446 (2.0 min)
+1453.0s 70 [effb0] epoch 4/10 loss 0.5200 (2.7 min)
+1492.8s 71 [effb0] epoch 5/10 loss 0.4959 (3.4 min)
+1532.9s 72 [effb0] epoch 6/10 loss 0.4901 (4.0 min)
+1573.1s 73 [effb0] epoch 7/10 loss 0.4806 (4.7 min)
+1613.0s 74 [effb0] epoch 8/10 loss 0.4758 (5.4 min)
+1653.1s 75 [effb0] epoch 9/10 loss 0.4682 (6.0 min)
+1693.0s 76 [effb0] epoch 10/10 loss 0.4688 (6.7 min)
+1729.5s 77 {'clean_all_F1': np.float64(97.79), 'swap2_F1': np.float64(68.15), 'bright_F1': np.float64(79.41), 'black_F1': np.float64(81.19), 'params_M': 4.017, 'gflops': 0.502, 'cpu_ms': 34.0}
+1729.6s 78 === ghostnet: ghostnet ===
+1770.5s 79 [ghostnet] epoch 1/10 loss 1.1003 (0.6 min)
+1807.7s 80 [ghostnet] epoch 2/10 loss 0.5891 (1.3 min)
+1844.8s 81 [ghostnet] epoch 3/10 loss 0.5390 (1.9 min)
+1883.0s 82 [ghostnet] epoch 4/10 loss 0.5157 (2.5 min)
+1920.8s 83 [ghostnet] epoch 5/10 loss 0.4908 (3.2 min)
+1958.2s 84 [ghostnet] epoch 6/10 loss 0.4834 (3.8 min)
+1995.9s 85 [ghostnet] epoch 7/10 loss 0.4748 (4.4 min)
+2033.5s 86 [ghostnet] epoch 8/10 loss 0.4710 (5.0 min)
+2070.9s 87 [ghostnet] epoch 9/10 loss 0.4648 (5.7 min)
+2108.7s 88 [ghostnet] epoch 10/10 loss 0.4660 (6.3 min)
+2145.8s 89 {'clean_all_F1': np.float64(96.25), 'swap2_F1': np.float64(60.22), 'bright_F1': np.float64(72.88), 'black_F1': np.float64(76.74), 'params_M': 3.91, 'gflops': 0.182, 'cpu_ms': 36.4}
+2145.9s 90 === shufflenetv2: shufflenetv2 ===
+2146.0s 91 Downloading: "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth" to /root/.cache/torch/hub/checkpoints/shufflenetv2_x1-5666bf0f80.pth
+2146.0s 92 0%|          | 0.00/8.79M [00:00<?, ?B/s]
+2146.1s 93 0%|          | 0.00/8.79M [00:00<?, ?B/s] 64%|██████▍   | 5.62M/8.79M [00:00<00:00, 56.6MB/s]
+2146.1s 94 64%|██████▍   | 5.62M/8.79M [00:00<00:00, 56.6MB/s]100%|██████████| 8.79M/8.79M [00:00<00:00, 77.7MB/s]
+2146.1s 95 100%|██████████| 8.79M/8.79M [00:00<00:00, 77.7MB/s]
+2146.1s 96 
+2146.1s 97 
+2184.0s 98 [shufflenetv2] epoch 1/10 loss 1.4891 (0.6 min)
+2221.0s 99 [shufflenetv2] epoch 2/10 loss 0.6533 (1.2 min)
+2258.1s 100 [shufflenetv2] epoch 3/10 loss 0.5813 (1.9 min)
+2295.2s 101 [shufflenetv2] epoch 4/10 loss 0.5588 (2.5 min)
+2332.4s 102 [shufflenetv2] epoch 5/10 loss 0.5317 (3.1 min)
+2369.7s 103 [shufflenetv2] epoch 6/10 loss 0.5247 (3.7 min)
+2406.9s 104 [shufflenetv2] epoch 7/10 loss 0.5161 (4.3 min)
+2444.0s 105 [shufflenetv2] epoch 8/10 loss 0.5056 (5.0 min)
+2481.0s 106 [shufflenetv2] epoch 9/10 loss 0.5023 (5.6 min)
+2518.3s 107 [shufflenetv2] epoch 10/10 loss 0.5013 (6.2 min)
+2552.8s 108 {'clean_all_F1': np.float64(96.94), 'swap2_F1': np.float64(67.17), 'bright_F1': np.float64(67.88), 'black_F1': np.float64(73.35), 'params_M': 1.261, 'gflops': 0.188, 'cpu_ms': 23.9}
+2552.9s 109 === mobilevit_xs: mobilevit_xs ===
+2553.0s 110 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2553.0s 111 
+2553.0s 112 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2600.8s 113 [mobilevit_xs] epoch 1/10 loss 1.2878 (0.8 min)
+2644.4s 114 [mobilevit_xs] epoch 2/10 loss 0.6308 (1.5 min)
+2688.5s 115 [mobilevit_xs] epoch 3/10 loss 0.5628 (2.2 min)
+2732.6s 116 [mobilevit_xs] epoch 4/10 loss 0.5418 (3.0 min)
+2776.3s 117 [mobilevit_xs] epoch 5/10 loss 0.5170 (3.7 min)
+2820.2s 118 [mobilevit_xs] epoch 6/10 loss 0.5093 (4.4 min)
+2864.1s 119 [mobilevit_xs] epoch 7/10 loss 0.4976 (5.2 min)
+2907.9s 120 [mobilevit_xs] epoch 8/10 loss 0.4882 (5.9 min)
+2951.7s 121 [mobilevit_xs] epoch 9/10 loss 0.4829 (6.6 min)
+2995.6s 122 [mobilevit_xs] epoch 10/10 loss 0.4814 (7.4 min)
+3034.0s 123 {'clean_all_F1': np.float64(97.47), 'swap2_F1': np.float64(66.34), 'bright_F1': np.float64(80.16), 'black_F1': np.float64(75.51), 'params_M': 1.936, 'gflops': 0.908, 'cpu_ms': 48.6}
+3034.1s 124 === tea_effb0_eca: tea_effb0_eca ===
+3073.5s 125 [tea_effb0_eca] epoch 1/10 loss 1.3017 (0.7 min)
+3112.4s 126 [tea_effb0_eca] epoch 2/10 loss 0.7596 (1.3 min)
+3151.6s 127 [tea_effb0_eca] epoch 3/10 loss 0.6530 (2.0 min)
+3190.7s 128 [tea_effb0_eca] epoch 4/10 loss 0.6134 (2.6 min)
+3229.5s 129 [tea_effb0_eca] epoch 5/10 loss 0.5838 (3.3 min)
+3268.9s 130 [tea_effb0_eca] epoch 6/10 loss 0.5682 (3.9 min)
+3308.3s 131 [tea_effb0_eca] epoch 7/10 loss 0.5529 (4.6 min)
+3347.5s 132 [tea_effb0_eca] epoch 8/10 loss 0.5465 (5.2 min)
+3387.0s 133 [tea_effb0_eca] epoch 9/10 loss 0.5388 (5.9 min)
+3426.1s 134 [tea_effb0_eca] epoch 10/10 loss 0.5348 (6.5 min)
+3462.3s 135 {'clean_all_F1': np.float64(95.59), 'swap2_F1': np.float64(61.12), 'bright_F1': np.float64(34.52), 'black_F1': np.float64(50.69), 'params_M': 1.182, 'gflops': 0.362, 'cpu_ms': 29.0}
+3462.4s 136 === resnet50: resnet50 ===
+3462.8s 137 Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+3462.8s 138 0%|          | 0.00/97.8M [00:00<?, ?B/s]
+3462.9s 139 0%|          | 0.00/97.8M [00:00<?, ?B/s] 11%|█         | 10.4M/97.8M [00:00<00:00, 109MB/s]
+3463.0s 140 11%|█         | 10.4M/97.8M [00:00<00:00, 109MB/s] 29%|██▉       | 28.2M/97.8M [00:00<00:00, 155MB/s]
+3463.1s 141 29%|██▉       | 28.2M/97.8M [00:00<00:00, 155MB/s] 48%|████▊     | 47.1M/97.8M [00:00<00:00, 174MB/s]
+3463.2s 142 48%|████▊     | 47.1M/97.8M [00:00<00:00, 174MB/s] 67%|██████▋   | 65.5M/97.8M [00:00<00:00, 181MB/s]
+3463.3s 143 67%|██████▋   | 65.5M/97.8M [00:00<00:00, 181MB/s] 86%|████████▌ | 83.8M/97.8M [00:00<00:00, 185MB/s]
+3463.3s 144 86%|████████▌ | 83.8M/97.8M [00:00<00:00, 185MB/s]100%|██████████| 97.8M/97.8M [00:00<00:00, 183MB/s]
+3463.4s 145 100%|██████████| 97.8M/97.8M [00:00<00:00, 183MB/s]
+3463.4s 146 
+3463.4s 147 
+3513.2s 148 [resnet50] epoch 1/10 loss 0.9748 (0.8 min)
+3561.0s 149 [resnet50] epoch 2/10 loss 0.5936 (1.6 min)
+3608.7s 150 [resnet50] epoch 3/10 loss 0.5389 (2.4 min)
+3656.7s 151 [resnet50] epoch 4/10 loss 0.5213 (3.2 min)
+3704.4s 152 [resnet50] epoch 5/10 loss 0.4956 (4.0 min)
+3752.3s 153 [resnet50] epoch 6/10 loss 0.4822 (4.8 min)
+3800.2s 154 [resnet50] epoch 7/10 loss 0.4725 (5.6 min)
+3848.5s 155 [resnet50] epoch 8/10 loss 0.4624 (6.4 min)
+3896.4s 156 [resnet50] epoch 9/10 loss 0.4587 (7.2 min)
+3944.3s 157 [resnet50] epoch 10/10 loss 0.4574 (8.0 min)
+3986.9s 158 {'clean_all_F1': np.float64(97.62), 'swap2_F1': np.float64(80.53), 'bright_F1': np.float64(89.89), 'black_F1': np.float64(88.88), 'params_M': 23.522, 'gflops': 5.338, 'cpu_ms': 88.9}
+3987.1s 159 === convnext_t: convnext_t ===
+3987.6s 160 Downloading: "https://download.pytorch.org/models/convnext_tiny-983f1562.pth" to /root/.cache/torch/hub/checkpoints/convnext_tiny-983f1562.pth
+3987.6s 161 0%|          | 0.00/109M [00:00<?, ?B/s]
+3987.7s 162 0%|          | 0.00/109M [00:00<?, ?B/s] 14%|█▎        | 15.0M/109M [00:00<00:00, 157MB/s]
+3987.8s 163 14%|█▎        | 15.0M/109M [00:00<00:00, 157MB/s] 33%|███▎      | 35.5M/109M [00:00<00:00, 190MB/s]
+3987.9s 164 33%|███▎      | 35.5M/109M [00:00<00:00, 190MB/s] 51%|█████     | 55.9M/109M [00:00<00:00, 201MB/s]
+3988.0s 165 51%|█████     | 55.9M/109M [00:00<00:00, 201MB/s] 69%|██████▉   | 75.1M/109M [00:00<00:00, 195MB/s]
+3988.1s 166 69%|██████▉   | 75.1M/109M [00:00<00:00, 195MB/s] 86%|████████▌ | 93.9M/109M [00:00<00:00, 193MB/s]
+3988.2s 167 86%|████████▌ | 93.9M/109M [00:00<00:00, 193MB/s]100%|██████████| 109M/109M [00:00<00:00, 194MB/s]
+3988.2s 168 100%|██████████| 109M/109M [00:00<00:00, 194MB/s]
+3988.2s 169 
+3988.2s 170 
+4054.0s 171 [convnext_t] epoch 1/10 loss 0.8541 (1.1 min)
+4113.3s 172 [convnext_t] epoch 2/10 loss 0.5795 (2.1 min)
+4172.2s 173 [convnext_t] epoch 3/10 loss 0.5343 (3.1 min)
+4231.1s 174 [convnext_t] epoch 4/10 loss 0.5154 (4.0 min)
+4290.0s 175 [convnext_t] epoch 5/10 loss 0.4956 (5.0 min)
+4349.1s 176 [convnext_t] epoch 6/10 loss 0.4815 (6.0 min)
+4407.9s 177 [convnext_t] epoch 7/10 loss 0.4707 (7.0 min)
+4466.8s 178 [convnext_t] epoch 8/10 loss 0.4603 (8.0 min)
+4525.8s 179 [convnext_t] epoch 9/10 loss 0.4541 (9.0 min)
+4584.4s 180 [convnext_t] epoch 10/10 loss 0.4556 (9.9 min)
+4627.5s 181 {'clean_all_F1': np.float64(97.79), 'swap2_F1': np.float64(86.18), 'bright_F1': np.float64(93.53), 'black_F1': np.float64(89.93), 'params_M': 27.826, 'gflops': 5.818, 'cpu_ms': 87.8}
+4628.5s 182 Arm C pre-processing (Lab mask + crop, 512 px, CPU): median 15.1 ms per image
+4630.5s 183 zipped → /kaggle/working/nb2_outputs.zip | per-model results: /kaggle/working/nb2_runs | checkpoints: /kaggle/working/nb2_checkpoints
+4630.5s 184 models still to run: none — phase 1 complete
+4636.1s 185 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+4636.1s 186 cells[i][c] = re.sub('\\\\\|', '|', cell)
+4636.2s 187 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+4636.2s 188 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+4637.1s 189 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+4637.2s 190 [NbConvertApp] Writing 262298 bytes to __notebook__.ipynb
+4639.8s 191 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+4640.5s 192 [NbConvertApp] Support files will be in __results___files/
+4640.5s 193 [NbConvertApp] Making directory __results___files
+4640.5s 194 [NbConvertApp] Making directory __results___files
+4640.5s 195 [NbConvertApp] Writing 535489 bytes to __results__.html

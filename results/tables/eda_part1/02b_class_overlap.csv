@@ -1,0 +1,9 @@
+label,in_primary,in_external
+algal_spot,True,True
+brown_blight,True,True
+gray_blight,True,True
+healthy,True,True
+helopeltis,True,False
+red_rust,True,False
+red_spider,True,False
+red_spot,False,True

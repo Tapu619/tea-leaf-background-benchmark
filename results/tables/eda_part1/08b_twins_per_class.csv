@@ -1,0 +1,6 @@
+label,n,median_dist,n_near_dup
+algal_spot,99,28.0,0
+brown_blight,48,26.0,0
+gray_blight,53,28.0,0
+healthy,48,28.0,0
+red_spot,43,26.0,0

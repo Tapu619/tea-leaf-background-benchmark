@@ -1,0 +1,95 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,shadows}
+\definecolor{cData}{HTML}{0072B2}\definecolor{cProc}{HTML}{009E73}\definecolor{cMod}{HTML}{E69F00}
+\definecolor{cEval}{HTML}{CC79A7}\definecolor{cSeal}{HTML}{D55E00}\definecolor{cAna}{HTML}{56B4E9}
+\begin{document}
+\begin{tikzpicture}[font=\sffamily,
+  box/.style={draw=#1!80!black,fill=#1!12,rounded corners=3pt,line width=0.6pt,align=center,inner sep=3pt,
+              minimum height=1.25cm,text width=2.75cm,font=\sffamily\scriptsize,drop shadow={opacity=0.15}},
+  sbox/.style={box=#1,text width=2.05cm,minimum height=1.35cm},
+  tbox/.style={draw=#1!80!black,fill=#1!25,rounded corners=2pt,align=center,inner sep=2pt,minimum height=0.55cm,
+               text width=1.9cm,font=\sffamily\scriptsize},
+  head/.style={font=\sffamily\bfseries\scriptsize,text=#1!70!black},
+  arr/.style={-{Stealth[length=2.2mm]},line width=0.7pt,draw=black!65},
+  band/.style={fill=#1!4,draw=#1!30,rounded corners=5pt,line width=0.5pt},
+  num/.style={circle,fill=black!75,text=white,font=\sffamily\bfseries\tiny,inner sep=1.2pt,minimum size=3.6mm},
+  tag/.style={font=\sffamily\bfseries\tiny,text=black!60}]
+
+% ---------------- Band 1: data ----------------
+\node[box=cData] (P) at (0,0.75) {\textbf{Primary dataset}\\TeaLeafDiseaseBD V3\\13{,}085 images, 7 classes};
+\node[box=cData] (E) at (0,-0.85) {\textbf{External dataset}\\Real-Life Tea V2\\967 images, 5 classes};
+\node[box=cProc] (C) at (3.55,0.75) {\textbf{Cleaning}\\exact copies and\\label conflicts removed};
+\node[box=cProc] (E4) at (3.55,-0.85) {\textbf{4 shared classes}\\exact copies removed\\728 images, 547 groups};
+\node[box=cProc] (G) at (7.1,0.75) {\textbf{Duplicate groups}\\SSCD + DINOv2 links\\13{,}081 images, 6{,}512 groups};
+\node[box=cProc] (S) at (10.65,0.75) {\textbf{Group-aware split}\\70/15/15 within class\\$\times$ background strata};
+\node[tbox=cData] (TR) at (13.85,1.25) {Train 9{,}204};
+\node[tbox=cData] (VA) at (13.85,0.55) {Validation 1{,}951};
+\node[tbox=cSeal] (TE) at (13.85,-0.15) {Test 1{,}926 (sealed)};
+\node[tbox=cSeal] (EX) at (13.85,-0.85) {External 728 (sealed)};
+\draw[arr] (P)--(C); \draw[arr] (C)--(G); \draw[arr] (G)--(S); \draw[arr] (E)--(E4);
+\draw[line width=0.7pt,draw=black!65] (S.east)--(12.55,0.75); \draw[line width=0.7pt,draw=black!65] (12.55,1.25)--(12.55,-0.15);
+\foreach \t in {TR,VA,TE} \draw[arr] (12.55,0|-\t.west)--(\t.west);
+\draw[arr] (E4.east)--(EX.west);
+
+% ---------------- Band 2: interventions and models ----------------
+\node[box=cProc] (M) at (0,-3.25) {\textbf{Leaf mask}\\CIE-Lab + Otsu\\threshold, quality control};
+\node[box=cProc] (CO) at (3.55,-3.25) {\textbf{Compositing}\\real cloth $\cdot$ bright\\black $\cdot$ random colour};
+\node[box=cProc] (R) at (7.1,-3.25) {\textbf{Background randomisation}\\ClothRand ($p=0.5$)\\BroadRand ($p=0.8$)};
+\node[box=cMod,text width=6.0cm,minimum height=1.25cm] (MO) at (12.35,-3.25)
+  {\textbf{Models}\\[1pt]\tiny
+   \begin{tabular}{@{}r@{\ \ }l@{}}
+   whole image: & MobileNetV3-S/-L, 12 screened networks\\
+   hand-crafted isolation: & LabCrop + MobileNetV3-L / -S\\
+   learned isolation: & LeafFocusNet (1.74\,M parameters)\\
+   published tea model: & m-EfficientNetB0-ECA
+   \end{tabular}};
+\draw[arr] (M)--(CO); \draw[arr] (CO)--(R); \draw[arr] (R)--(MO);
+
+% ---------------- Band 3: development on validation ----------------
+\node[box=cEval,text width=2.75cm,minimum height=1.6cm] (EV) at (0,-6.4)
+  {\textbf{Validation test sets}\\clean $\cdot$ failed mask\\seen: swap, bright, black\\unseen: 5 held-out surfaces};
+\node[sbox=cEval] (S1) at (3.25,-6.4) {Shortcut and\\upper-bound\\studies};
+\node[sbox=cEval] (S2) at (5.75,-6.4) {Screening\\12 models\\1 seed};
+\node[sbox=cEval] (S3) at (8.25,-6.4) {LeafFocusNet\\development\\+ ablations};
+\node[sbox=cEval] (S4) at (10.75,-6.4) {Held-out\\surfaces +\\locator diagnosis};
+\node[sbox=cEval] (S5) at (13.25,-6.4) {Confirmatory\\5 models\\3 seeds};
+\foreach \n/\k in {S1/1,S2/2,S3/3,S4/4,S5/5} \node[num] at (\n.north west) {\k};
+\node[tag,below=1pt of S1] {Orig., A1, A2}; \node[tag,below=1pt of S2] {A3}; \node[tag,below=1pt of S3] {A4--A6};
+\node[tag,below=1pt of S4] {A7}; \node[tag,below=1pt of S5] {A8};
+\draw[arr] (EV)--(S1); \draw[arr] (S1)--(S2); \draw[arr] (S2)--(S3); \draw[arr] (S3)--(S4); \draw[arr] (S4)--(S5);
+
+% ---------------- Band 4: sealed evaluation and analysis ----------------
+\node[box=cSeal,text width=3.1cm] (F) at (13.0,-9.1) {\textbf{Final evaluation (once)}\\in-domain test $\cdot$ external\\(white paper / removed)\\random split (H8)};
+\node[box=cAna,text width=4.2cm] (A) at (8.0,-9.1) {\textbf{Analysis}\\macro-F1 $\cdot$ group bootstrap 95\% CIs\\paired tests $\cdot$ CPU latency\\Grad-CAM $\cdot$ locator IoU};
+\node[box=cAna,text width=3.7cm] (PH) at (2.6,-9.1) {\textbf{Post-hoc analysis}\\per-class recall $\cdot$ shared errors\\confidence\\(not pre-registered)};
+\node[num] at (F.north west) {6}; \node[num] at (PH.north west) {7};
+\node[tag,anchor=south east] at (F.north east) {A9};
+\draw[arr] (F)--(A); \draw[arr] (A)--(PH);
+
+% ---------------- links between bands ----------------
+\draw[arr] (TR.east)--++(0.35,0) |- ($(MO.north)+(0,0.3)$) -- (MO.north) ;
+
+\draw[arr] (MO.south)--++(0,-0.55) -| (S4.north); \draw[arr] (MO.south)++(0,-0.55) -| (S2.north);\draw[arr] (MO.south)++(0,-0.55) -| (S5.north); \draw[arr] (MO.south)++(0,-0.55) -| (S3.north); \draw[arr] (MO.south)++(0,-0.55) -| (S1.north);
+\draw[arr,dashed] (TE.east)--++(0.6,0) coordinate (k1) |- (F.east);
+\draw[arr,dashed] (EX.east)--(EX.east-|k1);
+\draw[arr] (S5.east)--++(0.45,0) |- ($(F.north)+(0,0.35)$) -- (F.north);
+
+
+% ---------------- bands (background) ----------------
+\begin{scope}[on background layer]
+\node[band=cData,fit={(P)(E)(TR)(EX)($(P.north west)+(-0.25,0.55)$)}] (B1) {};
+\node[band=cProc,fit={(M)(MO)($(M.north west)+(-0.25,0.5)$)}] (B2) {};
+\node[band=cEval,fit={(EV)(S5)($(EV.north west)+(-0.25,0.75)$)($(S5.south east)+(0.2,-0.35)$)}] (B3) {};
+\node[band=cSeal,fit={(PH)(F)($(PH.north west)+(-0.25,0.6)$)($(F.south east)+(0.2,-0.15)$)}] (B4) {};
+\end{scope}
+\node[head=cData,anchor=north west] at ($(B1.north west)+(0.15,-0.08)$) {1\quad DATA AND LEAK-FREE SPLIT};
+\node[head=cProc,anchor=north west] at ($(B2.north west)+(0.15,-0.08)$) {2\quad BACKGROUND INTERVENTIONS AND MODELS};
+\node[head=cEval,anchor=north west,align=left] at ($(B3.north west)+(0.15,-0.08)$) {3\quad DEVELOPMENT\\\phantom{3}\quad\sffamily\mdseries\tiny training + validation only};
+\node[head=cSeal,anchor=north west] at ($(B4.north west)+(0.15,-0.08)$) {4\quad SEALED EVALUATION AND ANALYSIS};
+% legend
+\node[font=\sffamily\tiny,text=black!65,anchor=north west,align=left] at ($(B4.south west)+(0.1,-0.1)$)
+ {\tikz\node[num]{1};\,--\,\tikz\node[num]{7};\ study stages \quad A1--A9: pre-registration amendments written before the stage \quad
+  dashed arrows: sealed data, read only in stage 6};
+\end{tikzpicture}
+\end{document}

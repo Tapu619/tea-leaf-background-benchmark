@@ -1,0 +1,968 @@
+ext_idx,prim_idx,dist,ext_label,prim_label,ext_file,prim_file
+13085,4746,4,algal_spot,gray_blight,Algal Spot (1).png,Gray Blight 1890.jpg
+13086,11841,0,algal_spot,red_spider,Algal Spot (10).png,Red Spider 1308.jpg
+13087,6080,4,algal_spot,healthy,Algal Spot (11).png,Healthy 1336.jpg
+13088,826,0,algal_spot,algal_spot,Algal Spot (12).png,Algal leaf spot 1742.jpg
+13089,4637,4,algal_spot,gray_blight,Algal Spot (13).png,Gray Blight 1792.jpg
+13090,16,4,algal_spot,algal_spot,Algal Spot (14).png,Algal leaf spot 1012.jpg
+13091,3871,6,algal_spot,gray_blight,Algal Spot (15).png,Gray Blight 1101.jpg
+13092,3875,2,algal_spot,gray_blight,Algal Spot (16).png,Gray Blight 1105.jpg
+13093,10518,6,algal_spot,red_rust,Algal Spot (17).png,Red Rust 2035.jpg
+13094,10460,2,algal_spot,red_rust,Algal Spot (18).png,Red Rust 1984.jpg
+13095,5681,4,algal_spot,gray_blight,Algal Spot (19).png,Gray Blight 978.jpg
+13096,5637,4,algal_spot,gray_blight,Algal Spot (2).png,Gray Blight 938.jpg
+13097,5451,6,algal_spot,gray_blight,Algal Spot (20).png,Gray Blight 770.jpg
+13098,70,10,algal_spot,algal_spot,Algal Spot (21).png,Algal leaf spot 1061.jpg
+13099,16,4,algal_spot,algal_spot,Algal Spot (22).png,Algal leaf spot 1012.jpg
+13100,2678,6,algal_spot,brown_blight,Algal Spot (23).png,Brown Blight 1790.jpg
+13101,2491,8,algal_spot,brown_blight,Algal Spot (24).png,Brown Blight 1621.jpg
+13102,3817,4,algal_spot,gray_blight,Algal Spot (25).png,Gray Blight 1053.jpg
+13103,3877,2,algal_spot,gray_blight,Algal Spot (26).png,Gray Blight 1107.jpg
+13104,8214,4,algal_spot,helopeltis,Algal Spot (27).png,Helopelties 1653.jpg
+13105,4129,4,algal_spot,gray_blight,Algal Spot (28).png,Gray Blight 1334.jpg
+13106,286,10,algal_spot,algal_spot,Algal Spot (29).png,Algal leaf spot 1256.jpg
+13107,5637,4,algal_spot,gray_blight,Algal Spot (3).png,Gray Blight 938.jpg
+13108,4105,4,algal_spot,gray_blight,Algal Spot (30).png,Gray Blight 1312.jpg
+13109,2581,6,algal_spot,brown_blight,Algal Spot (31).png,Brown Blight 1702.jpg
+13110,826,0,algal_spot,algal_spot,Algal Spot (32).png,Algal leaf spot 1742.jpg
+13111,5451,6,algal_spot,gray_blight,Algal Spot (33).png,Gray Blight 770.jpg
+13112,5681,4,algal_spot,gray_blight,Algal Spot (34).png,Gray Blight 978.jpg
+13113,4637,4,algal_spot,gray_blight,Algal Spot (35).png,Gray Blight 1792.jpg
+13114,16,4,algal_spot,algal_spot,Algal Spot (36).png,Algal leaf spot 1012.jpg
+13115,4071,6,algal_spot,gray_blight,Algal Spot (37).png,Gray Blight 1282.jpg
+13116,3871,6,algal_spot,gray_blight,Algal Spot (38).png,Gray Blight 1101.jpg
+13117,8256,2,algal_spot,helopeltis,Algal Spot (39).png,Helopelties 1691.jpg
+13118,8145,6,algal_spot,helopeltis,Algal Spot (4).png,Helopelties 1591.jpg
+13119,8256,2,algal_spot,helopeltis,Algal Spot (40).png,Helopelties 1691.jpg
+13120,2717,4,algal_spot,brown_blight,Algal Spot (41).png,Brown Blight 1825.jpg
+13121,2717,4,algal_spot,brown_blight,Algal Spot (42).png,Brown Blight 1825.jpg
+13122,16,4,algal_spot,algal_spot,Algal Spot (43).png,Algal leaf spot 1012.jpg
+13123,3875,2,algal_spot,gray_blight,Algal Spot (44).png,Gray Blight 1105.jpg
+13124,12775,2,algal_spot,red_spider,Algal Spot (45).png,Red Spider 72.jpg
+13125,70,10,algal_spot,algal_spot,Algal Spot (46).png,Algal leaf spot 1061.jpg
+13126,2678,6,algal_spot,brown_blight,Algal Spot (47).png,Brown Blight 1790.jpg
+13127,2683,6,algal_spot,brown_blight,Algal Spot (48).png,Brown Blight 1795.jpg
+13128,2683,6,algal_spot,brown_blight,Algal Spot (49).png,Brown Blight 1795.jpg
+13129,8145,6,algal_spot,helopeltis,Algal Spot (5).png,Helopelties 1591.jpg
+13130,10518,6,algal_spot,red_rust,Algal Spot (50).png,Red Rust 2035.jpg
+13131,3907,4,algal_spot,gray_blight,Algal Spot (51).png,Gray Blight 1134.jpg
+13132,3907,4,algal_spot,gray_blight,Algal Spot (52).png,Gray Blight 1134.jpg
+13133,1790,8,algal_spot,algal_spot,Algal Spot (53).png,Algal leaf spot 991.jpg
+13134,10460,2,algal_spot,red_rust,Algal Spot (54).png,Red Rust 1984.jpg
+13135,5326,2,algal_spot,gray_blight,Algal Spot (55).png,Gray Blight 658.jpg
+13136,1924,6,algal_spot,brown_blight,Algal Spot (56).png,Brown Blight 1110.jpg
+13137,6672,2,algal_spot,healthy,Algal Spot (57).png,Healthy 265.jpg
+13138,3773,6,algal_spot,gray_blight,Algal Spot (58).png,Gray Blight 1013.jpg
+13139,7071,2,algal_spot,healthy,Algal Spot (59).png,Healthy 624.jpg
+13140,5649,2,algal_spot,gray_blight,Algal Spot (6).png,Gray Blight 949.jpg
+13141,2491,8,algal_spot,brown_blight,Algal Spot (60).png,Brown Blight 1621.jpg
+13142,3817,4,algal_spot,gray_blight,Algal Spot (61).png,Gray Blight 1053.jpg
+13143,3877,2,algal_spot,gray_blight,Algal Spot (62).png,Gray Blight 1107.jpg
+13144,8214,4,algal_spot,helopeltis,Algal Spot (63).png,Helopelties 1653.jpg
+13145,4129,4,algal_spot,gray_blight,Algal Spot (64).png,Gray Blight 1334.jpg
+13146,2796,4,algal_spot,brown_blight,Algal Spot (65).png,Brown Blight 1897.jpg
+13147,2581,6,algal_spot,brown_blight,Algal Spot (66).png,Brown Blight 1702.jpg
+13148,4105,4,algal_spot,gray_blight,Algal Spot (67).png,Gray Blight 1312.jpg
+13149,286,10,algal_spot,algal_spot,Algal Spot (68).png,Algal leaf spot 1256.jpg
+13150,4207,2,algal_spot,gray_blight,Algal Spot (69).png,Gray Blight 1404.jpg
+13151,5649,2,algal_spot,gray_blight,Algal Spot (7).png,Gray Blight 949.jpg
+13152,3908,4,algal_spot,gray_blight,Algal Spot (70).png,Gray Blight 1135.jpg
+13153,589,2,algal_spot,algal_spot,Algal Spot (71).png,Algal leaf spot 1529.jpg
+13154,5326,2,algal_spot,gray_blight,Algal Spot (72).png,Gray Blight 658.jpg
+13155,6672,2,algal_spot,healthy,Algal Spot (73).png,Healthy 265.jpg
+13156,4207,2,algal_spot,gray_blight,Algal Spot (74).png,Gray Blight 1404.jpg
+13157,3908,4,algal_spot,gray_blight,Algal Spot (75).png,Gray Blight 1135.jpg
+13158,1924,6,algal_spot,brown_blight,Algal Spot (76).png,Brown Blight 1110.jpg
+13159,3773,6,algal_spot,gray_blight,Algal Spot (77).png,Gray Blight 1013.jpg
+13160,6080,4,algal_spot,healthy,Algal Spot (78).png,Healthy 1336.jpg
+13161,3922,4,algal_spot,gray_blight,Algal Spot (79).png,Gray Blight 1148.jpg
+13162,5649,2,algal_spot,gray_blight,Algal Spot (8).png,Gray Blight 949.jpg
+13163,3922,4,algal_spot,gray_blight,Algal Spot (80).png,Gray Blight 1148.jpg
+13164,16,4,algal_spot,algal_spot,Algal Spot (81).png,Algal leaf spot 1012.jpg
+13165,16,4,algal_spot,algal_spot,Algal Spot (82).png,Algal leaf spot 1012.jpg
+13166,1908,4,algal_spot,brown_blight,Algal Spot (83).png,Brown Blight 1097.jpg
+13167,1908,4,algal_spot,brown_blight,Algal Spot (84).png,Brown Blight 1097.jpg
+13168,1829,8,algal_spot,brown_blight,Algal Spot (85).png,Brown Blight 1025.jpg
+13169,1829,8,algal_spot,brown_blight,Algal Spot (86).png,Brown Blight 1025.jpg
+13170,507,2,algal_spot,algal_spot,Algal Spot (87).png,Algal leaf spot 1455.jpg
+13171,10494,0,algal_spot,red_rust,Algal Spot (88).png,Red Rust 2013.jpg
+13172,10494,0,algal_spot,red_rust,Algal Spot (89).png,Red Rust 2013.jpg
+13173,5649,2,algal_spot,gray_blight,Algal Spot (9).png,Gray Blight 949.jpg
+13174,3907,4,algal_spot,gray_blight,Algal Spot (90).png,Gray Blight 1134.jpg
+13175,3907,4,algal_spot,gray_blight,Algal Spot (91).png,Gray Blight 1134.jpg
+13176,4333,0,algal_spot,gray_blight,Algal Spot (92).png,Gray Blight 1518.jpg
+13177,4333,0,algal_spot,gray_blight,Algal Spot (93).png,Gray Blight 1518.jpg
+13178,4214,4,algal_spot,gray_blight,Algal Spot (94).png,Gray Blight 1410.jpg
+13179,4214,4,algal_spot,gray_blight,Algal Spot (95).png,Gray Blight 1410.jpg
+13180,2684,4,algal_spot,brown_blight,Algal Spot (96).png,Brown Blight 1796.jpg
+13181,2684,4,algal_spot,brown_blight,Algal Spot (97).png,Brown Blight 1796.jpg
+13182,2621,2,algal_spot,brown_blight,Algal Spot (98).png,Brown Blight 1739.jpg
+13183,4746,4,algal_spot,gray_blight,Algal Spot (99).png,Gray Blight 1890.jpg
+13184,4691,8,algal_spot,gray_blight,Algal Spot_1.jpg,Gray Blight 1840.jpg
+13185,4940,10,algal_spot,gray_blight,Algal Spot_10.jpg,Gray Blight 31.jpg
+13186,11696,12,algal_spot,red_spider,Algal Spot_11.jpg,Red Spider 1178.jpg
+13187,8184,10,algal_spot,helopeltis,Algal Spot_12.jpg,Helopelties 1626.jpg
+13188,4605,14,algal_spot,gray_blight,Algal Spot_13.jpg,Gray Blight 1763.jpg
+13189,4762,14,algal_spot,gray_blight,Algal Spot_14.jpg,Gray Blight 1904.jpg
+13190,2003,14,algal_spot,brown_blight,Algal Spot_15.jpg,Brown Blight 1182.jpg
+13191,8273,10,algal_spot,helopeltis,Algal Spot_16.jpg,Helopelties 1706.jpg
+13192,4894,10,algal_spot,gray_blight,Algal Spot_17.jpg,Gray Blight 27.jpg
+13193,4691,12,algal_spot,gray_blight,Algal Spot_18.jpg,Gray Blight 1840.jpg
+13194,4624,10,algal_spot,gray_blight,Algal Spot_19.jpg,Gray Blight 1780.jpg
+13195,4588,10,algal_spot,gray_blight,Algal Spot_2.jpg,Gray Blight 1748.jpg
+13196,3259,14,algal_spot,brown_blight,Algal Spot_20.jpg,Brown Blight 551.jpg
+13197,4617,10,algal_spot,gray_blight,Algal Spot_21.jpg,Gray Blight 1774.jpg
+13198,8176,12,algal_spot,helopeltis,Algal Spot_22.jpg,Helopelties 1619.jpg
+13199,8185,8,algal_spot,helopeltis,Algal Spot_23.jpg,Helopelties 1627.jpg
+13200,4894,10,algal_spot,gray_blight,Algal Spot_24.jpg,Gray Blight 27.jpg
+13201,511,14,algal_spot,algal_spot,Algal Spot_25.jpg,Algal leaf spot 1459.jpg
+13202,4621,12,algal_spot,gray_blight,Algal Spot_26.jpg,Gray Blight 1778.jpg
+13203,4817,12,algal_spot,gray_blight,Algal Spot_27.jpg,Gray Blight 20.jpg
+13204,1349,14,algal_spot,algal_spot,Algal Spot_28.jpg,Algal leaf spot 594.jpg
+13205,4624,12,algal_spot,gray_blight,Algal Spot_29.jpg,Gray Blight 1780.jpg
+13206,13083,10,algal_spot,red_spider,Algal Spot_3.jpg,Red Spider 998.jpg
+13207,17,12,algal_spot,algal_spot,Algal Spot_30.jpg,Algal leaf spot 1013.jpg
+13208,12153,6,algal_spot,red_spider,Algal Spot_31.jpg,Red Spider 16.jpg
+13209,11843,12,algal_spot,red_spider,Algal Spot_32.jpg,Red Spider 131.jpg
+13210,8196,8,algal_spot,helopeltis,Algal Spot_33.jpg,Helopelties 1637.jpg
+13211,4624,10,algal_spot,gray_blight,Algal Spot_34.jpg,Gray Blight 1780.jpg
+13212,4951,10,algal_spot,gray_blight,Algal Spot_35.jpg,Gray Blight 32.jpg
+13213,8172,8,algal_spot,helopeltis,Algal Spot_36.jpg,Helopelties 1615.jpg
+13214,5764,12,algal_spot,healthy,Algal Spot_37.jpg,Healthy 1051.jpg
+13215,4624,12,algal_spot,gray_blight,Algal Spot_38.jpg,Gray Blight 1780.jpg
+13216,4624,12,algal_spot,gray_blight,Algal Spot_39.jpg,Gray Blight 1780.jpg
+13217,4617,12,algal_spot,gray_blight,Algal Spot_4.jpg,Gray Blight 1774.jpg
+13218,4624,14,algal_spot,gray_blight,Algal Spot_40.jpg,Gray Blight 1780.jpg
+13219,2129,14,algal_spot,brown_blight,Algal Spot_41.jpg,Brown Blight 1296.jpg
+13220,11536,12,algal_spot,red_spider,Algal Spot_42.jpg,Red Spider 1033.jpg
+13221,4711,14,algal_spot,gray_blight,Algal Spot_43.jpg,Gray Blight 1859.jpg
+13222,4624,12,algal_spot,gray_blight,Algal Spot_44.jpg,Gray Blight 1780.jpg
+13223,5095,8,algal_spot,gray_blight,Algal Spot_45.jpg,Gray Blight 45.jpg
+13224,5173,12,algal_spot,gray_blight,Algal Spot_46.jpg,Gray Blight 52.jpg
+13225,4691,10,algal_spot,gray_blight,Algal Spot_47.jpg,Gray Blight 1840.jpg
+13226,11563,8,algal_spot,red_spider,Algal Spot_48.jpg,Red Spider 1058.jpg
+13227,8197,10,algal_spot,helopeltis,Algal Spot_49.jpg,Helopelties 1638.jpg
+13228,8174,8,algal_spot,helopeltis,Algal Spot_5.jpg,Helopelties 1617.jpg
+13229,10443,4,algal_spot,red_rust,Algal Spot_50.jpg,Red Rust 1969.jpg
+13230,4624,12,algal_spot,gray_blight,Algal Spot_51.jpg,Gray Blight 1780.jpg
+13231,2580,10,algal_spot,brown_blight,Algal Spot_52.jpg,Brown Blight 1701.jpg
+13232,4624,12,algal_spot,gray_blight,Algal Spot_53.jpg,Gray Blight 1780.jpg
+13233,2129,14,algal_spot,brown_blight,Algal Spot_54.jpg,Brown Blight 1296.jpg
+13234,4716,8,algal_spot,gray_blight,Algal Spot_55.jpg,Gray Blight 1863.jpg
+13235,12619,12,algal_spot,red_spider,Algal Spot_56.jpg,Red Spider 58.jpg
+13236,8183,8,algal_spot,helopeltis,Algal Spot_57.jpg,Helopelties 1625.jpg
+13237,331,14,algal_spot,algal_spot,Algal Spot_58.jpg,Algal leaf spot 1297.jpg
+13238,503,14,algal_spot,algal_spot,Algal Spot_59.jpg,Algal leaf spot 1451.jpg
+13239,8178,10,algal_spot,helopeltis,Algal Spot_6.jpg,Helopelties 1620.jpg
+13240,2195,10,algal_spot,brown_blight,Algal Spot_60.jpg,Brown Blight 1355.jpg
+13241,1227,14,algal_spot,algal_spot,Algal Spot_61.jpg,Algal leaf spot 484.jpg
+13242,2574,12,algal_spot,brown_blight,Algal Spot_62.jpg,Brown Blight 1697.jpg
+13243,4894,10,algal_spot,gray_blight,Algal Spot_63.jpg,Gray Blight 27.jpg
+13244,8193,10,algal_spot,helopeltis,Algal Spot_64.jpg,Helopelties 1634.jpg
+13245,514,10,algal_spot,algal_spot,Algal Spot_65.jpg,Algal leaf spot 1461.jpg
+13246,11704,8,algal_spot,red_spider,Algal Spot_66.jpg,Red Spider 1185.jpg
+13247,4622,6,algal_spot,gray_blight,Algal Spot_67.jpg,Gray Blight 1779.jpg
+13248,8172,10,algal_spot,helopeltis,Algal Spot_68.jpg,Helopelties 1615.jpg
+13249,8207,10,algal_spot,helopeltis,Algal Spot_69.jpg,Helopelties 1647.jpg
+13250,1994,8,algal_spot,brown_blight,Algal Spot_7.jpg,Brown Blight 1174.jpg
+13251,8172,12,algal_spot,helopeltis,Algal Spot_70.jpg,Helopelties 1615.jpg
+13252,2129,12,algal_spot,brown_blight,Algal Spot_71.jpg,Brown Blight 1296.jpg
+13253,8180,8,algal_spot,helopeltis,Algal Spot_72.jpg,Helopelties 1622.jpg
+13254,11843,6,algal_spot,red_spider,Algal Spot_73.jpg,Red Spider 131.jpg
+13255,12819,6,algal_spot,red_spider,Algal Spot_74.jpg,Red Spider 76.jpg
+13256,8275,10,algal_spot,helopeltis,Algal Spot_75.jpg,Helopelties 1708.jpg
+13257,2575,10,algal_spot,brown_blight,Algal Spot_76.jpg,Brown Blight 1698.jpg
+13258,4597,8,algal_spot,gray_blight,Algal Spot_77.jpg,Gray Blight 1756.jpg
+13259,8175,6,algal_spot,helopeltis,Algal Spot_78.jpg,Helopelties 1618.jpg
+13260,8193,10,algal_spot,helopeltis,Algal Spot_79.jpg,Helopelties 1634.jpg
+13261,4928,12,algal_spot,gray_blight,Algal Spot_8.jpg,Gray Blight 3.jpg
+13262,8204,8,algal_spot,helopeltis,Algal Spot_80.jpg,Helopelties 1644.jpg
+13263,8209,12,algal_spot,helopeltis,Algal Spot_81.jpg,Helopelties 1649.jpg
+13264,4594,10,algal_spot,gray_blight,Algal Spot_82.jpg,Gray Blight 1753.jpg
+13265,4940,8,algal_spot,gray_blight,Algal Spot_83.jpg,Gray Blight 31.jpg
+13266,4588,10,algal_spot,gray_blight,Algal Spot_84.jpg,Gray Blight 1748.jpg
+13267,239,12,algal_spot,algal_spot,Algal Spot_85.jpg,Algal leaf spot 1213.jpg
+13268,511,8,algal_spot,algal_spot,Algal Spot_86.jpg,Algal leaf spot 1459.jpg
+13269,8186,10,algal_spot,helopeltis,Algal Spot_87.jpg,Helopelties 1628.jpg
+13270,10456,6,algal_spot,red_rust,Algal Spot_88.jpg,Red Rust 1980.jpg
+13271,511,10,algal_spot,algal_spot,Algal Spot_89.jpg,Algal leaf spot 1459.jpg
+13272,4894,14,algal_spot,gray_blight,Algal Spot_9.jpg,Gray Blight 27.jpg
+13273,8180,10,algal_spot,helopeltis,Algal Spot_90.jpg,Helopelties 1622.jpg
+13274,12153,14,algal_spot,red_spider,Algal Spot_91.jpg,Red Spider 16.jpg
+13275,3756,16,algal_spot,gray_blight,Algal Spot_92.jpg,Gray Blight 1.jpg
+13276,8200,12,algal_spot,helopeltis,Algal Spot_93.jpg,Helopelties 1640.jpg
+13277,10459,10,algal_spot,red_rust,Algal Spot_94.jpg,Red Rust 1983.jpg
+13278,4940,10,algal_spot,gray_blight,Algal Spot_95.jpg,Gray Blight 31.jpg
+13279,5039,10,algal_spot,gray_blight,Algal Spot_96.jpg,Gray Blight 4.jpg
+13280,8202,8,algal_spot,helopeltis,Algal Spot_97.jpg,Helopelties 1642.jpg
+13281,4940,12,algal_spot,gray_blight,Algal Spot_98.jpg,Gray Blight 31.jpg
+13282,3756,14,algal_spot,gray_blight,Algal Spot_99.jpg,Gray Blight 1.jpg
+13283,4624,8,brown_blight,gray_blight,Brown Blight (1).jpg,Gray Blight 1780.jpg
+13284,589,2,brown_blight,algal_spot,Brown Blight (1).png,Algal leaf spot 1529.jpg
+13285,8267,4,brown_blight,helopeltis,Brown Blight (10).jpg,Helopelties 1700.jpg
+13286,11587,4,brown_blight,red_spider,Brown Blight (10).png,Red Spider 108.jpg
+13287,2580,12,brown_blight,brown_blight,Brown Blight (100).jpg,Brown Blight 1701.jpg
+13288,2580,10,brown_blight,brown_blight,Brown Blight (101).jpg,Brown Blight 1701.jpg
+13289,3756,14,brown_blight,gray_blight,Brown Blight (102).jpg,Gray Blight 1.jpg
+13290,3756,12,brown_blight,gray_blight,Brown Blight (103).jpg,Gray Blight 1.jpg
+13291,4617,14,brown_blight,gray_blight,Brown Blight (104).jpg,Gray Blight 1774.jpg
+13292,10435,12,brown_blight,red_rust,Brown Blight (105).jpg,Red Rust 1961.jpg
+13293,514,14,brown_blight,algal_spot,Brown Blight (106).jpg,Algal leaf spot 1461.jpg
+13294,1373,18,brown_blight,algal_spot,Brown Blight (107).jpg,Algal leaf spot 615.jpg
+13295,4624,10,brown_blight,gray_blight,Brown Blight (108).jpg,Gray Blight 1780.jpg
+13296,513,12,brown_blight,algal_spot,Brown Blight (109).jpg,Algal leaf spot 1460.jpg
+13297,5206,10,brown_blight,gray_blight,Brown Blight (11).jpg,Gray Blight 55.jpg
+13298,709,4,brown_blight,algal_spot,Brown Blight (11).png,Algal leaf spot 1637.jpg
+13299,2409,14,brown_blight,brown_blight,Brown Blight (110).jpg,Brown Blight 1548.jpg
+13300,7555,12,brown_blight,helopeltis,Brown Blight (111).jpg,Helopelties 106.jpg
+13301,4616,12,brown_blight,gray_blight,Brown Blight (112).jpg,Gray Blight 1773.jpg
+13302,188,10,brown_blight,algal_spot,Brown Blight (113).jpg,Algal leaf spot 1168.jpg
+13303,11761,14,brown_blight,red_spider,Brown Blight (114).jpg,Red Spider 1236.jpg
+13304,511,14,brown_blight,algal_spot,Brown Blight (115).jpg,Algal leaf spot 1459.jpg
+13305,688,12,brown_blight,algal_spot,Brown Blight (116).jpg,Algal leaf spot 1618.jpg
+13306,4621,10,brown_blight,gray_blight,Brown Blight (117).jpg,Gray Blight 1778.jpg
+13307,2579,14,brown_blight,brown_blight,Brown Blight (118).jpg,Brown Blight 1700.jpg
+13308,5206,10,brown_blight,gray_blight,Brown Blight (119).jpg,Gray Blight 55.jpg
+13309,5217,10,brown_blight,gray_blight,Brown Blight (12).jpg,Gray Blight 56.jpg
+13310,715,2,brown_blight,algal_spot,Brown Blight (12).png,Algal leaf spot 1642.jpg
+13311,4928,6,brown_blight,gray_blight,Brown Blight (120).jpg,Gray Blight 3.jpg
+13312,183,16,brown_blight,algal_spot,Brown Blight (121).jpg,Algal leaf spot 1163.jpg
+13313,8181,8,brown_blight,helopeltis,Brown Blight (122).jpg,Helopelties 1623.jpg
+13314,4613,16,brown_blight,gray_blight,Brown Blight (123).jpg,Gray Blight 1770.jpg
+13315,8170,8,brown_blight,helopeltis,Brown Blight (124).jpg,Helopelties 1613.jpg
+13316,10445,12,brown_blight,red_rust,Brown Blight (125).jpg,Red Rust 1970.jpg
+13317,514,10,brown_blight,algal_spot,Brown Blight (126).jpg,Algal leaf spot 1461.jpg
+13318,2152,14,brown_blight,brown_blight,Brown Blight (127).jpg,Brown Blight 1316.jpg
+13319,311,14,brown_blight,algal_spot,Brown Blight (128).jpg,Algal leaf spot 1279.jpg
+13320,11065,16,brown_blight,red_rust,Brown Blight (129).jpg,Red Rust 61.jpg
+13321,3721,16,brown_blight,brown_blight,Brown Blight (13).jpg,Brown Blight 968.jpg
+13322,826,0,brown_blight,algal_spot,Brown Blight (13).png,Algal leaf spot 1742.jpg
+13323,2574,14,brown_blight,brown_blight,Brown Blight (130).jpg,Brown Blight 1697.jpg
+13324,5184,10,brown_blight,gray_blight,Brown Blight (131).jpg,Gray Blight 53.jpg
+13325,4828,14,brown_blight,gray_blight,Brown Blight (132).jpg,Gray Blight 21.jpg
+13326,8179,12,brown_blight,helopeltis,Brown Blight (133).jpg,Helopelties 1621.jpg
+13327,2580,8,brown_blight,brown_blight,Brown Blight (134).jpg,Brown Blight 1701.jpg
+13328,8327,12,brown_blight,helopeltis,Brown Blight (135).jpg,Helopelties 1755.jpg
+13329,2579,14,brown_blight,brown_blight,Brown Blight (136).jpg,Brown Blight 1700.jpg
+13330,1713,16,brown_blight,algal_spot,Brown Blight (137).jpg,Algal leaf spot 921.jpg
+13331,5206,12,brown_blight,gray_blight,Brown Blight (138).jpg,Gray Blight 55.jpg
+13332,13083,14,brown_blight,red_spider,Brown Blight (139).jpg,Red Spider 998.jpg
+13333,8183,10,brown_blight,helopeltis,Brown Blight (14).jpg,Helopelties 1625.jpg
+13334,11141,2,brown_blight,red_rust,Brown Blight (14).png,Red Rust 679.jpg
+13335,4565,14,brown_blight,gray_blight,Brown Blight (140).jpg,Gray Blight 1727.jpg
+13336,2286,16,brown_blight,brown_blight,Brown Blight (141).jpg,Brown Blight 1437.jpg
+13337,10437,14,brown_blight,red_rust,Brown Blight (142).jpg,Red Rust 1963.jpg
+13338,9301,12,brown_blight,helopeltis,Brown Blight (143).jpg,Helopelties 940.jpg
+13339,12016,16,brown_blight,red_spider,Brown Blight (144).jpg,Red Spider 1466.jpg
+13340,8190,10,brown_blight,helopeltis,Brown Blight (15).jpg,Helopelties 1631.jpg
+13341,9496,2,brown_blight,red_rust,Brown Blight (15).png,Red Rust 1115.jpg
+13342,4624,8,brown_blight,gray_blight,Brown Blight (16).jpg,Gray Blight 1780.jpg
+13343,574,2,brown_blight,algal_spot,Brown Blight (16).png,Algal leaf spot 1515.jpg
+13344,8171,6,brown_blight,helopeltis,Brown Blight (17).jpg,Helopelties 1614.jpg
+13345,826,2,brown_blight,algal_spot,Brown Blight (17).png,Algal leaf spot 1742.jpg
+13346,8197,10,brown_blight,helopeltis,Brown Blight (18).jpg,Helopelties 1638.jpg
+13347,5804,4,brown_blight,healthy,Brown Blight (18).png,Healthy 1088.jpg
+13348,8197,12,brown_blight,helopeltis,Brown Blight (19).jpg,Helopelties 1638.jpg
+13349,3920,4,brown_blight,gray_blight,Brown Blight (19).png,Gray Blight 1146.jpg
+13350,4624,12,brown_blight,gray_blight,Brown Blight (2).jpg,Gray Blight 1780.jpg
+13351,8212,0,brown_blight,helopeltis,Brown Blight (2).png,Helopelties 1651.jpg
+13352,511,12,brown_blight,algal_spot,Brown Blight (20).jpg,Algal leaf spot 1459.jpg
+13353,5052,4,brown_blight,gray_blight,Brown Blight (20).png,Gray Blight 410.jpg
+13354,4597,12,brown_blight,gray_blight,Brown Blight (21).jpg,Gray Blight 1756.jpg
+13355,16,4,brown_blight,algal_spot,Brown Blight (21).png,Algal leaf spot 1012.jpg
+13356,8202,12,brown_blight,helopeltis,Brown Blight (22).jpg,Helopelties 1642.jpg
+13357,8256,2,brown_blight,helopeltis,Brown Blight (22).png,Helopelties 1691.jpg
+13358,8197,6,brown_blight,helopeltis,Brown Blight (23).jpg,Helopelties 1638.jpg
+13359,3960,6,brown_blight,gray_blight,Brown Blight (23).png,Gray Blight 1182.jpg
+13360,4928,8,brown_blight,gray_blight,Brown Blight (24).jpg,Gray Blight 3.jpg
+13361,1541,4,brown_blight,algal_spot,Brown Blight (24).png,Algal leaf spot 767.jpg
+13362,2106,12,brown_blight,brown_blight,Brown Blight (25).jpg,Brown Blight 1275.jpg
+13363,8248,2,brown_blight,helopeltis,Brown Blight (25).png,Helopelties 1684.jpg
+13364,4624,10,brown_blight,gray_blight,Brown Blight (26).jpg,Gray Blight 1780.jpg
+13365,4686,6,brown_blight,gray_blight,Brown Blight (26).png,Gray Blight 1836.jpg
+13366,10446,12,brown_blight,red_rust,Brown Blight (27).jpg,Red Rust 1971.jpg
+13367,6079,4,brown_blight,healthy,Brown Blight (27).png,Healthy 1335.jpg
+13368,2572,14,brown_blight,brown_blight,Brown Blight (28).jpg,Brown Blight 1695.jpg
+13369,1699,8,brown_blight,algal_spot,Brown Blight (28).png,Algal leaf spot 909.jpg
+13370,8267,10,brown_blight,helopeltis,Brown Blight (29).jpg,Helopelties 1700.jpg
+13371,2621,2,brown_blight,brown_blight,Brown Blight (29).png,Brown Blight 1739.jpg
+13372,8194,10,brown_blight,helopeltis,Brown Blight (3).jpg,Helopelties 1635.jpg
+13373,3819,2,brown_blight,gray_blight,Brown Blight (3).png,Gray Blight 1055.jpg
+13374,4894,6,brown_blight,gray_blight,Brown Blight (30).jpg,Gray Blight 27.jpg
+13375,3097,6,brown_blight,brown_blight,Brown Blight (30).png,Brown Blight 405.jpg
+13376,4940,12,brown_blight,gray_blight,Brown Blight (31).jpg,Gray Blight 31.jpg
+13377,2661,4,brown_blight,brown_blight,Brown Blight (31).png,Brown Blight 1775.jpg
+13378,8258,10,brown_blight,helopeltis,Brown Blight (32).jpg,Helopelties 1693.jpg
+13379,2647,2,brown_blight,brown_blight,Brown Blight (32).png,Brown Blight 1762.jpg
+13380,8171,6,brown_blight,helopeltis,Brown Blight (33).jpg,Helopelties 1614.jpg
+13381,4562,6,brown_blight,gray_blight,Brown Blight (33).png,Gray Blight 1724.jpg
+13382,2575,8,brown_blight,brown_blight,Brown Blight (34).jpg,Brown Blight 1698.jpg
+13383,3784,2,brown_blight,gray_blight,Brown Blight (34).png,Gray Blight 1023.jpg
+13384,514,10,brown_blight,algal_spot,Brown Blight (35).jpg,Algal leaf spot 1461.jpg
+13385,4127,2,brown_blight,gray_blight,Brown Blight (35).png,Gray Blight 1332.jpg
+13386,11563,6,brown_blight,red_spider,Brown Blight (36).jpg,Red Spider 1058.jpg
+13387,8212,0,brown_blight,helopeltis,Brown Blight (36).png,Helopelties 1651.jpg
+13388,8180,8,brown_blight,helopeltis,Brown Blight (37).jpg,Helopelties 1622.jpg
+13389,3981,2,brown_blight,gray_blight,Brown Blight (37).png,Gray Blight 1200.jpg
+13390,2584,4,brown_blight,brown_blight,Brown Blight (38).jpg,Brown Blight 1705.jpg
+13391,1340,6,brown_blight,algal_spot,Brown Blight (38).png,Algal leaf spot 586.jpg
+13392,8183,10,brown_blight,helopeltis,Brown Blight (39).jpg,Helopelties 1625.jpg
+13393,432,4,brown_blight,algal_spot,Brown Blight (39).png,Algal leaf spot 1388.jpg
+13394,8194,10,brown_blight,helopeltis,Brown Blight (4).jpg,Helopelties 1635.jpg
+13395,8212,0,brown_blight,helopeltis,Brown Blight (4).png,Helopelties 1651.jpg
+13396,11696,12,brown_blight,red_spider,Brown Blight (40).jpg,Red Spider 1178.jpg
+13397,900,6,brown_blight,algal_spot,Brown Blight (40).png,Algal leaf spot 19.jpg
+13398,2579,10,brown_blight,brown_blight,Brown Blight (41).jpg,Brown Blight 1700.jpg
+13399,4214,6,brown_blight,gray_blight,Brown Blight (41).png,Gray Blight 1410.jpg
+13400,2579,12,brown_blight,brown_blight,Brown Blight (42).jpg,Brown Blight 1700.jpg
+13401,5388,8,brown_blight,gray_blight,Brown Blight (42).png,Gray Blight 713.jpg
+13402,513,14,brown_blight,algal_spot,Brown Blight (43).jpg,Algal leaf spot 1460.jpg
+13403,5618,0,brown_blight,gray_blight,Brown Blight (43).png,Gray Blight 920.jpg
+13404,4624,12,brown_blight,gray_blight,Brown Blight (44).jpg,Gray Blight 1780.jpg
+13405,127,6,brown_blight,algal_spot,Brown Blight (44).png,Algal leaf spot 1112.jpg
+13406,4702,10,brown_blight,gray_blight,Brown Blight (45).jpg,Gray Blight 1850.jpg
+13407,1761,0,brown_blight,algal_spot,Brown Blight (45).png,Algal leaf spot 965.jpg
+13408,4716,8,brown_blight,gray_blight,Brown Blight (46).jpg,Gray Blight 1863.jpg
+13409,11580,6,brown_blight,red_spider,Brown Blight (46).png,Red Spider 1073.jpg
+13410,10439,12,brown_blight,red_rust,Brown Blight (47).jpg,Red Rust 1965.jpg
+13411,3817,0,brown_blight,gray_blight,Brown Blight (47).png,Gray Blight 1053.jpg
+13412,8197,8,brown_blight,helopeltis,Brown Blight (48).jpg,Helopelties 1638.jpg
+13413,11120,4,brown_blight,red_rust,Brown Blight (48).png,Red Rust 66.jpg
+13414,11704,8,brown_blight,red_spider,Brown Blight (49).jpg,Red Spider 1185.jpg
+13415,8207,6,brown_blight,helopeltis,Brown Blight (5).jpg,Helopelties 1647.jpg
+13416,589,2,brown_blight,algal_spot,Brown Blight (5).png,Algal leaf spot 1529.jpg
+13417,8197,8,brown_blight,helopeltis,Brown Blight (50).jpg,Helopelties 1638.jpg
+13418,4905,14,brown_blight,gray_blight,Brown Blight (51).jpg,Gray Blight 28.jpg
+13419,10443,10,brown_blight,red_rust,Brown Blight (52).jpg,Red Rust 1969.jpg
+13420,2576,12,brown_blight,brown_blight,Brown Blight (53).jpg,Brown Blight 1699.jpg
+13421,5206,6,brown_blight,gray_blight,Brown Blight (54).jpg,Gray Blight 55.jpg
+13422,514,14,brown_blight,algal_spot,Brown Blight (55).jpg,Algal leaf spot 1461.jpg
+13423,10976,14,brown_blight,red_rust,Brown Blight (56).jpg,Red Rust 53.jpg
+13424,12153,6,brown_blight,red_spider,Brown Blight (57).jpg,Red Spider 16.jpg
+13425,3756,16,brown_blight,gray_blight,Brown Blight (58).jpg,Gray Blight 1.jpg
+13426,4624,10,brown_blight,gray_blight,Brown Blight (59).jpg,Gray Blight 1780.jpg
+13427,511,12,brown_blight,algal_spot,Brown Blight (6).jpg,Algal leaf spot 1459.jpg
+13428,3972,2,brown_blight,gray_blight,Brown Blight (6).png,Gray Blight 1193.jpg
+13429,5206,8,brown_blight,gray_blight,Brown Blight (60).jpg,Gray Blight 55.jpg
+13430,4622,4,brown_blight,gray_blight,Brown Blight (61).jpg,Gray Blight 1779.jpg
+13431,8206,10,brown_blight,helopeltis,Brown Blight (62).jpg,Helopelties 1646.jpg
+13432,511,10,brown_blight,algal_spot,Brown Blight (63).jpg,Algal leaf spot 1459.jpg
+13433,3756,10,brown_blight,gray_blight,Brown Blight (64).jpg,Gray Blight 1.jpg
+13434,511,10,brown_blight,algal_spot,Brown Blight (65).jpg,Algal leaf spot 1459.jpg
+13435,1848,16,brown_blight,brown_blight,Brown Blight (66).jpg,Brown Blight 1042.jpg
+13436,4715,12,brown_blight,gray_blight,Brown Blight (67).jpg,Gray Blight 1862.jpg
+13437,12153,12,brown_blight,red_spider,Brown Blight (68).jpg,Red Spider 16.jpg
+13438,8200,6,brown_blight,helopeltis,Brown Blight (69).jpg,Helopelties 1640.jpg
+13439,11536,12,brown_blight,red_spider,Brown Blight (7).jpg,Red Spider 1033.jpg
+13440,9466,2,brown_blight,red_rust,Brown Blight (7).png,Red Rust 1089.jpg
+13441,8183,10,brown_blight,helopeltis,Brown Blight (70).jpg,Helopelties 1625.jpg
+13442,6233,10,brown_blight,healthy,Brown Blight (71).jpg,Healthy 1474.jpg
+13443,8181,14,brown_blight,helopeltis,Brown Blight (72).jpg,Helopelties 1623.jpg
+13444,4716,10,brown_blight,gray_blight,Brown Blight (73).jpg,Gray Blight 1863.jpg
+13445,8183,6,brown_blight,helopeltis,Brown Blight (74).jpg,Helopelties 1625.jpg
+13446,2129,12,brown_blight,brown_blight,Brown Blight (75).jpg,Brown Blight 1296.jpg
+13447,2580,10,brown_blight,brown_blight,Brown Blight (76).jpg,Brown Blight 1701.jpg
+13448,12153,6,brown_blight,red_spider,Brown Blight (77).jpg,Red Spider 16.jpg
+13449,8273,12,brown_blight,helopeltis,Brown Blight (78).jpg,Helopelties 1706.jpg
+13450,4423,14,brown_blight,gray_blight,Brown Blight (79).jpg,Gray Blight 16.jpg
+13451,1373,16,brown_blight,algal_spot,Brown Blight (8).jpg,Algal leaf spot 615.jpg
+13452,4073,4,brown_blight,gray_blight,Brown Blight (8).png,Gray Blight 1284.jpg
+13453,8197,10,brown_blight,helopeltis,Brown Blight (80).jpg,Helopelties 1638.jpg
+13454,8196,12,brown_blight,helopeltis,Brown Blight (81).jpg,Helopelties 1637.jpg
+13455,4602,14,brown_blight,gray_blight,Brown Blight (82).jpg,Gray Blight 1760.jpg
+13456,10504,8,brown_blight,red_rust,Brown Blight (83).jpg,Red Rust 2022.jpg
+13457,2575,10,brown_blight,brown_blight,Brown Blight (84).jpg,Brown Blight 1698.jpg
+13458,8209,4,brown_blight,helopeltis,Brown Blight (85).jpg,Helopelties 1649.jpg
+13459,4624,12,brown_blight,gray_blight,Brown Blight (86).jpg,Gray Blight 1780.jpg
+13460,8207,4,brown_blight,helopeltis,Brown Blight (87).jpg,Helopelties 1647.jpg
+13461,8178,6,brown_blight,helopeltis,Brown Blight (88).jpg,Helopelties 1620.jpg
+13462,8172,6,brown_blight,helopeltis,Brown Blight (89).jpg,Helopelties 1615.jpg
+13463,2482,14,brown_blight,brown_blight,Brown Blight (9).jpg,Brown Blight 1613.jpg
+13464,641,8,brown_blight,algal_spot,Brown Blight (9).png,Algal leaf spot 1576.jpg
+13465,4928,8,brown_blight,gray_blight,Brown Blight (90).jpg,Gray Blight 3.jpg
+13466,4622,8,brown_blight,gray_blight,Brown Blight (91).jpg,Gray Blight 1779.jpg
+13467,4597,6,brown_blight,gray_blight,Brown Blight (92).jpg,Gray Blight 1756.jpg
+13468,4940,10,brown_blight,gray_blight,Brown Blight (93).jpg,Gray Blight 31.jpg
+13469,2085,12,brown_blight,brown_blight,Brown Blight (94).jpg,Brown Blight 1256.jpg
+13470,142,16,brown_blight,algal_spot,Brown Blight (95).jpg,Algal leaf spot 1126.jpg
+13471,4591,12,brown_blight,gray_blight,Brown Blight (96).jpg,Gray Blight 1750.jpg
+13472,3300,12,brown_blight,brown_blight,Brown Blight (97).jpg,Brown Blight 589.jpg
+13473,54,12,brown_blight,algal_spot,Brown Blight (98).jpg,Algal leaf spot 1047.jpg
+13474,4201,14,brown_blight,gray_blight,Brown Blight (99).jpg,Gray Blight 14.jpg
+13475,2576,12,gray_blight,brown_blight,Grey Blight (1).jpg,Brown Blight 1699.jpg
+13476,3818,2,gray_blight,gray_blight,Grey Blight (1).png,Gray Blight 1054.jpg
+13477,11658,12,gray_blight,red_spider,Grey Blight (10).jpg,Red Spider 1143.jpg
+13478,286,4,gray_blight,algal_spot,Grey Blight (10).png,Algal leaf spot 1256.jpg
+13479,12619,8,gray_blight,red_spider,Grey Blight (100).jpg,Red Spider 58.jpg
+13480,4691,14,gray_blight,gray_blight,Grey Blight (101).jpg,Gray Blight 1840.jpg
+13481,11732,14,gray_blight,red_spider,Grey Blight (102).jpg,Red Spider 121.jpg
+13482,2144,12,gray_blight,brown_blight,Grey Blight (103).jpg,Brown Blight 1309.jpg
+13483,7555,14,gray_blight,helopeltis,Grey Blight (104).jpg,Helopelties 106.jpg
+13484,1568,16,gray_blight,algal_spot,Grey Blight (105).jpg,Algal leaf spot 791.jpg
+13485,10476,10,gray_blight,red_rust,Grey Blight (106).jpg,Red Rust 1999.jpg
+13486,2580,12,gray_blight,brown_blight,Grey Blight (107).jpg,Brown Blight 1701.jpg
+13487,10432,12,gray_blight,red_rust,Grey Blight (108).jpg,Red Rust 1959.jpg
+13488,7039,12,gray_blight,healthy,Grey Blight (109).jpg,Healthy 596.jpg
+13489,2129,12,gray_blight,brown_blight,Grey Blight (11).jpg,Brown Blight 1296.jpg
+13490,8159,2,gray_blight,helopeltis,Grey Blight (11).png,Helopelties 1603.jpg
+13491,10439,14,gray_blight,red_rust,Grey Blight (110).jpg,Red Rust 1965.jpg
+13492,10445,12,gray_blight,red_rust,Grey Blight (111).jpg,Red Rust 1970.jpg
+13493,10437,12,gray_blight,red_rust,Grey Blight (112).jpg,Red Rust 1963.jpg
+13494,4645,14,gray_blight,gray_blight,Grey Blight (113).jpg,Gray Blight 18.jpg
+13495,12018,12,gray_blight,red_spider,Grey Blight (114).jpg,Red Spider 1468.jpg
+13496,4624,10,gray_blight,gray_blight,Grey Blight (115).jpg,Gray Blight 1780.jpg
+13497,3557,12,gray_blight,brown_blight,Grey Blight (116).jpg,Brown Blight 82.jpg
+13498,12015,16,gray_blight,red_spider,Grey Blight (117).jpg,Red Spider 1465.jpg
+13499,7751,12,gray_blight,helopeltis,Grey Blight (118).jpg,Helopelties 1236.jpg
+13500,4828,10,gray_blight,gray_blight,Grey Blight (119).jpg,Gray Blight 21.jpg
+13501,8201,14,gray_blight,helopeltis,Grey Blight (12).jpg,Helopelties 1641.jpg
+13502,11748,4,gray_blight,red_spider,Grey Blight (12).png,Red Spider 1224.jpg
+13503,514,14,gray_blight,algal_spot,Grey Blight (120).jpg,Algal leaf spot 1461.jpg
+13504,3864,16,gray_blight,gray_blight,Grey Blight (121).jpg,Gray Blight 1096.jpg
+13505,7363,8,gray_blight,healthy,Grey Blight (122).jpg,Healthy 888.jpg
+13506,8191,10,gray_blight,helopeltis,Grey Blight (123).jpg,Helopelties 1632.jpg
+13507,4683,14,gray_blight,gray_blight,Grey Blight (124).jpg,Gray Blight 1833.jpg
+13508,3622,14,gray_blight,brown_blight,Grey Blight (125).jpg,Brown Blight 879.jpg
+13509,5206,12,gray_blight,gray_blight,Grey Blight (126).jpg,Gray Blight 55.jpg
+13510,2576,12,gray_blight,brown_blight,Grey Blight (127).jpg,Brown Blight 1699.jpg
+13511,11814,14,gray_blight,red_spider,Grey Blight (128).jpg,Red Spider 1284.jpg
+13512,1979,12,gray_blight,brown_blight,Grey Blight (129).jpg,Brown Blight 1160.jpg
+13513,2380,14,gray_blight,brown_blight,Grey Blight (13).jpg,Brown Blight 1521.jpg
+13514,11961,2,gray_blight,red_spider,Grey Blight (13).png,Red Spider 1416.jpg
+13515,4607,16,gray_blight,gray_blight,Grey Blight (130).jpg,Gray Blight 1765.jpg
+13516,511,12,gray_blight,algal_spot,Grey Blight (131).jpg,Algal leaf spot 1459.jpg
+13517,4703,14,gray_blight,gray_blight,Grey Blight (132).jpg,Gray Blight 1851.jpg
+13518,763,16,gray_blight,algal_spot,Grey Blight (14).jpg,Algal leaf spot 1686.jpg
+13519,8256,4,gray_blight,helopeltis,Grey Blight (14).png,Helopelties 1691.jpg
+13520,1713,14,gray_blight,algal_spot,Grey Blight (15).jpg,Algal leaf spot 921.jpg
+13521,5655,4,gray_blight,gray_blight,Grey Blight (15).png,Gray Blight 954.jpg
+13522,2195,14,gray_blight,brown_blight,Grey Blight (16).jpg,Brown Blight 1355.jpg
+13523,11532,4,gray_blight,red_spider,Grey Blight (16).png,Red Spider 103.jpg
+13524,2129,14,gray_blight,brown_blight,Grey Blight (17).jpg,Brown Blight 1296.jpg
+13525,12370,8,gray_blight,red_spider,Grey Blight (17).png,Red Spider 355.jpg
+13526,8197,12,gray_blight,helopeltis,Grey Blight (18).jpg,Helopelties 1638.jpg
+13527,11554,8,gray_blight,red_spider,Grey Blight (18).png,Red Spider 105.jpg
+13528,511,14,gray_blight,algal_spot,Grey Blight (19).jpg,Algal leaf spot 1459.jpg
+13529,2669,4,gray_blight,brown_blight,Grey Blight (19).png,Brown Blight 1782.jpg
+13530,2582,14,gray_blight,brown_blight,Grey Blight (2).jpg,Brown Blight 1703.jpg
+13531,817,2,gray_blight,algal_spot,Grey Blight (2).png,Algal leaf spot 1734.jpg
+13532,511,14,gray_blight,algal_spot,Grey Blight (20).jpg,Algal leaf spot 1459.jpg
+13533,63,8,gray_blight,algal_spot,Grey Blight (20).png,Algal leaf spot 1055.jpg
+13534,511,12,gray_blight,algal_spot,Grey Blight (21).jpg,Algal leaf spot 1459.jpg
+13535,6381,10,gray_blight,healthy,Grey Blight (21).png,Healthy 1607.jpg
+13536,4591,14,gray_blight,gray_blight,Grey Blight (22).jpg,Gray Blight 1750.jpg
+13537,3898,6,gray_blight,gray_blight,Grey Blight (22).png,Gray Blight 1126.jpg
+13538,5206,10,gray_blight,gray_blight,Grey Blight (23).jpg,Gray Blight 55.jpg
+13539,12160,4,gray_blight,red_spider,Grey Blight (23).png,Red Spider 166.jpg
+13540,4624,14,gray_blight,gray_blight,Grey Blight (24).jpg,Gray Blight 1780.jpg
+13541,5773,8,gray_blight,healthy,Grey Blight (24).png,Healthy 106.jpg
+13542,4716,10,gray_blight,gray_blight,Grey Blight (25).jpg,Gray Blight 1863.jpg
+13543,16,4,gray_blight,algal_spot,Grey Blight (25).png,Algal leaf spot 1012.jpg
+13544,4597,12,gray_blight,gray_blight,Grey Blight (26).jpg,Gray Blight 1756.jpg
+13545,5612,2,gray_blight,gray_blight,Grey Blight (26).png,Gray Blight 915.jpg
+13546,2320,14,gray_blight,brown_blight,Grey Blight (27).jpg,Brown Blight 1468.jpg
+13547,12008,2,gray_blight,red_spider,Grey Blight (27).png,Red Spider 1459.jpg
+13548,11658,14,gray_blight,red_spider,Grey Blight (28).jpg,Red Spider 1143.jpg
+13549,6672,2,gray_blight,healthy,Grey Blight (28).png,Healthy 265.jpg
+13550,10456,14,gray_blight,red_rust,Grey Blight (29).jpg,Red Rust 1980.jpg
+13551,3774,4,gray_blight,gray_blight,Grey Blight (29).png,Gray Blight 1014.jpg
+13552,11696,10,gray_blight,red_spider,Grey Blight (3).jpg,Red Spider 1178.jpg
+13553,16,4,gray_blight,algal_spot,Grey Blight (3).png,Algal leaf spot 1012.jpg
+13554,12153,14,gray_blight,red_spider,Grey Blight (30).jpg,Red Spider 16.jpg
+13555,4207,2,gray_blight,gray_blight,Grey Blight (30).png,Gray Blight 1404.jpg
+13556,12153,12,gray_blight,red_spider,Grey Blight (31).jpg,Red Spider 16.jpg
+13557,3914,6,gray_blight,gray_blight,Grey Blight (31).png,Gray Blight 1140.jpg
+13558,4716,8,gray_blight,gray_blight,Grey Blight (32).jpg,Gray Blight 1863.jpg
+13559,3898,2,gray_blight,gray_blight,Grey Blight (32).png,Gray Blight 1126.jpg
+13560,2580,12,gray_blight,brown_blight,Grey Blight (33).jpg,Brown Blight 1701.jpg
+13561,4169,4,gray_blight,gray_blight,Grey Blight (33).png,Gray Blight 1370.jpg
+13562,4894,10,gray_blight,gray_blight,Grey Blight (34).jpg,Gray Blight 27.jpg
+13563,3896,2,gray_blight,gray_blight,Grey Blight (34).png,Gray Blight 1124.jpg
+13564,12153,12,gray_blight,red_spider,Grey Blight (35).jpg,Red Spider 16.jpg
+13565,11395,4,gray_blight,red_rust,Grey Blight (35).png,Red Rust 907.jpg
+13566,8185,8,gray_blight,helopeltis,Grey Blight (36).jpg,Helopelties 1627.jpg
+13567,5618,0,gray_blight,gray_blight,Grey Blight (36).png,Gray Blight 920.jpg
+13568,511,12,gray_blight,algal_spot,Grey Blight (37).jpg,Algal leaf spot 1459.jpg
+13569,8157,0,gray_blight,helopeltis,Grey Blight (37).png,Helopelties 1601.jpg
+13570,11704,6,gray_blight,red_spider,Grey Blight (38).jpg,Red Spider 1185.jpg
+13571,508,4,gray_blight,algal_spot,Grey Blight (38).png,Algal leaf spot 1456.jpg
+13572,11696,12,gray_blight,red_spider,Grey Blight (39).jpg,Red Spider 1178.jpg
+13573,2586,0,gray_blight,brown_blight,Grey Blight (39).png,Brown Blight 1707.jpg
+13574,7391,14,gray_blight,healthy,Grey Blight (4).jpg,Healthy 912.jpg
+13575,11988,2,gray_blight,red_spider,Grey Blight (4).png,Red Spider 1440.jpg
+13576,8183,8,gray_blight,helopeltis,Grey Blight (40).jpg,Helopelties 1625.jpg
+13577,5276,4,gray_blight,gray_blight,Grey Blight (40).png,Gray Blight 612.jpg
+13578,2380,12,gray_blight,brown_blight,Grey Blight (41).jpg,Brown Blight 1521.jpg
+13579,3922,4,gray_blight,gray_blight,Grey Blight (41).png,Gray Blight 1148.jpg
+13580,2584,10,gray_blight,brown_blight,Grey Blight (42).jpg,Brown Blight 1705.jpg
+13581,1406,8,gray_blight,algal_spot,Grey Blight (42).png,Algal leaf spot 645.jpg
+13582,8201,8,gray_blight,helopeltis,Grey Blight (43).jpg,Helopelties 1641.jpg
+13583,5810,4,gray_blight,healthy,Grey Blight (43).png,Healthy 1093.jpg
+13584,8281,4,gray_blight,helopeltis,Grey Blight (44).jpg,Helopelties 1713.jpg
+13585,8572,6,gray_blight,helopeltis,Grey Blight (44).png,Helopelties 284.jpg
+13586,5073,10,gray_blight,gray_blight,Grey Blight (45).jpg,Gray Blight 43.jpg
+13587,809,2,gray_blight,algal_spot,Grey Blight (45).png,Algal leaf spot 1727.jpg
+13588,2584,4,gray_blight,brown_blight,Grey Blight (46).jpg,Brown Blight 1705.jpg
+13589,809,2,gray_blight,algal_spot,Grey Blight (46).png,Algal leaf spot 1727.jpg
+13590,4894,12,gray_blight,gray_blight,Grey Blight (47).jpg,Gray Blight 27.jpg
+13591,5713,10,gray_blight,healthy,Grey Blight (47).png,Healthy 1005.jpg
+13592,4695,12,gray_blight,gray_blight,Grey Blight (48).jpg,Gray Blight 1844.jpg
+13593,2693,6,gray_blight,brown_blight,Grey Blight (48).png,Brown Blight 1803.jpg
+13594,8183,6,gray_blight,helopeltis,Grey Blight (49).jpg,Helopelties 1625.jpg
+13595,11631,2,gray_blight,red_spider,Grey Blight (49).png,Red Spider 1119.jpg
+13596,3205,16,gray_blight,brown_blight,Grey Blight (5).jpg,Brown Blight 502.jpg
+13597,4780,8,gray_blight,gray_blight,Grey Blight (5).png,Gray Blight 1920.jpg
+13598,4691,10,gray_blight,gray_blight,Grey Blight (50).jpg,Gray Blight 1840.jpg
+13599,911,6,gray_blight,algal_spot,Grey Blight (50).png,Algal leaf spot 2.jpg
+13600,2584,6,gray_blight,brown_blight,Grey Blight (51).jpg,Brown Blight 1705.jpg
+13601,919,4,gray_blight,algal_spot,Grey Blight (51).png,Algal leaf spot 206.jpg
+13602,8187,10,gray_blight,helopeltis,Grey Blight (52).jpg,Helopelties 1629.jpg
+13603,1196,6,gray_blight,algal_spot,Grey Blight (52).png,Algal leaf spot 456.jpg
+13604,5206,14,gray_blight,gray_blight,Grey Blight (53).jpg,Gray Blight 55.jpg
+13605,3878,4,gray_blight,gray_blight,Grey Blight (53).png,Gray Blight 1108.jpg
+13606,4621,10,gray_blight,gray_blight,Grey Blight (54).jpg,Gray Blight 1778.jpg
+13607,2094,16,gray_blight,brown_blight,Grey Blight (55).jpg,Brown Blight 1264.jpg
+13608,514,12,gray_blight,algal_spot,Grey Blight (56).jpg,Algal leaf spot 1461.jpg
+13609,10528,12,gray_blight,red_rust,Grey Blight (57).jpg,Red Rust 2044.jpg
+13610,514,10,gray_blight,algal_spot,Grey Blight (58).jpg,Algal leaf spot 1461.jpg
+13611,4591,12,gray_blight,gray_blight,Grey Blight (59).jpg,Gray Blight 1750.jpg
+13612,2129,14,gray_blight,brown_blight,Grey Blight (6).jpg,Brown Blight 1296.jpg
+13613,4034,6,gray_blight,gray_blight,Grey Blight (6).png,Gray Blight 1249.jpg
+13614,3756,10,gray_blight,gray_blight,Grey Blight (60) (Custom).jpg,Gray Blight 1.jpg
+13615,8197,4,gray_blight,helopeltis,Grey Blight (60).jpg,Helopelties 1638.jpg
+13616,12153,6,gray_blight,red_spider,Grey Blight (61).jpg,Red Spider 16.jpg
+13617,10436,14,gray_blight,red_rust,Grey Blight (62).jpg,Red Rust 1962.jpg
+13618,4691,12,gray_blight,gray_blight,Grey Blight (63).jpg,Gray Blight 1840.jpg
+13619,2380,12,gray_blight,brown_blight,Grey Blight (64).jpg,Brown Blight 1521.jpg
+13620,514,12,gray_blight,algal_spot,Grey Blight (65).jpg,Algal leaf spot 1461.jpg
+13621,8200,6,gray_blight,helopeltis,Grey Blight (66).jpg,Helopelties 1640.jpg
+13622,8276,8,gray_blight,helopeltis,Grey Blight (67).jpg,Helopelties 1709.jpg
+13623,4929,10,gray_blight,gray_blight,Grey Blight (68).jpg,Gray Blight 30.jpg
+13624,6980,16,gray_blight,healthy,Grey Blight (69).jpg,Healthy 542.jpg
+13625,3756,14,gray_blight,gray_blight,Grey Blight (7).jpg,Gray Blight 1.jpg
+13626,439,6,gray_blight,algal_spot,Grey Blight (7).png,Algal leaf spot 1394.jpg
+13627,762,16,gray_blight,algal_spot,Grey Blight (70).jpg,Algal leaf spot 1685.jpg
+13628,7391,12,gray_blight,healthy,Grey Blight (71).jpg,Healthy 912.jpg
+13629,4571,14,gray_blight,gray_blight,Grey Blight (72).jpg,Gray Blight 1732.jpg
+13630,2574,16,gray_blight,brown_blight,Grey Blight (73).jpg,Brown Blight 1697.jpg
+13631,511,14,gray_blight,algal_spot,Grey Blight (74).jpg,Algal leaf spot 1459.jpg
+13632,514,10,gray_blight,algal_spot,Grey Blight (75).jpg,Algal leaf spot 1461.jpg
+13633,5184,10,gray_blight,gray_blight,Grey Blight (76).jpg,Gray Blight 53.jpg
+13634,4695,12,gray_blight,gray_blight,Grey Blight (77).jpg,Gray Blight 1844.jpg
+13635,514,10,gray_blight,algal_spot,Grey Blight (78).jpg,Algal leaf spot 1461.jpg
+13636,8273,10,gray_blight,helopeltis,Grey Blight (79).jpg,Helopelties 1706.jpg
+13637,5206,12,gray_blight,gray_blight,Grey Blight (8).jpg,Gray Blight 55.jpg
+13638,8506,4,gray_blight,helopeltis,Grey Blight (8).png,Helopelties 224.jpg
+13639,12163,12,gray_blight,red_spider,Grey Blight (80).jpg,Red Spider 169.jpg
+13640,4905,10,gray_blight,gray_blight,Grey Blight (81).jpg,Gray Blight 28.jpg
+13641,2129,16,gray_blight,brown_blight,Grey Blight (82).jpg,Brown Blight 1296.jpg
+13642,2580,10,gray_blight,brown_blight,Grey Blight (83).jpg,Brown Blight 1701.jpg
+13643,2580,10,gray_blight,brown_blight,Grey Blight (84).jpg,Brown Blight 1701.jpg
+13644,7644,12,gray_blight,helopeltis,Grey Blight (85).jpg,Helopelties 114.jpg
+13645,4691,14,gray_blight,gray_blight,Grey Blight (86).jpg,Gray Blight 1840.jpg
+13646,2579,14,gray_blight,brown_blight,Grey Blight (87).jpg,Brown Blight 1700.jpg
+13647,2576,10,gray_blight,brown_blight,Grey Blight (88).jpg,Brown Blight 1699.jpg
+13648,2129,14,gray_blight,brown_blight,Grey Blight (89).jpg,Brown Blight 1296.jpg
+13649,4762,10,gray_blight,gray_blight,Grey Blight (9).jpg,Gray Blight 1904.jpg
+13650,1748,10,gray_blight,algal_spot,Grey Blight (9).png,Algal leaf spot 953.jpg
+13651,4624,10,gray_blight,gray_blight,Grey Blight (90).jpg,Gray Blight 1780.jpg
+13652,4715,8,gray_blight,gray_blight,Grey Blight (91).jpg,Gray Blight 1862.jpg
+13653,4894,10,gray_blight,gray_blight,Grey Blight (92).jpg,Gray Blight 27.jpg
+13654,8187,8,gray_blight,helopeltis,Grey Blight (93).jpg,Helopelties 1629.jpg
+13655,7764,12,gray_blight,helopeltis,Grey Blight (94).jpg,Helopelties 1248.jpg
+13656,2579,14,gray_blight,brown_blight,Grey Blight (95).jpg,Brown Blight 1700.jpg
+13657,4691,10,gray_blight,gray_blight,Grey Blight (96).jpg,Gray Blight 1840.jpg
+13658,514,10,gray_blight,algal_spot,Grey Blight (97).jpg,Algal leaf spot 1461.jpg
+13659,10438,14,gray_blight,red_rust,Grey Blight (98).jpg,Red Rust 1964.jpg
+13660,4578,12,gray_blight,gray_blight,Grey Blight (99).jpg,Gray Blight 1739.jpg
+13661,6128,16,healthy,healthy,Healthy (1).jpg,Healthy 138.jpg
+13662,11720,10,healthy,red_spider,Healthy (1).png,Red Spider 12.jpg
+13663,4591,14,healthy,gray_blight,Healthy (10).jpg,Gray Blight 1750.jpg
+13664,5777,6,healthy,healthy,Healthy (10).png,Healthy 1063.jpg
+13665,3721,16,healthy,brown_blight,Healthy (100).jpg,Brown Blight 968.jpg
+13666,10476,12,healthy,red_rust,Healthy (101).jpg,Red Rust 1999.jpg
+13667,4621,16,healthy,gray_blight,Healthy (102).jpg,Gray Blight 1778.jpg
+13668,4859,14,healthy,gray_blight,Healthy (103).jpg,Gray Blight 238.jpg
+13669,2579,10,healthy,brown_blight,Healthy (104).jpg,Brown Blight 1700.jpg
+13670,8184,10,healthy,helopeltis,Healthy (105).jpg,Helopelties 1626.jpg
+13671,763,14,healthy,algal_spot,Healthy (106).jpg,Algal leaf spot 1686.jpg
+13672,2579,16,healthy,brown_blight,Healthy (107).jpg,Brown Blight 1700.jpg
+13673,4621,14,healthy,gray_blight,Healthy (108).jpg,Gray Blight 1778.jpg
+13674,4604,12,healthy,gray_blight,Healthy (109).jpg,Gray Blight 1762.jpg
+13675,3756,16,healthy,gray_blight,Healthy (11).jpg,Gray Blight 1.jpg
+13676,3583,6,healthy,brown_blight,Healthy (11).png,Brown Blight 843.jpg
+13677,2573,10,healthy,brown_blight,Healthy (110).jpg,Brown Blight 1696.jpg
+13678,2579,8,healthy,brown_blight,Healthy (111).jpg,Brown Blight 1700.jpg
+13679,10443,10,healthy,red_rust,Healthy (112).jpg,Red Rust 1969.jpg
+13680,4622,10,healthy,gray_blight,Healthy (113).jpg,Gray Blight 1779.jpg
+13681,2580,10,healthy,brown_blight,Healthy (114).jpg,Brown Blight 1701.jpg
+13682,10443,6,healthy,red_rust,Healthy (115).jpg,Red Rust 1969.jpg
+13683,10443,14,healthy,red_rust,Healthy (116).jpg,Red Rust 1969.jpg
+13684,2579,12,healthy,brown_blight,Healthy (117).jpg,Brown Blight 1700.jpg
+13685,8179,12,healthy,helopeltis,Healthy (118).jpg,Helopelties 1621.jpg
+13686,2579,10,healthy,brown_blight,Healthy (119).jpg,Brown Blight 1700.jpg
+13687,4581,14,healthy,gray_blight,Healthy (12).jpg,Gray Blight 1741.jpg
+13688,1636,8,healthy,algal_spot,Healthy (12).png,Algal leaf spot 852.jpg
+13689,4622,8,healthy,gray_blight,Healthy (120).jpg,Gray Blight 1779.jpg
+13690,3756,10,healthy,gray_blight,Healthy (121).jpg,Gray Blight 1.jpg
+13691,8197,8,healthy,helopeltis,Healthy (122).jpg,Helopelties 1638.jpg
+13692,10437,14,healthy,red_rust,Healthy (123).jpg,Red Rust 1963.jpg
+13693,10476,12,healthy,red_rust,Healthy (124).jpg,Red Rust 1999.jpg
+13694,188,14,healthy,algal_spot,Healthy (125).jpg,Algal leaf spot 1168.jpg
+13695,4613,12,healthy,gray_blight,Healthy (126).jpg,Gray Blight 1770.jpg
+13696,5184,10,healthy,gray_blight,Healthy (127).jpg,Gray Blight 53.jpg
+13697,4703,12,healthy,gray_blight,Healthy (128).jpg,Gray Blight 1851.jpg
+13698,4695,16,healthy,gray_blight,Healthy (129).jpg,Gray Blight 1844.jpg
+13699,511,10,healthy,algal_spot,Healthy (13).jpg,Algal leaf spot 1459.jpg
+13700,5543,2,healthy,gray_blight,Healthy (13).png,Gray Blight 853.jpg
+13701,7391,12,healthy,healthy,Healthy (130).jpg,Healthy 912.jpg
+13702,4597,10,healthy,gray_blight,Healthy (131).jpg,Gray Blight 1756.jpg
+13703,2579,12,healthy,brown_blight,Healthy (132).jpg,Brown Blight 1700.jpg
+13704,5184,8,healthy,gray_blight,Healthy (133).jpg,Gray Blight 53.jpg
+13705,2579,14,healthy,brown_blight,Healthy (134).jpg,Brown Blight 1700.jpg
+13706,8193,8,healthy,helopeltis,Healthy (135).jpg,Helopelties 1634.jpg
+13707,4312,8,healthy,gray_blight,Healthy (136).jpg,Gray Blight 15.jpg
+13708,152,12,healthy,algal_spot,Healthy (137).jpg,Algal leaf spot 1135.jpg
+13709,11704,10,healthy,red_spider,Healthy (138).jpg,Red Spider 1185.jpg
+13710,5173,12,healthy,gray_blight,Healthy (139).jpg,Gray Blight 52.jpg
+13711,4622,12,healthy,gray_blight,Healthy (14).jpg,Gray Blight 1779.jpg
+13712,6203,8,healthy,healthy,Healthy (14).png,Healthy 1447.jpg
+13713,514,12,healthy,algal_spot,Healthy (140).jpg,Algal leaf spot 1461.jpg
+13714,4624,10,healthy,gray_blight,Healthy (141).jpg,Gray Blight 1780.jpg
+13715,4894,12,healthy,gray_blight,Healthy (142).jpg,Gray Blight 27.jpg
+13716,488,12,healthy,algal_spot,Healthy (143).jpg,Algal leaf spot 1438.jpg
+13717,2580,14,healthy,brown_blight,Healthy (144).jpg,Brown Blight 1701.jpg
+13718,511,10,healthy,algal_spot,Healthy (145).jpg,Algal leaf spot 1459.jpg
+13719,3301,14,healthy,brown_blight,Healthy (146).jpg,Brown Blight 59.jpg
+13720,8179,10,healthy,helopeltis,Healthy (147).jpg,Helopelties 1621.jpg
+13721,2576,12,healthy,brown_blight,Healthy (148).jpg,Brown Blight 1699.jpg
+13722,10504,14,healthy,red_rust,Healthy (149).jpg,Red Rust 2022.jpg
+13723,8179,16,healthy,helopeltis,Healthy (15).jpg,Helopelties 1621.jpg
+13724,1881,4,healthy,brown_blight,Healthy (15).png,Brown Blight 1072.jpg
+13725,10476,10,healthy,red_rust,Healthy (150).jpg,Red Rust 1999.jpg
+13726,4694,12,healthy,gray_blight,Healthy (151).jpg,Gray Blight 1843.jpg
+13727,10437,14,healthy,red_rust,Healthy (152).jpg,Red Rust 1963.jpg
+13728,8193,10,healthy,helopeltis,Healthy (16).jpg,Helopelties 1634.jpg
+13729,1576,8,healthy,algal_spot,Healthy (16).png,Algal leaf spot 799.jpg
+13730,2129,12,healthy,brown_blight,Healthy (17).jpg,Brown Blight 1296.jpg
+13731,805,6,healthy,algal_spot,Healthy (17).png,Algal leaf spot 1723.jpg
+13732,3756,14,healthy,gray_blight,Healthy (18).jpg,Gray Blight 1.jpg
+13733,2218,8,healthy,brown_blight,Healthy (18).png,Brown Blight 1376.jpg
+13734,2580,12,healthy,brown_blight,Healthy (19).jpg,Brown Blight 1701.jpg
+13735,810,6,healthy,algal_spot,Healthy (19).png,Algal leaf spot 1728.jpg
+13736,3756,10,healthy,gray_blight,Healthy (2).jpg,Gray Blight 1.jpg
+13737,4159,8,healthy,gray_blight,Healthy (2).png,Gray Blight 1361.jpg
+13738,2129,14,healthy,brown_blight,Healthy (20).jpg,Brown Blight 1296.jpg
+13739,4328,0,healthy,gray_blight,Healthy (20).png,Gray Blight 1513.jpg
+13740,763,14,healthy,algal_spot,Healthy (21).jpg,Algal leaf spot 1686.jpg
+13741,4333,0,healthy,gray_blight,Healthy (21).png,Gray Blight 1518.jpg
+13742,3756,12,healthy,gray_blight,Healthy (22).jpg,Gray Blight 1.jpg
+13743,6375,4,healthy,healthy,Healthy (22).png,Healthy 1601.jpg
+13744,3756,14,healthy,gray_blight,Healthy (23).jpg,Gray Blight 1.jpg
+13745,4207,4,healthy,gray_blight,Healthy (23).png,Gray Blight 1404.jpg
+13746,511,12,healthy,algal_spot,Healthy (24).jpg,Algal leaf spot 1459.jpg
+13747,3914,2,healthy,gray_blight,Healthy (24).png,Gray Blight 1140.jpg
+13748,2582,16,healthy,brown_blight,Healthy (25).jpg,Brown Blight 1703.jpg
+13749,2703,8,healthy,brown_blight,Healthy (25).png,Brown Blight 1812.jpg
+13750,4817,10,healthy,gray_blight,Healthy (26).jpg,Gray Blight 20.jpg
+13751,2802,6,healthy,brown_blight,Healthy (26).png,Brown Blight 1901.jpg
+13752,4624,14,healthy,gray_blight,Healthy (27).jpg,Gray Blight 1780.jpg
+13753,196,6,healthy,algal_spot,Healthy (27).png,Algal leaf spot 1175.jpg
+13754,4423,14,healthy,gray_blight,Healthy (28).jpg,Gray Blight 16.jpg
+13755,770,4,healthy,algal_spot,Healthy (28).png,Algal leaf spot 1692.jpg
+13756,4894,12,healthy,gray_blight,Healthy (29).jpg,Gray Blight 27.jpg
+13757,2971,4,healthy,brown_blight,Healthy (29).png,Brown Blight 292.jpg
+13758,5483,14,healthy,gray_blight,Healthy (3).jpg,Gray Blight 8.jpg
+13759,6363,8,healthy,healthy,Healthy (3).png,Healthy 1591.jpg
+13760,2576,8,healthy,brown_blight,Healthy (30).jpg,Brown Blight 1699.jpg
+13761,770,4,healthy,algal_spot,Healthy (30).png,Algal leaf spot 1692.jpg
+13762,10437,14,healthy,red_rust,Healthy (31).jpg,Red Rust 1963.jpg
+13763,6227,2,healthy,healthy,Healthy (31).png,Healthy 1469.jpg
+13764,4624,12,healthy,gray_blight,Healthy (32).jpg,Gray Blight 1780.jpg
+13765,857,4,healthy,algal_spot,Healthy (32).png,Algal leaf spot 1770.jpg
+13766,4624,12,healthy,gray_blight,Healthy (33).jpg,Gray Blight 1780.jpg
+13767,4146,8,healthy,gray_blight,Healthy (33).png,Gray Blight 135.jpg
+13768,12153,10,healthy,red_spider,Healthy (34).jpg,Red Spider 16.jpg
+13769,2340,8,healthy,brown_blight,Healthy (34).png,Brown Blight 1486.jpg
+13770,8194,10,healthy,helopeltis,Healthy (35).jpg,Helopelties 1635.jpg
+13771,840,6,healthy,algal_spot,Healthy (35).png,Algal leaf spot 1755.jpg
+13772,4597,10,healthy,gray_blight,Healthy (36).jpg,Gray Blight 1756.jpg
+13773,5201,4,healthy,gray_blight,Healthy (36).png,Gray Blight 545.jpg
+13774,5206,12,healthy,gray_blight,Healthy (37).jpg,Gray Blight 55.jpg
+13775,4198,8,healthy,gray_blight,Healthy (37).png,Gray Blight 1397.jpg
+13776,2576,14,healthy,brown_blight,Healthy (38).jpg,Brown Blight 1699.jpg
+13777,2095,8,healthy,brown_blight,Healthy (38).png,Brown Blight 1265.jpg
+13778,511,12,healthy,algal_spot,Healthy (39).jpg,Algal leaf spot 1459.jpg
+13779,809,4,healthy,algal_spot,Healthy (39).png,Algal leaf spot 1727.jpg
+13780,2427,16,healthy,brown_blight,Healthy (4).jpg,Brown Blight 1564.jpg
+13781,2707,8,healthy,brown_blight,Healthy (4).png,Brown Blight 1816.jpg
+13782,4817,14,healthy,gray_blight,Healthy (40).jpg,Gray Blight 20.jpg
+13783,5642,2,healthy,gray_blight,Healthy (40).png,Gray Blight 942.jpg
+13784,8197,8,healthy,helopeltis,Healthy (41).jpg,Helopelties 1638.jpg
+13785,750,8,healthy,algal_spot,Healthy (41).png,Algal leaf spot 1674.jpg
+13786,511,12,healthy,algal_spot,Healthy (42).jpg,Algal leaf spot 1459.jpg
+13787,6573,6,healthy,healthy,Healthy (42).png,Healthy 1780.jpg
+13788,2496,16,healthy,brown_blight,Healthy (43).jpg,Brown Blight 1626.jpg
+13789,821,8,healthy,algal_spot,Healthy (43).png,Algal leaf spot 1738.jpg
+13790,10446,14,healthy,red_rust,Healthy (44).jpg,Red Rust 1971.jpg
+13791,5201,4,healthy,gray_blight,Healthy (44).png,Gray Blight 545.jpg
+13792,2575,12,healthy,brown_blight,Healthy (45).jpg,Brown Blight 1698.jpg
+13793,4214,6,healthy,gray_blight,Healthy (45).png,Gray Blight 1410.jpg
+13794,4624,12,healthy,gray_blight,Healthy (46).jpg,Gray Blight 1780.jpg
+13795,4438,2,healthy,gray_blight,Healthy (46).png,Gray Blight 1612.jpg
+13796,4691,14,healthy,gray_blight,Healthy (47).jpg,Gray Blight 1840.jpg
+13797,5102,4,healthy,gray_blight,Healthy (47).png,Gray Blight 456.jpg
+13798,5970,12,healthy,healthy,Healthy (48).jpg,Healthy 1237.jpg
+13799,2517,4,healthy,brown_blight,Healthy (48).png,Brown Blight 1645.jpg
+13800,2129,12,healthy,brown_blight,Healthy (49).jpg,Brown Blight 1296.jpg
+13801,11696,14,healthy,red_spider,Healthy (5).jpg,Red Spider 1178.jpg
+13802,9693,2,healthy,red_rust,Healthy (5).png,Red Rust 1293.jpg
+13803,11732,14,healthy,red_spider,Healthy (50).jpg,Red Spider 121.jpg
+13804,1847,16,healthy,brown_blight,Healthy (51).jpg,Brown Blight 1041.jpg
+13805,4624,12,healthy,gray_blight,Healthy (52).jpg,Gray Blight 1780.jpg
+13806,197,16,healthy,algal_spot,Healthy (53).jpg,Algal leaf spot 1176.jpg
+13807,426,16,healthy,algal_spot,Healthy (54).jpg,Algal leaf spot 1382.jpg
+13808,4905,14,healthy,gray_blight,Healthy (55).jpg,Gray Blight 28.jpg
+13809,4916,12,healthy,gray_blight,Healthy (56).jpg,Gray Blight 29.jpg
+13810,4691,14,healthy,gray_blight,Healthy (57).jpg,Gray Blight 1840.jpg
+13811,12153,8,healthy,red_spider,Healthy (58).jpg,Red Spider 16.jpg
+13812,69,12,healthy,algal_spot,Healthy (59).jpg,Algal leaf spot 1060.jpg
+13813,6627,12,healthy,healthy,Healthy (6).jpg,Healthy 224.jpg
+13814,1603,4,healthy,algal_spot,Healthy (6).png,Algal leaf spot 822.jpg
+13815,511,14,healthy,algal_spot,Healthy (60).jpg,Algal leaf spot 1459.jpg
+13816,2129,12,healthy,brown_blight,Healthy (61).jpg,Brown Blight 1296.jpg
+13817,11658,10,healthy,red_spider,Healthy (62).jpg,Red Spider 1143.jpg
+13818,12153,10,healthy,red_spider,Healthy (63).jpg,Red Spider 16.jpg
+13819,2129,10,healthy,brown_blight,Healthy (64).jpg,Brown Blight 1296.jpg
+13820,4624,10,healthy,gray_blight,Healthy (65).jpg,Gray Blight 1780.jpg
+13821,2129,10,healthy,brown_blight,Healthy (66).jpg,Brown Blight 1296.jpg
+13822,2129,14,healthy,brown_blight,Healthy (67).jpg,Brown Blight 1296.jpg
+13823,11704,10,healthy,red_spider,Healthy (68).jpg,Red Spider 1185.jpg
+13824,8197,12,healthy,helopeltis,Healthy (69).jpg,Helopelties 1638.jpg
+13825,511,10,healthy,algal_spot,Healthy (7).jpg,Algal leaf spot 1459.jpg
+13826,4747,4,healthy,gray_blight,Healthy (7).png,Gray Blight 1891.jpg
+13827,4624,12,healthy,gray_blight,Healthy (70).jpg,Gray Blight 1780.jpg
+13828,8183,12,healthy,helopeltis,Healthy (71).jpg,Helopelties 1625.jpg
+13829,2129,12,healthy,brown_blight,Healthy (72).jpg,Brown Blight 1296.jpg
+13830,11696,12,healthy,red_spider,Healthy (73).jpg,Red Spider 1178.jpg
+13831,17,16,healthy,algal_spot,Healthy (74).jpg,Algal leaf spot 1013.jpg
+13832,2482,12,healthy,brown_blight,Healthy (75).jpg,Brown Blight 1613.jpg
+13833,46,16,healthy,algal_spot,Healthy (76).jpg,Algal leaf spot 104.jpg
+13834,8181,4,healthy,helopeltis,Healthy (77).jpg,Helopelties 1623.jpg
+13835,4597,10,healthy,gray_blight,Healthy (78).jpg,Gray Blight 1756.jpg
+13836,8187,12,healthy,helopeltis,Healthy (79).jpg,Helopelties 1629.jpg
+13837,4762,14,healthy,gray_blight,Healthy (8).jpg,Gray Blight 1904.jpg
+13838,2604,4,healthy,brown_blight,Healthy (8).png,Brown Blight 1723.jpg
+13839,8187,10,healthy,helopeltis,Healthy (80).jpg,Helopelties 1629.jpg
+13840,5039,8,healthy,gray_blight,Healthy (81).jpg,Gray Blight 4.jpg
+13841,11536,10,healthy,red_spider,Healthy (82).jpg,Red Spider 1033.jpg
+13842,4894,12,healthy,gray_blight,Healthy (83).jpg,Gray Blight 27.jpg
+13843,4624,8,healthy,gray_blight,Healthy (84).jpg,Gray Blight 1780.jpg
+13844,3307,16,healthy,brown_blight,Healthy (85).jpg,Brown Blight 595.jpg
+13845,1898,12,healthy,brown_blight,Healthy (86).jpg,Brown Blight 1088.jpg
+13846,8187,12,healthy,helopeltis,Healthy (87).jpg,Helopelties 1629.jpg
+13847,2580,12,healthy,brown_blight,Healthy (88).jpg,Brown Blight 1701.jpg
+13848,4695,14,healthy,gray_blight,Healthy (89).jpg,Gray Blight 1844.jpg
+13849,2316,16,healthy,brown_blight,Healthy (9).jpg,Brown Blight 1464.jpg
+13850,5076,2,healthy,gray_blight,Healthy (9).png,Gray Blight 432.jpg
+13851,5945,16,healthy,healthy,Healthy (90).jpg,Healthy 1214.jpg
+13852,6316,14,healthy,healthy,Healthy (91).jpg,Healthy 1549.jpg
+13853,3514,16,healthy,brown_blight,Healthy (92).jpg,Brown Blight 781.jpg
+13854,12686,14,healthy,red_spider,Healthy (93).jpg,Red Spider 64.jpg
+13855,11732,12,healthy,red_spider,Healthy (94).jpg,Red Spider 121.jpg
+13856,435,16,healthy,algal_spot,Healthy (95).jpg,Algal leaf spot 1390.jpg
+13857,4602,14,healthy,gray_blight,Healthy (96).jpg,Gray Blight 1760.jpg
+13858,3756,14,healthy,gray_blight,Healthy (97).jpg,Gray Blight 1.jpg
+13859,10435,14,healthy,red_rust,Healthy (98).jpg,Red Rust 1961.jpg
+13860,1427,16,healthy,algal_spot,Healthy (99).jpg,Algal leaf spot 664.jpg
+13861,12153,12,red_spot,red_spider,Red Spot (1).jpg,Red Spider 16.jpg
+13862,11713,2,red_spot,red_spider,Red Spot (1).png,Red Spider 1193.jpg
+13863,7472,12,red_spot,healthy,Red Spot (10).jpg,Healthy 986.jpg
+13864,3818,2,red_spot,gray_blight,Red Spot (10).png,Gray Blight 1054.jpg
+13865,1041,16,red_spot,algal_spot,Red Spot (100).jpg,Algal leaf spot 316.jpg
+13866,4312,14,red_spot,gray_blight,Red Spot (101).jpg,Gray Blight 15.jpg
+13867,8191,6,red_spot,helopeltis,Red Spot (102).jpg,Helopelties 1632.jpg
+13868,4951,6,red_spot,gray_blight,Red Spot (103).jpg,Gray Blight 32.jpg
+13869,4624,10,red_spot,gray_blight,Red Spot (104).jpg,Gray Blight 1780.jpg
+13870,5206,10,red_spot,gray_blight,Red Spot (105).jpg,Gray Blight 55.jpg
+13871,8231,10,red_spot,helopeltis,Red Spot (106).jpg,Helopelties 1669.jpg
+13872,8165,8,red_spot,helopeltis,Red Spot (107).jpg,Helopelties 1609.jpg
+13873,8195,6,red_spot,helopeltis,Red Spot (108).jpg,Helopelties 1636.jpg
+13874,511,10,red_spot,algal_spot,Red Spot (109).jpg,Algal leaf spot 1459.jpg
+13875,2388,16,red_spot,brown_blight,Red Spot (11).jpg,Brown Blight 1529.jpg
+13876,4685,2,red_spot,gray_blight,Red Spot (11).png,Gray Blight 1835.jpg
+13877,4602,14,red_spot,gray_blight,Red Spot (110).jpg,Gray Blight 1760.jpg
+13878,12738,14,red_spot,red_spider,Red Spot (111).jpg,Red Spider 687.jpg
+13879,7391,14,red_spot,healthy,Red Spot (112).jpg,Healthy 912.jpg
+13880,4613,12,red_spot,gray_blight,Red Spot (113).jpg,Gray Blight 1770.jpg
+13881,11876,8,red_spot,red_spider,Red Spot (114).jpg,Red Spider 134.jpg
+13882,8178,12,red_spot,helopeltis,Red Spot (115).jpg,Helopelties 1620.jpg
+13883,4594,12,red_spot,gray_blight,Red Spot (116).jpg,Gray Blight 1753.jpg
+13884,12163,8,red_spot,red_spider,Red Spot (117).jpg,Red Spider 169.jpg
+13885,11743,12,red_spot,red_spider,Red Spot (118).jpg,Red Spider 122.jpg
+13886,511,8,red_spot,algal_spot,Red Spot (119).jpg,Algal leaf spot 1459.jpg
+13887,10443,8,red_spot,red_rust,Red Spot (12).jpg,Red Rust 1969.jpg
+13888,8453,6,red_spot,helopeltis,Red Spot (12).png,Helopelties 1869.jpg
+13889,2579,12,red_spot,brown_blight,Red Spot (120).jpg,Brown Blight 1700.jpg
+13890,12153,6,red_spot,red_spider,Red Spot (121).jpg,Red Spider 16.jpg
+13891,511,10,red_spot,algal_spot,Red Spot (122).jpg,Algal leaf spot 1459.jpg
+13892,4695,12,red_spot,gray_blight,Red Spot (123).jpg,Gray Blight 1844.jpg
+13893,4624,8,red_spot,gray_blight,Red Spot (124).jpg,Gray Blight 1780.jpg
+13894,2576,14,red_spot,brown_blight,Red Spot (125).jpg,Brown Blight 1699.jpg
+13895,12705,14,red_spot,red_spider,Red Spot (126).jpg,Red Spider 657.jpg
+13896,11704,6,red_spot,red_spider,Red Spot (127).jpg,Red Spider 1185.jpg
+13897,511,12,red_spot,algal_spot,Red Spot (128).jpg,Algal leaf spot 1459.jpg
+13898,248,16,red_spot,algal_spot,Red Spot (129).jpg,Algal leaf spot 1221.jpg
+13899,1216,16,red_spot,algal_spot,Red Spot (13).jpg,Algal leaf spot 474.jpg
+13900,4000,2,red_spot,gray_blight,Red Spot (13).png,Gray Blight 1218.jpg
+13901,4888,16,red_spot,gray_blight,Red Spot (130).jpg,Gray Blight 264.jpg
+13902,10432,14,red_spot,red_rust,Red Spot (131).jpg,Red Rust 1959.jpg
+13903,2320,12,red_spot,brown_blight,Red Spot (132).jpg,Brown Blight 1468.jpg
+13904,6494,12,red_spot,healthy,Red Spot (133).jpg,Healthy 1709.jpg
+13905,4905,10,red_spot,gray_blight,Red Spot (134).jpg,Gray Blight 28.jpg
+13906,4528,12,red_spot,gray_blight,Red Spot (135).jpg,Gray Blight 1694.jpg
+13907,266,16,red_spot,algal_spot,Red Spot (136).jpg,Algal leaf spot 1238.jpg
+13908,1624,14,red_spot,algal_spot,Red Spot (137).jpg,Algal leaf spot 841.jpg
+13909,10528,12,red_spot,red_rust,Red Spot (138).jpg,Red Rust 2044.jpg
+13910,4928,12,red_spot,gray_blight,Red Spot (139).jpg,Gray Blight 3.jpg
+13911,4624,8,red_spot,gray_blight,Red Spot (14).jpg,Gray Blight 1780.jpg
+13912,4214,4,red_spot,gray_blight,Red Spot (14).png,Gray Blight 1410.jpg
+13913,4691,12,red_spot,gray_blight,Red Spot (140).jpg,Gray Blight 1840.jpg
+13914,5851,12,red_spot,healthy,Red Spot (141).jpg,Healthy 113.jpg
+13915,2580,14,red_spot,brown_blight,Red Spot (142).jpg,Brown Blight 1701.jpg
+13916,599,16,red_spot,algal_spot,Red Spot (143).jpg,Algal leaf spot 1538.jpg
+13917,4624,12,red_spot,gray_blight,Red Spot (144).jpg,Gray Blight 1780.jpg
+13918,4691,10,red_spot,gray_blight,Red Spot (145).jpg,Gray Blight 1840.jpg
+13919,514,14,red_spot,algal_spot,Red Spot (146).jpg,Algal leaf spot 1461.jpg
+13920,4691,10,red_spot,gray_blight,Red Spot (147).jpg,Gray Blight 1840.jpg
+13921,8193,8,red_spot,helopeltis,Red Spot (148).jpg,Helopelties 1634.jpg
+13922,4691,10,red_spot,gray_blight,Red Spot (15).jpg,Gray Blight 1840.jpg
+13923,13082,4,red_spot,red_spider,Red Spot (15).png,Red Spider 997.jpg
+13924,11700,4,red_spot,red_spider,Red Spot (16).jpg,Red Spider 1181.jpg
+13925,2586,0,red_spot,brown_blight,Red Spot (16).png,Brown Blight 1707.jpg
+13926,3756,8,red_spot,gray_blight,Red Spot (17).jpg,Gray Blight 1.jpg
+13927,10922,0,red_spot,red_rust,Red Spot (17).png,Red Rust 481.jpg
+13928,514,12,red_spot,algal_spot,Red Spot (18).jpg,Algal leaf spot 1461.jpg
+13929,3914,2,red_spot,gray_blight,Red Spot (18).png,Gray Blight 1140.jpg
+13930,4594,12,red_spot,gray_blight,Red Spot (19).jpg,Gray Blight 1753.jpg
+13931,810,4,red_spot,algal_spot,Red Spot (19).png,Algal leaf spot 1728.jpg
+13932,514,12,red_spot,algal_spot,Red Spot (2).jpg,Algal leaf spot 1461.jpg
+13933,12165,2,red_spot,red_spider,Red Spot (2).png,Red Spider 170.jpg
+13934,2579,14,red_spot,brown_blight,Red Spot (20).jpg,Brown Blight 1700.jpg
+13935,16,4,red_spot,algal_spot,Red Spot (20).png,Algal leaf spot 1012.jpg
+13936,10443,10,red_spot,red_rust,Red Spot (21).jpg,Red Rust 1969.jpg
+13937,1628,4,red_spot,algal_spot,Red Spot (21).png,Algal leaf spot 845.jpg
+13938,2579,14,red_spot,brown_blight,Red Spot (22).jpg,Brown Blight 1700.jpg
+13939,10886,0,red_spot,red_rust,Red Spot (22).png,Red Rust 449.jpg
+13940,4624,10,red_spot,gray_blight,Red Spot (23).jpg,Gray Blight 1780.jpg
+13941,1638,8,red_spot,algal_spot,Red Spot (23).png,Algal leaf spot 854.jpg
+13942,10441,12,red_spot,red_rust,Red Spot (24).jpg,Red Rust 1967.jpg
+13943,841,6,red_spot,algal_spot,Red Spot (24).png,Algal leaf spot 1756.jpg
+13944,511,12,red_spot,algal_spot,Red Spot (25).jpg,Algal leaf spot 1459.jpg
+13945,2585,2,red_spot,brown_blight,Red Spot (25).png,Brown Blight 1706.jpg
+13946,5184,6,red_spot,gray_blight,Red Spot (26).jpg,Gray Blight 53.jpg
+13947,3884,4,red_spot,gray_blight,Red Spot (26).png,Gray Blight 1113.jpg
+13948,7044,12,red_spot,healthy,Red Spot (27).jpg,Healthy 60.jpg
+13949,186,12,red_spot,algal_spot,Red Spot (27).png,Algal leaf spot 1166.jpg
+13950,5039,10,red_spot,gray_blight,Red Spot (28).jpg,Gray Blight 4.jpg
+13951,3997,4,red_spot,gray_blight,Red Spot (28).png,Gray Blight 1215.jpg
+13952,514,10,red_spot,algal_spot,Red Spot (29).jpg,Algal leaf spot 1461.jpg
+13953,7448,8,red_spot,healthy,Red Spot (29).png,Healthy 964.jpg
+13954,476,12,red_spot,algal_spot,Red Spot (3).jpg,Algal leaf spot 1427.jpg
+13955,5047,2,red_spot,gray_blight,Red Spot (3).png,Gray Blight 406.jpg
+13956,8566,12,red_spot,helopeltis,Red Spot (30).jpg,Helopelties 279.jpg
+13957,811,4,red_spot,algal_spot,Red Spot (30).png,Algal leaf spot 1729.jpg
+13958,107,18,red_spot,algal_spot,Red Spot (31).jpg,Algal leaf spot 1095.jpg
+13959,11791,0,red_spot,red_spider,Red Spot (31).png,Red Spider 1263.jpg
+13960,6090,14,red_spot,healthy,Red Spot (32).jpg,Healthy 1345.jpg
+13961,11793,8,red_spot,red_spider,Red Spot (32).png,Red Spider 1265.jpg
+13962,3557,14,red_spot,brown_blight,Red Spot (33).jpg,Brown Blight 82.jpg
+13963,3814,0,red_spot,gray_blight,Red Spot (33).png,Gray Blight 1050.jpg
+13964,13083,12,red_spot,red_spider,Red Spot (34).jpg,Red Spider 998.jpg
+13965,1336,8,red_spot,algal_spot,Red Spot (34).png,Algal leaf spot 582.jpg
+13966,11774,10,red_spot,red_spider,Red Spot (35).jpg,Red Spider 1248.jpg
+13967,5642,2,red_spot,gray_blight,Red Spot (35).png,Gray Blight 942.jpg
+13968,10528,12,red_spot,red_rust,Red Spot (36).jpg,Red Rust 2044.jpg
+13969,2488,6,red_spot,brown_blight,Red Spot (36).png,Brown Blight 1619.jpg
+13970,2574,16,red_spot,brown_blight,Red Spot (37).jpg,Brown Blight 1697.jpg
+13971,11904,4,red_spot,red_spider,Red Spot (37).png,Red Spider 1365.jpg
+13972,499,16,red_spot,algal_spot,Red Spot (38).jpg,Algal leaf spot 1448.jpg
+13973,10689,4,red_spot,red_rust,Red Spot (38).png,Red Rust 271.jpg
+13974,6451,16,red_spot,healthy,Red Spot (39).jpg,Healthy 1670.jpg
+13975,3172,4,red_spot,brown_blight,Red Spot (39).png,Brown Blight 473.jpg
+13976,10476,10,red_spot,red_rust,Red Spot (4).jpg,Red Rust 1999.jpg
+13977,5700,2,red_spot,gray_blight,Red Spot (4).png,Gray Blight 995.jpg
+13978,4703,14,red_spot,gray_blight,Red Spot (40).jpg,Gray Blight 1851.jpg
+13979,3764,6,red_spot,gray_blight,Red Spot (40).png,Gray Blight 1005.jpg
+13980,9233,14,red_spot,helopeltis,Red Spot (41).jpg,Helopelties 88.jpg
+13981,3798,2,red_spot,gray_blight,Red Spot (41).png,Gray Blight 1036.jpg
+13982,1571,16,red_spot,algal_spot,Red Spot (42).jpg,Algal leaf spot 794.jpg
+13983,911,6,red_spot,algal_spot,Red Spot (42).png,Algal leaf spot 2.jpg
+13984,4817,16,red_spot,gray_blight,Red Spot (43).jpg,Gray Blight 20.jpg
+13985,8212,0,red_spot,helopeltis,Red Spot (43).png,Helopelties 1651.jpg
+13986,7391,12,red_spot,healthy,Red Spot (44).jpg,Healthy 912.jpg
+13987,514,16,red_spot,algal_spot,Red Spot (45).jpg,Algal leaf spot 1461.jpg
+13988,8180,6,red_spot,helopeltis,Red Spot (46).jpg,Helopelties 1622.jpg
+13989,2572,16,red_spot,brown_blight,Red Spot (47).jpg,Brown Blight 1695.jpg
+13990,5794,14,red_spot,healthy,Red Spot (48).jpg,Healthy 1079.jpg
+13991,7408,12,red_spot,healthy,Red Spot (49).jpg,Healthy 928.jpg
+13992,7292,16,red_spot,healthy,Red Spot (5).jpg,Healthy 823.jpg
+13993,3979,4,red_spot,gray_blight,Red Spot (5).png,Gray Blight 12.jpg
+13994,11578,10,red_spot,red_spider,Red Spot (50).jpg,Red Spider 1071.jpg
+13995,2579,12,red_spot,brown_blight,Red Spot (51).jpg,Brown Blight 1700.jpg
+13996,8179,12,red_spot,helopeltis,Red Spot (52).jpg,Helopelties 1621.jpg
+13997,4622,12,red_spot,gray_blight,Red Spot (53).jpg,Gray Blight 1779.jpg
+13998,4894,12,red_spot,gray_blight,Red Spot (54).jpg,Gray Blight 27.jpg
+13999,901,14,red_spot,algal_spot,Red Spot (55).jpg,Algal leaf spot 190.jpg
+14000,8174,14,red_spot,helopeltis,Red Spot (56).jpg,Helopelties 1617.jpg
+14001,5206,14,red_spot,gray_blight,Red Spot (57).jpg,Gray Blight 55.jpg
+14002,514,12,red_spot,algal_spot,Red Spot (58).jpg,Algal leaf spot 1461.jpg
+14003,511,12,red_spot,algal_spot,Red Spot (59).jpg,Algal leaf spot 1459.jpg
+14004,2129,16,red_spot,brown_blight,Red Spot (6).jpg,Brown Blight 1296.jpg
+14005,816,4,red_spot,algal_spot,Red Spot (6).png,Algal leaf spot 1733.jpg
+14006,4894,10,red_spot,gray_blight,Red Spot (60).jpg,Gray Blight 27.jpg
+14007,4716,10,red_spot,gray_blight,Red Spot (61).jpg,Gray Blight 1863.jpg
+14008,2584,8,red_spot,brown_blight,Red Spot (62).jpg,Brown Blight 1705.jpg
+14009,8181,10,red_spot,helopeltis,Red Spot (63).jpg,Helopelties 1623.jpg
+14010,8187,8,red_spot,helopeltis,Red Spot (64).jpg,Helopelties 1629.jpg
+14011,8178,12,red_spot,helopeltis,Red Spot (65).jpg,Helopelties 1620.jpg
+14012,11655,14,red_spot,red_spider,Red Spot (66).jpg,Red Spider 1140.jpg
+14013,8180,8,red_spot,helopeltis,Red Spot (67).jpg,Helopelties 1622.jpg
+14014,8172,8,red_spot,helopeltis,Red Spot (68).jpg,Helopelties 1615.jpg
+14015,8203,6,red_spot,helopeltis,Red Spot (69).jpg,Helopelties 1643.jpg
+14016,11732,12,red_spot,red_spider,Red Spot (7).jpg,Red Spider 121.jpg
+14017,817,4,red_spot,algal_spot,Red Spot (7).png,Algal leaf spot 1734.jpg
+14018,4894,8,red_spot,gray_blight,Red Spot (70).jpg,Gray Blight 27.jpg
+14019,8207,2,red_spot,helopeltis,Red Spot (71).jpg,Helopelties 1647.jpg
+14020,8197,12,red_spot,helopeltis,Red Spot (72).jpg,Helopelties 1638.jpg
+14021,4616,4,red_spot,gray_blight,Red Spot (73).jpg,Gray Blight 1773.jpg
+14022,2584,10,red_spot,brown_blight,Red Spot (74).jpg,Brown Blight 1705.jpg
+14023,8195,8,red_spot,helopeltis,Red Spot (75).jpg,Helopelties 1636.jpg
+14024,8195,8,red_spot,helopeltis,Red Spot (76).jpg,Helopelties 1636.jpg
+14025,8207,8,red_spot,helopeltis,Red Spot (77).jpg,Helopelties 1647.jpg
+14026,11843,12,red_spot,red_spider,Red Spot (78).jpg,Red Spider 131.jpg
+14027,514,12,red_spot,algal_spot,Red Spot (79).jpg,Algal leaf spot 1461.jpg
+14028,4591,10,red_spot,gray_blight,Red Spot (8).jpg,Gray Blight 1750.jpg
+14029,10707,8,red_spot,red_rust,Red Spot (8).png,Red Rust 288.jpg
+14030,5206,10,red_spot,gray_blight,Red Spot (80).jpg,Gray Blight 55.jpg
+14031,5206,12,red_spot,gray_blight,Red Spot (81).jpg,Gray Blight 55.jpg
+14032,8200,8,red_spot,helopeltis,Red Spot (82).jpg,Helopelties 1640.jpg
+14033,5206,10,red_spot,gray_blight,Red Spot (83).jpg,Gray Blight 55.jpg
+14034,511,12,red_spot,algal_spot,Red Spot (84).jpg,Algal leaf spot 1459.jpg
+14035,4588,10,red_spot,gray_blight,Red Spot (85).jpg,Gray Blight 1748.jpg
+14036,514,12,red_spot,algal_spot,Red Spot (86).jpg,Algal leaf spot 1461.jpg
+14037,5206,12,red_spot,gray_blight,Red Spot (87).jpg,Gray Blight 55.jpg
+14038,8275,8,red_spot,helopeltis,Red Spot (88).jpg,Helopelties 1708.jpg
+14039,8204,4,red_spot,helopeltis,Red Spot (89).jpg,Helopelties 1644.jpg
+14040,4594,10,red_spot,gray_blight,Red Spot (9).jpg,Gray Blight 1753.jpg
+14041,3877,0,red_spot,gray_blight,Red Spot (9).png,Gray Blight 1107.jpg
+14042,8272,4,red_spot,helopeltis,Red Spot (90).jpg,Helopelties 1705.jpg
+14043,8185,6,red_spot,helopeltis,Red Spot (91).jpg,Helopelties 1627.jpg
+14044,8170,6,red_spot,helopeltis,Red Spot (92).jpg,Helopelties 1613.jpg
+14045,8180,8,red_spot,helopeltis,Red Spot (93).jpg,Helopelties 1622.jpg
+14046,4762,12,red_spot,gray_blight,Red Spot (94).jpg,Gray Blight 1904.jpg
+14047,2129,10,red_spot,brown_blight,Red Spot (95).jpg,Brown Blight 1296.jpg
+14048,8197,8,red_spot,helopeltis,Red Spot (96).jpg,Helopelties 1638.jpg
+14049,10457,8,red_spot,red_rust,Red Spot (97).jpg,Red Rust 1981.jpg
+14050,8187,6,red_spot,helopeltis,Red Spot (98).jpg,Helopelties 1629.jpg
+14051,8200,8,red_spot,helopeltis,Red Spot (99).jpg,Helopelties 1640.jpg

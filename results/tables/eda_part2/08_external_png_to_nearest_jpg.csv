@@ -1,0 +1,243 @@
+i,j,dino,sscd,png,jpg,png_label,jpg_label
+643,624,0.94851595,0.09305164,Healthy (34).png,Healthy (25).jpg,healthy,healthy
+253,636,0.9459747,0.007146241,Brown Blight (28).png,Healthy (31).jpg,brown_blight,healthy
+190,514,0.9439864,0.10363235,Algal Spot (96).png,Grey Blight (71).jpg,algal_spot,gray_blight
+645,594,0.9422815,0.046569493,Healthy (35).png,Healthy (10).jpg,healthy,healthy
+657,636,0.94176096,0.08037283,Healthy (41).png,Healthy (31).jpg,healthy,healthy
+631,588,0.93989915,0.094315544,Healthy (28).png,Healthy (7).jpg,healthy,healthy
+629,594,0.93967575,0.03251037,Healthy (27).png,Healthy (10).jpg,healthy,healthy
+635,588,0.9380706,0.10235539,Healthy (30).png,Healthy (7).jpg,healthy,healthy
+641,690,0.9373417,0.135386,Healthy (33).png,Healthy (67).jpg,healthy,healthy
+661,650,0.93722945,0.095013805,Healthy (43).png,Healthy (38).jpg,healthy,healthy
+603,719,0.9345436,0.12595859,Healthy (14).png,Healthy (96).jpg,healthy,healthy
+647,594,0.9334239,0.074737266,Healthy (36).png,Healthy (10).jpg,healthy,healthy
+639,588,0.93334067,0.09271273,Healthy (32).png,Healthy (7).jpg,healthy,healthy
+653,125,0.9326763,0.06039087,Healthy (39).png,Algal Spot_63.jpg,healthy,algal_spot
+821,311,0.9325539,0.009015779,Red Spot (23).png,Brown Blight (66).jpg,red_spot,brown_blight
+615,678,0.93118745,0.09422992,Healthy (20).png,Healthy (55).jpg,healthy,healthy
+583,252,0.9309161,0.1626272,Healthy (4).png,Brown Blight (28).jpg,healthy,brown_blight
+847,677,0.9298094,0.11792625,Red Spot (36).png,Healthy (54).jpg,red_spot,healthy
+453,594,0.9277532,0.1239978,Grey Blight (32).png,Healthy (10).jpg,gray_blight,healthy
+449,410,0.92752254,0.10740802,Grey Blight (30).png,Grey Blight (11).jpg,gray_blight,gray_blight
+595,588,0.9273984,0.10326487,Healthy (10).png,Healthy (7).jpg,healthy,healthy
+605,648,0.9267619,0.07160248,Healthy (15).png,Healthy (37).jpg,healthy,healthy
+18,505,0.92646813,0.06362676,Algal Spot (10).png,Grey Blight (62).jpg,algal_spot,gray_blight
+591,668,0.9261214,0.17613041,Healthy (8).png,Healthy (47).jpg,healthy,healthy
+849,408,0.92596275,0.0813839,Red Spot (37).png,Grey Blight (10).jpg,red_spot,gray_blight
+457,95,0.9223783,-0.023669032,Grey Blight (34).png,Algal Spot_48.jpg,gray_blight,algal_spot
+637,594,0.92162305,0.10963747,Healthy (31).png,Healthy (10).jpg,healthy,healthy
+665,648,0.92151755,0.06401857,Healthy (45).png,Healthy (37).jpg,healthy,healthy
+609,520,0.92136866,0.0072428263,Healthy (17).png,Grey Blight (77).jpg,healthy,gray_blight
+577,141,0.92129874,0.09563199,Healthy (1).png,Algal Spot_71.jpg,healthy,algal_spot
+621,588,0.92090166,0.060207598,Healthy (23).png,Healthy (7).jpg,healthy,healthy
+611,594,0.9205092,0.16689956,Healthy (18).png,Healthy (10).jpg,healthy,healthy
+48,604,0.9204338,0.0009780498,Algal Spot (25).png,Healthy (15).jpg,algal_spot,healthy
+451,246,0.92041564,0.058229543,Grey Blight (31).png,Brown Blight (25).jpg,gray_blight,brown_blight
+441,159,0.92023796,0.026781235,Grey Blight (26).png,Algal Spot_80.jpg,gray_blight,algal_spot
+34,242,0.9202101,-0.014600922,Algal Spot (18).png,Brown Blight (23).jpg,algal_spot,brown_blight
+839,312,0.91971177,0.14342849,Red Spot (32).png,Brown Blight (67).jpg,red_spot,brown_blight
+649,598,0.91926104,0.111633316,Healthy (37).png,Healthy (12).jpg,healthy,healthy
+178,482,0.9186877,-0.03744738,Algal Spot (90).png,Grey Blight (47).jpg,algal_spot,gray_blight
+601,710,0.9185411,0.11866606,Healthy (13).png,Healthy (87).jpg,healthy,healthy
+72,507,0.91810167,0.08097159,Algal Spot (37).png,Grey Blight (64).jpg,algal_spot,gray_blight
+235,321,0.9171308,0.028821103,Brown Blight (19).png,Brown Blight (76).jpg,brown_blight,brown_blight
+395,53,0.91712207,0.037892044,Grey Blight (3).png,Algal Spot_27.jpg,gray_blight,algal_spot
+597,91,0.9160874,0.102671064,Healthy (11).png,Algal Spot_46.jpg,healthy,algal_spot
+607,834,0.9160651,0.041836917,Healthy (16).png,Red Spot (30).jpg,healthy,red_spot
+579,711,0.9156595,0.18949968,Healthy (2).png,Healthy (88).jpg,healthy,healthy
+795,636,0.9156451,0.011334088,Red Spot (10).png,Healthy (31).jpg,red_spot,healthy
+417,496,0.91470325,0.04741015,Grey Blight (14).png,Grey Blight (54).jpg,gray_blight,gray_blight
+257,77,0.9142735,0.07699521,Brown Blight (30).png,Algal Spot_39.jpg,brown_blight,algal_spot
+403,81,0.9141698,0.10491017,Grey Blight (7).png,Algal Spot_41.jpg,gray_blight,algal_spot
+843,312,0.91286135,0.03478158,Red Spot (34).png,Brown Blight (67).jpg,red_spot,brown_blight
+479,83,0.9125215,0.12640728,Grey Blight (45).png,Algal Spot_42.jpg,gray_blight,algal_spot
+186,252,0.91244674,0.063191324,Algal Spot (94).png,Brown Blight (28).jpg,algal_spot,brown_blight
+251,171,0.91234326,0.08172827,Brown Blight (27).png,Algal Spot_86.jpg,brown_blight,algal_spot
+619,505,0.9119768,0.09071274,Healthy (22).png,Grey Blight (62).jpg,healthy,gray_blight
+473,906,0.911615,0.00796403,Grey Blight (42).png,Red Spot (88).jpg,gray_blight,red_spot
+663,701,0.9111013,0.13648435,Healthy (44).png,Healthy (78).jpg,healthy,healthy
+785,266,0.9110126,0.018616185,Red Spot (5).png,Brown Blight (35).jpg,red_spot,brown_blight
+104,266,0.91082734,0.06575356,Algal Spot (53).png,Brown Blight (35).jpg,algal_spot,brown_blight
+172,507,0.91078377,0.09529533,Algal Spot (87).png,Grey Blight (64).jpg,algal_spot,gray_blight
+613,428,0.90916985,0.0437246,Healthy (19).png,Grey Blight (20).jpg,healthy,gray_blight
+475,406,0.9087521,0.0894703,Grey Blight (43).png,Grey Blight (9).jpg,gray_blight,gray_blight
+447,505,0.9087255,0.07225004,Grey Blight (29).png,Grey Blight (62).jpg,gray_blight,gray_blight
+659,726,0.90869045,0.01895295,Healthy (42).png,Healthy (103).jpg,healthy,healthy
+100,312,0.90861124,0.026704993,Algal Spot (51).png,Brown Blight (67).jpg,algal_spot,brown_blight
+777,252,0.9070143,0.12339315,Red Spot (1).png,Brown Blight (28).jpg,red_spot,brown_blight
+24,53,0.90593094,0.037993655,Algal Spot (13).png,Algal Spot_27.jpg,algal_spot,algal_spot
+587,636,0.90543514,-0.010219038,Healthy (6).png,Healthy (31).jpg,healthy,healthy
+407,252,0.9051284,0.0415106,Grey Blight (9).png,Brown Blight (28).jpg,gray_blight,brown_blight
+10,246,0.90454125,0.053459562,Algal Spot (6).png,Brown Blight (25).jpg,algal_spot,brown_blight
+439,496,0.90452814,0.029097889,Grey Blight (25).png,Grey Blight (54).jpg,gray_blight,gray_blight
+815,246,0.9045101,0.011786391,Red Spot (20).png,Brown Blight (25).jpg,red_spot,brown_blight
+667,452,0.9044371,0.0700825,Healthy (46).png,Grey Blight (32).jpg,healthy,gray_blight
+160,246,0.9037723,0.05220724,Algal Spot (81).png,Brown Blight (25).jpg,algal_spot,brown_blight
+36,53,0.90373755,0.020377113,Algal Spot (19).png,Algal Spot_27.jpg,algal_spot,algal_spot
+455,53,0.9034728,0.08248006,Grey Blight (33).png,Algal Spot_27.jpg,gray_blight,algal_spot
+581,934,0.90255517,0.15856338,Healthy (3).png,Red Spot (116).jpg,healthy,red_spot
+217,125,0.90179944,0.061531577,Brown Blight (10).png,Algal Spot_63.jpg,brown_blight,algal_spot
+833,321,0.90135574,0.09427757,Red Spot (29).png,Brown Blight (76).jpg,red_spot,brown_blight
+465,309,0.9011911,0.10676841,Grey Blight (38).png,Brown Blight (64).jpg,gray_blight,brown_blight
+627,344,0.9010342,-0.014079975,Healthy (26).png,Brown Blight (99).jpg,healthy,brown_blight
+593,710,0.90100807,0.1366956,Healthy (9).png,Healthy (87).jpg,healthy,healthy
+285,304,0.9009385,0.061032474,Brown Blight (44).png,Brown Blight (59).jpg,brown_blight,brown_blight
+28,252,0.90066695,0.057733763,Algal Spot (15).png,Brown Blight (28).jpg,algal_spot,brown_blight
+837,514,0.9004493,0.10531448,Red Spot (31).png,Grey Blight (71).jpg,red_spot,gray_blight
+156,252,0.8997466,0.09407073,Algal Spot (79).png,Brown Blight (28).jpg,algal_spot,brown_blight
+233,690,0.8997117,0.10368937,Brown Blight (18).png,Healthy (67).jpg,brown_blight,healthy
+783,304,0.89936036,0.049088247,Red Spot (4).png,Brown Blight (59).jpg,red_spot,brown_blight
+207,507,0.89835113,0.10141849,Brown Blight (5).png,Grey Blight (64).jpg,brown_blight,gray_blight
+211,37,0.89802325,0.030080706,Brown Blight (7).png,Algal Spot_19.jpg,brown_blight,algal_spot
+136,208,0.8978796,0.066499375,Algal Spot (69).png,Brown Blight (6).jpg,algal_spot,brown_blight
+471,53,0.8978185,-0.010601082,Grey Blight (41).png,Algal Spot_27.jpg,gray_blight,algal_spot
+823,321,0.89735377,-0.008731846,Red Spot (24).png,Brown Blight (76).jpg,red_spot,brown_blight
+229,246,0.8970606,0.08056148,Brown Blight (16).png,Brown Blight (25).jpg,brown_blight,brown_blight
+241,571,0.8954331,-0.020778518,Brown Blight (22).png,Grey Blight (128).jpg,brown_blight,gray_blight
+827,252,0.89517236,0.08188529,Red Spot (26).png,Brown Blight (28).jpg,red_spot,brown_blight
+6,246,0.8951628,0.019987918,Algal Spot (4).png,Brown Blight (25).jpg,algal_spot,brown_blight
+633,961,0.8950869,0.049498808,Healthy (29).png,Red Spot (143).jpg,healthy,red_spot
+831,321,0.89493746,0.04607324,Red Spot (28).png,Brown Blight (76).jpg,red_spot,brown_blight
+138,53,0.8947207,0.066760935,Algal Spot (70).png,Algal Spot_27.jpg,algal_spot,algal_spot
+52,311,0.89470017,0.11664708,Algal Spot (27).png,Brown Blight (66).jpg,algal_spot,brown_blight
+110,125,0.894643,0.076221034,Algal Spot (56).png,Algal Spot_63.jpg,algal_spot,algal_spot
+30,304,0.893537,0.051286474,Algal Spot (16).png,Brown Blight (59).jpg,algal_spot,brown_blight
+623,246,0.8930087,0.07560617,Healthy (24).png,Brown Blight (25).jpg,healthy,brown_blight
+589,694,0.89289045,0.025175694,Healthy (7).png,Healthy (71).jpg,healthy,healthy
+825,313,0.8928355,0.0822484,Red Spot (25).png,Brown Blight (68).jpg,red_spot,brown_blight
+409,246,0.89257365,0.101387985,Grey Blight (10).png,Brown Blight (25).jpg,gray_blight,brown_blight
+273,850,0.8921518,0.095001146,Brown Blight (38).png,Red Spot (38).jpg,brown_blight,red_spot
+617,266,0.8916016,0.08358003,Healthy (21).png,Brown Blight (35).jpg,healthy,brown_blight
+599,860,0.8915485,0.041016057,Healthy (12).png,Red Spot (43).jpg,healthy,red_spot
+42,53,0.8914151,0.09353211,Algal Spot (22).png,Algal Spot_27.jpg,algal_spot,algal_spot
+219,280,0.89140135,0.045726944,Brown Blight (11).png,Brown Blight (42).jpg,brown_blight,brown_blight
+493,733,0.89111125,0.064476445,Grey Blight (52).png,Healthy (110).jpg,gray_blight,healthy
+0,300,0.8910077,0.14152744,Algal Spot (1).png,Brown Blight (55).jpg,algal_spot,brown_blight
+651,731,0.8907732,0.072246075,Healthy (38).png,Healthy (108).jpg,healthy,healthy
+26,246,0.89040554,0.05314247,Algal Spot (14).png,Brown Blight (25).jpg,algal_spot,brown_blight
+415,107,0.8890811,0.09963424,Grey Blight (13).png,Algal Spot_54.jpg,gray_blight,algal_spot
+397,246,0.88899285,0.057291444,Grey Blight (4).png,Brown Blight (25).jpg,gray_blight,brown_blight
+209,347,0.8885,0.011663323,Brown Blight (6).png,Brown Blight (102).jpg,brown_blight,brown_blight
+853,252,0.8884434,0.012847122,Red Spot (39).png,Brown Blight (28).jpg,red_spot,brown_blight
+44,234,0.8878331,0.19332439,Algal Spot (23).png,Brown Blight (19).jpg,algal_spot,brown_blight
+405,505,0.88741577,-0.03840212,Grey Blight (8).png,Grey Blight (62).jpg,gray_blight,gray_blight
+46,125,0.8872336,0.06594454,Algal Spot (24).png,Algal Spot_63.jpg,algal_spot,algal_spot
+54,252,0.88722306,0.05627585,Algal Spot (28).png,Brown Blight (28).jpg,algal_spot,brown_blight
+174,246,0.8871252,0.026353922,Algal Spot (88).png,Brown Blight (25).jpg,algal_spot,brown_blight
+625,505,0.886258,0.08311304,Healthy (25).png,Grey Blight (62).jpg,healthy,gray_blight
+231,131,0.8856605,0.023168894,Brown Blight (17).png,Algal Spot_66.jpg,brown_blight,algal_spot
+401,151,0.8851309,0.083998576,Grey Blight (6).png,Algal Spot_76.jpg,gray_blight,algal_spot
+108,436,0.8840344,0.0051046554,Algal Spot (55).png,Grey Blight (24).jpg,algal_spot,gray_blight
+203,218,0.88378227,0.07534762,Brown Blight (3).png,Brown Blight (11).jpg,brown_blight,brown_blight
+413,252,0.88306475,0.027012272,Grey Blight (12).png,Brown Blight (28).jpg,gray_blight,brown_blight
+56,53,0.8825464,-0.0015469934,Algal Spot (29).png,Algal Spot_27.jpg,algal_spot,algal_spot
+283,304,0.88250655,-0.0075362413,Brown Blight (43).png,Brown Blight (59).jpg,brown_blight,brown_blight
+140,246,0.88227296,0.0143547105,Algal Spot (71).png,Brown Blight (25).jpg,algal_spot,brown_blight
+805,286,0.882008,0.057949014,Red Spot (15).png,Brown Blight (45).jpg,red_spot,brown_blight
+787,252,0.8815,0.019709673,Red Spot (6).png,Brown Blight (28).jpg,red_spot,brown_blight
+485,125,0.87963986,0.057775266,Grey Blight (48).png,Algal Spot_63.jpg,gray_blight,algal_spot
+80,252,0.8795445,0.0012267036,Algal Spot (41).png,Brown Blight (28).jpg,algal_spot,brown_blight
+793,300,0.87928987,0.032584645,Red Spot (9).png,Brown Blight (55).jpg,red_spot,brown_blight
+32,53,0.87891746,0.13847005,Algal Spot (17).png,Algal Spot_27.jpg,algal_spot,algal_spot
+851,321,0.8784834,0.03426507,Red Spot (38).png,Brown Blight (76).jpg,red_spot,brown_blight
+393,252,0.87844646,0.040101916,Grey Blight (2).png,Brown Blight (28).jpg,gray_blight,brown_blight
+76,254,0.8783866,0.0186161,Algal Spot (39).png,Brown Blight (29).jpg,algal_spot,brown_blight
+437,197,0.87804526,0.123580016,Grey Blight (24).png,Algal Spot_99.jpg,gray_blight,algal_spot
+477,505,0.8780378,0.08540472,Grey Blight (44).png,Grey Blight (62).jpg,gray_blight,gray_blight
+267,704,0.87782925,-0.008032464,Brown Blight (35).png,Healthy (81).jpg,brown_blight,healthy
+857,246,0.87778664,0.03329696,Red Spot (41).png,Brown Blight (25).jpg,red_spot,brown_blight
+431,430,0.8771571,0.1588673,Grey Blight (21).png,Grey Blight (21).jpg,gray_blight,gray_blight
+164,252,0.8761454,0.006608275,Algal Spot (83).png,Brown Blight (28).jpg,algal_spot,brown_blight
+671,683,0.8760274,-0.019772878,Healthy (48).png,Healthy (60).jpg,healthy,healthy
+20,61,0.8757448,0.07039471,Algal Spot (11).png,Algal Spot_31.jpg,algal_spot,algal_spot
+425,125,0.8757006,0.03200198,Grey Blight (18).png,Algal Spot_63.jpg,gray_blight,algal_spot
+435,906,0.8756918,0.11683605,Grey Blight (23).png,Red Spot (88).jpg,gray_blight,red_spot
+483,341,0.87561345,0.14096521,Grey Blight (47).png,Brown Blight (96).jpg,gray_blight,brown_blight
+813,321,0.8752867,-0.0022462867,Red Spot (19).png,Brown Blight (76).jpg,red_spot,brown_blight
+855,77,0.87497073,0.052164372,Red Spot (40).png,Algal Spot_39.jpg,red_spot,algal_spot
+279,850,0.8744528,0.032199875,Brown Blight (41).png,Red Spot (38).jpg,brown_blight,red_spot
+50,53,0.87362444,0.11469755,Algal Spot (26).png,Algal Spot_27.jpg,algal_spot,algal_spot
+194,316,0.8731978,0.023283094,Algal Spot (98).png,Brown Blight (71).jpg,algal_spot,brown_blight
+859,316,0.8731859,0.03367746,Red Spot (42).png,Brown Blight (71).jpg,red_spot,brown_blight
+803,228,0.8722234,0.07277724,Red Spot (14).png,Brown Blight (16).jpg,red_spot,brown_blight
+799,304,0.87099224,0.045477755,Red Spot (12).png,Brown Blight (59).jpg,red_spot,brown_blight
+423,252,0.8709898,0.11033046,Grey Blight (17).png,Brown Blight (28).jpg,gray_blight,brown_blight
+463,125,0.8697758,0.056909613,Grey Blight (37).png,Algal Spot_63.jpg,gray_blight,algal_spot
+433,304,0.86976415,0.041923612,Grey Blight (22).png,Brown Blight (59).jpg,gray_blight,brown_blight
+491,252,0.86927456,0.051366802,Grey Blight (51).png,Brown Blight (28).jpg,gray_blight,brown_blight
+116,246,0.8687583,0.06763515,Algal Spot (59).png,Brown Blight (25).jpg,algal_spot,brown_blight
+585,600,0.8686721,-0.018336853,Healthy (5).png,Healthy (13).jpg,healthy,healthy
+239,906,0.8681075,0.035365425,Brown Blight (21).png,Red Spot (88).jpg,brown_blight,red_spot
+40,234,0.86808515,0.08992277,Algal Spot (21).png,Brown Blight (19).jpg,algal_spot,brown_blight
+429,321,0.86652327,0.07702257,Grey Blight (20).png,Brown Blight (76).jpg,gray_blight,brown_blight
+459,496,0.8660623,0.06975882,Grey Blight (35).png,Grey Blight (54).jpg,gray_blight,gray_blight
+421,906,0.8659028,0.03983974,Grey Blight (16).png,Red Spot (88).jpg,gray_blight,red_spot
+261,280,0.8657218,0.025264788,Brown Blight (32).png,Brown Blight (42).jpg,brown_blight,brown_blight
+58,701,0.8655021,0.12920348,Algal Spot (30).png,Healthy (78).jpg,algal_spot,healthy
+797,299,0.8652532,0.037033923,Red Spot (11).png,Brown Blight (54).jpg,red_spot,brown_blight
+289,252,0.8651002,0.06234607,Brown Blight (46).png,Brown Blight (28).jpg,brown_blight,brown_blight
+443,303,0.86484283,-0.0007030866,Grey Blight (27).png,Brown Blight (58).jpg,gray_blight,brown_blight
+791,321,0.86447823,0.05125995,Red Spot (8).png,Brown Blight (76).jpg,red_spot,brown_blight
+467,131,0.8640623,0.035014607,Grey Blight (39).png,Algal Spot_66.jpg,gray_blight,algal_spot
+223,309,0.8639891,0.13027461,Brown Blight (13).png,Brown Blight (64).jpg,brown_blight,brown_blight
+94,870,0.86264175,0.060021605,Algal Spot (48).png,Red Spot (52).jpg,algal_spot,red_spot
+801,252,0.86255145,0.07207545,Red Spot (13).png,Brown Blight (28).jpg,red_spot,brown_blight
+2,906,0.86155486,0.05644669,Algal Spot (2).png,Red Spot (88).jpg,algal_spot,red_spot
+445,252,0.85903,0.022563204,Grey Blight (28).png,Brown Blight (28).jpg,gray_blight,brown_blight
+265,260,0.85875225,0.068605825,Brown Blight (34).png,Brown Blight (32).jpg,brown_blight,brown_blight
+225,309,0.8587411,0.07807708,Brown Blight (14).png,Brown Blight (64).jpg,brown_blight,brown_blight
+221,198,0.85821664,0.06593509,Brown Blight (12).png,Brown Blight (1).jpg,brown_blight,brown_blight
+819,919,0.857505,0.00041007204,Red Spot (22).png,Red Spot (101).jpg,red_spot,red_spot
+243,252,0.85675424,0.033285484,Brown Blight (23).png,Brown Blight (28).jpg,brown_blight,brown_blight
+817,252,0.85634714,0.022120608,Red Spot (21).png,Brown Blight (28).jpg,red_spot,brown_blight
+168,504,0.85622513,0.032537173,Algal Spot (85).png,Grey Blight (61).jpg,algal_spot,gray_blight
+255,240,0.8558638,-0.009765745,Brown Blight (29).png,Brown Blight (22).jpg,brown_blight,brown_blight
+215,321,0.85394627,0.092479706,Brown Blight (9).png,Brown Blight (76).jpg,brown_blight,brown_blight
+669,268,0.8534295,0.104612276,Healthy (47).png,Brown Blight (36).jpg,healthy,brown_blight
+427,327,0.8520409,0.06547567,Grey Blight (19).png,Brown Blight (82).jpg,gray_blight,brown_blight
+112,871,0.851687,-0.016209139,Algal Spot (57).png,Red Spot (53).jpg,algal_spot,red_spot
+182,507,0.8507816,0.14134693,Algal Spot (92).png,Grey Blight (64).jpg,algal_spot,gray_blight
+419,250,0.8502559,0.059583332,Grey Blight (15).png,Brown Blight (27).jpg,gray_blight,brown_blight
+487,125,0.85022366,0.09206677,Grey Blight (49).png,Algal Spot_63.jpg,gray_blight,algal_spot
+88,906,0.8493922,0.026343463,Algal Spot (45).png,Red Spot (88).jpg,algal_spot,red_spot
+128,35,0.8482737,0.08707506,Algal Spot (65).png,Algal Spot_18.jpg,algal_spot,algal_spot
+281,307,0.84817374,0.076906025,Brown Blight (42).png,Brown Blight (62).jpg,brown_blight,brown_blight
+495,107,0.8477575,0.083744034,Grey Blight (53).png,Algal Spot_54.jpg,gray_blight,algal_spot
+60,35,0.84713185,0.08209098,Algal Spot (31).png,Algal Spot_18.jpg,algal_spot,algal_spot
+277,296,0.847068,0.038680382,Brown Blight (40).png,Brown Blight (51).jpg,brown_blight,brown_blight
+781,252,0.84573746,-0.03452262,Red Spot (3).png,Brown Blight (28).jpg,red_spot,brown_blight
+291,690,0.84539616,0.03476182,Brown Blight (47).png,Healthy (67).jpg,brown_blight,healthy
+275,513,0.8452379,0.014265619,Brown Blight (39).png,Grey Blight (70).jpg,brown_blight,gray_blight
+22,163,0.84507954,0.080958426,Algal Spot (12).png,Algal Spot_82.jpg,algal_spot,algal_spot
+199,327,0.84451425,0.046820335,Brown Blight (1).png,Brown Blight (82).jpg,brown_blight,brown_blight
+399,303,0.8445,0.050368346,Grey Blight (5).png,Brown Blight (58).jpg,gray_blight,brown_blight
+391,385,0.8437742,-0.016519185,Grey Blight (1).png,Brown Blight (140).jpg,gray_blight,brown_blight
+245,505,0.8431702,0.04245867,Brown Blight (24).png,Grey Blight (62).jpg,brown_blight,gray_blight
+779,252,0.8414328,0.027142644,Red Spot (2).png,Brown Blight (28).jpg,red_spot,brown_blight
+789,296,0.8405421,0.04478862,Red Spot (7).png,Brown Blight (51).jpg,red_spot,brown_blight
+201,464,0.8402852,0.16133067,Brown Blight (2).png,Grey Blight (38).jpg,brown_blight,gray_blight
+271,191,0.8402275,-0.0030531865,Brown Blight (37).png,Algal Spot_96.jpg,brown_blight,algal_spot
+807,240,0.84018433,0.08506905,Red Spot (16).png,Brown Blight (22).jpg,red_spot,brown_blight
+829,286,0.8385632,0.0334429,Red Spot (27).png,Brown Blight (45).jpg,red_spot,brown_blight
+811,339,0.83669055,0.0032999106,Red Spot (18).png,Brown Blight (94).jpg,red_spot,brown_blight
+841,258,0.8356358,0.010614191,Red Spot (33).png,Brown Blight (31).jpg,red_spot,brown_blight
+227,906,0.83477396,0.09276603,Brown Blight (15).png,Red Spot (88).jpg,brown_blight,red_spot
+461,266,0.83450055,0.079702005,Grey Blight (36).png,Brown Blight (35).jpg,gray_blight,brown_blight
+293,318,0.8339079,0.06285407,Brown Blight (48).png,Brown Blight (73).jpg,brown_blight,brown_blight
+249,780,0.8326163,0.08756323,Brown Blight (26).png,Red Spot (3).jpg,brown_blight,red_spot
+809,317,0.8312365,0.014610039,Red Spot (17).png,Brown Blight (72).jpg,red_spot,brown_blight
+38,300,0.8266289,0.075520895,Algal Spot (20).png,Brown Blight (55).jpg,algal_spot,brown_blight
+287,501,0.8189604,0.1171409,Brown Blight (45).png,Grey Blight (59).jpg,brown_blight,gray_blight
+411,381,0.8146944,0.027647931,Grey Blight (11).png,Brown Blight (136).jpg,gray_blight,brown_blight
+259,339,0.81370795,0.0048915725,Brown Blight (31).png,Brown Blight (94).jpg,brown_blight,brown_blight
+205,418,0.8126102,0.08239158,Brown Blight (4).png,Grey Blight (15).jpg,brown_blight,gray_blight
+269,478,0.81151146,0.06397962,Brown Blight (36).png,Grey Blight (45).jpg,brown_blight,gray_blight
+861,129,0.80999774,0.012607946,Red Spot (43).png,Algal Spot_65.jpg,red_spot,algal_spot
+835,300,0.80898154,0.06576164,Red Spot (30).png,Brown Blight (55).jpg,red_spot,brown_blight
+247,270,0.80730873,0.09530422,Brown Blight (25).png,Brown Blight (37).jpg,brown_blight,brown_blight
+489,145,0.80692214,0.08580818,Grey Blight (50).png,Algal Spot_73.jpg,gray_blight,algal_spot
+114,171,0.8004626,0.017211922,Algal Spot (58).png,Algal Spot_86.jpg,algal_spot,algal_spot
+237,838,0.79710716,-0.008049017,Brown Blight (20).png,Red Spot (32).jpg,brown_blight,red_spot
+213,951,0.7875177,0.041144803,Brown Blight (8).png,Red Spot (133).jpg,brown_blight,red_spot
+469,309,0.77574915,0.045601144,Grey Blight (40).png,Brown Blight (64).jpg,gray_blight,brown_blight
+263,895,0.68890995,0.033019893,Brown Blight (33).png,Red Spot (77).jpg,brown_blight,red_spot

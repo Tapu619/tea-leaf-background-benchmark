@@ -1,0 +1,31 @@
+model,set,n_seeds,mean,sd,per_seed,pooled,ci_lo,ci_hi
+LeafFocusNet,test,3,96.32,0.16,"96.23, 96.51, 96.24",96.32,95.24,97.26
+LeafFocusNet,external,3,40.92,4.51,"40.62, 45.58, 36.57",41.06,36.27,44.96
+LeafFocusNet,external_7class,3,34.75,2.61,"33.28, 37.77, 33.20",34.81,30.08,38.66
+LeafFocusNet,external_white_paper,3,39.8,4.04,"40.08, 43.69, 35.63",39.89,34.15,44.11
+LeafFocusNet,external_bg_removed,3,43.23,5.55,"41.29, 49.48, 38.91",43.57,33.98,48.63
+MobileNetV3-S + BroadRand,test,3,95.93,0.11,"96.04, 95.82, 95.93",95.93,94.79,96.89
+MobileNetV3-S + BroadRand,external,3,30.41,2.3,"32.79, 28.20, 30.26",30.44,25.81,34.58
+MobileNetV3-S + BroadRand,external_7class,3,28.38,2.65,"31.43, 26.90, 26.80",28.41,23.76,32.48
+MobileNetV3-S + BroadRand,external_white_paper,3,31.28,3.0,"34.23, 28.24, 31.38",31.35,25.79,35.71
+MobileNetV3-S + BroadRand,external_bg_removed,3,28.47,1.04,"29.10, 29.04, 27.27",28.47,20.39,33.27
+LabCrop + MobileNetV3-L,test,3,97.51,0.3,"97.81, 97.50, 97.22",97.51,96.56,98.16
+LabCrop + MobileNetV3-L,external,3,43.04,2.59,"40.17, 43.74, 45.20",43.1,38.19,47.04
+LabCrop + MobileNetV3-L,external_7class,3,37.8,3.03,"34.70, 37.97, 40.74",37.86,32.94,41.87
+LabCrop + MobileNetV3-L,external_white_paper,3,38.78,2.21,"36.28, 39.63, 40.43",38.91,33.37,43.49
+LabCrop + MobileNetV3-L,external_bg_removed,3,51.17,2.8,"47.96, 52.40, 53.14",51.2,41.65,57.18
+LabCrop + MobileNetV3-S,test,3,96.33,0.14,"96.21, 96.31, 96.49",96.34,95.29,97.14
+LabCrop + MobileNetV3-S,external,3,39.86,2.89,"39.61, 42.86, 37.10",40.36,36.27,43.66
+LabCrop + MobileNetV3-S,external_7class,3,31.38,1.63,"32.95, 31.51, 29.69",31.62,27.52,34.97
+LabCrop + MobileNetV3-S,external_white_paper,3,37.29,4.38,"37.88, 41.35, 32.64",38.22,33.2,41.88
+LabCrop + MobileNetV3-S,external_bg_removed,3,44.26,0.96,"43.48, 45.34, 43.97",44.35,36.85,49.7
+m-EfficientNetB0-ECA (Lien & Lai),test,3,98.03,0.1,"97.91, 98.07, 98.11",98.03,97.29,98.61
+m-EfficientNetB0-ECA (Lien & Lai),external,3,31.1,2.86,"32.62, 27.80, 32.88",31.12,26.37,35.07
+m-EfficientNetB0-ECA (Lien & Lai),external_7class,3,28.89,1.95,"30.83, 26.93, 28.89",28.88,24.16,32.81
+m-EfficientNetB0-ECA (Lien & Lai),external_white_paper,3,29.63,2.73,"32.36, 26.90, 29.64",29.69,24.25,34.02
+m-EfficientNetB0-ECA (Lien & Lai),external_bg_removed,3,34.89,5.26,"32.98, 30.85, 40.83",35.02,25.12,40.85
+MobileNetV3-L,test,1,98.31,,98.31,98.31,97.46,98.98
+MobileNetV3-L,external,1,35.86,,35.86,35.86,30.5,40.45
+MobileNetV3-L,external_7class,1,32.98,,32.98,32.98,27.72,37.29
+MobileNetV3-L,external_white_paper,1,37.34,,37.34,37.34,31.54,42.48
+MobileNetV3-L,external_bg_removed,1,29.82,,29.82,29.82,18.93,35.63

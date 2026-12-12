@@ -1,0 +1,54 @@
+{
+  "H9b": {
+    "comparison": "LeafFocusNet - MobileNetV3-S + BroadRand",
+    "set": "external_white_paper",
+    "seeds_a": [
+      42,
+      43,
+      44
+    ],
+    "seeds_b": [
+      42,
+      43,
+      44
+    ],
+    "point_raw": 8.53,
+    "boot_mean": 8.51,
+    "ci_lo": 5.07,
+    "ci_hi": 11.72,
+    "ci_excludes_0": true,
+    "direction": "above_0",
+    "verdict": "supported"
+  },
+  "H7": {
+    "advantage_overall": 4.75,
+    "advantage_white_paper": 2.74,
+    "advantage_bg_removed": 11.47,
+    "larger_than_overall_in": [
+      "bg_removed"
+    ],
+    "falsified": false,
+    "note": "exploratory and weak by construction (A9)"
+  },
+  "H8": {
+    "random_split_test_F1_per_seed": [
+      97.47,
+      97.63,
+      97.91
+    ],
+    "group_split_test_F1_per_seed": [
+      96.04,
+      95.82,
+      95.93
+    ],
+    "inflation_mean_difference": 1.74,
+    "boot_mean": 1.72,
+    "ci_lo": 0.45,
+    "ci_hi": 3.04,
+    "direction": "above_0",
+    "supported": true,
+    "random_test_share_with_duplicate_in_train_pct": 57.3,
+    "random_test_F1_duplicate_in_train": 98.47,
+    "random_test_F1_no_duplicate_in_train": 96.28
+  }
+}

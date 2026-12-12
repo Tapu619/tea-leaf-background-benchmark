@@ -1,0 +1,14 @@
+comparison,metric,seeds_pooled,point_raw,boot_mean,ci_lo,ci_hi,ci_excludes_0,direction
+LeafFocusNet - LabCrop + MobileNetV3-S,failed_mask,"[42, 43, 44]",1.89,1.89,-1.4,5.37,False,includes_0
+LeafFocusNet - MobileNetV3-S + BroadRand,worst of 5 sets,"[42, 43, 44]",-10.43,-10.16,-14.25,-5.1,True,below_0
+LeafFocusNet - MobileNetV3-S + BroadRand,failed_mask,"[42, 43, 44]",-1.74,-1.88,-5.02,0.35,False,includes_0
+LeafFocusNet - LabCrop + MobileNetV3-L,worst of 5 sets,"[42, 43, 44]",-3.38,-3.63,-6.28,-1.26,True,below_0
+LeafFocusNet - LabCrop + MobileNetV3-S,worst of 5 sets,"[42, 43, 44]",0.52,0.49,-2.4,3.57,False,includes_0
+MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,worst of 5 sets,"[42, 43, 44]",7.05,6.53,2.12,10.12,True,above_0
+LeafFocusNet - m-EfficientNetB0-ECA (Lien & Lai),worst of 5 sets,"[42, 43, 44]",21.26,21.08,16.38,26.36,True,above_0
+MobileNetV3-S + BroadRand - m-EfficientNetB0-ECA (Lien & Lai),worst of 5 sets,"[42, 43, 44]",31.68,31.24,28.27,34.14,True,above_0
+LeafFocusNet - MobileNetV3-S + BroadRand,HS1_dtd,"[42, 43, 44]",-14.77,-14.43,-17.54,-10.41,True,below_0
+LeafFocusNet - MobileNetV3-S + BroadRand,HS2_dtd_tight,"[42, 43, 44]",-9.95,-9.48,-12.82,-5.08,True,below_0
+LeafFocusNet - MobileNetV3-S + BroadRand,HS3_stripes,"[42, 43, 44]",-16.74,-16.61,-18.83,-14.31,True,below_0
+LeafFocusNet - MobileNetV3-S + BroadRand,HS4_checker,"[42, 43, 44]",-10.04,-9.84,-12.83,-6.64,True,below_0
+LeafFocusNet - MobileNetV3-S + BroadRand,HS5_noise,"[42, 43, 44]",-31.31,-29.96,-35.53,-21.02,True,below_0

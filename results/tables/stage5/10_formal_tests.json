@@ -1,0 +1,94 @@
+{
+  "H3": {
+    "mean_clean_all": 96.5,
+    "mean_seen_worst": 96.31,
+    "clean>=95.95": true,
+    "seen_worst>=clean-2": true,
+    "secondary_unseen_worst>=clean-2": false,
+    "supported": true
+  },
+  "H4": {
+    "comparison": "LeafFocusNet - LabCrop + MobileNetV3-S",
+    "metric": "failed_mask",
+    "seeds_pooled": [
+      42,
+      43,
+      44
+    ],
+    "point_raw": 1.89,
+    "boot_mean": 1.89,
+    "ci_lo": -1.4,
+    "ci_hi": 5.37,
+    "ci_excludes_0": false,
+    "direction": "includes_0",
+    "verdict": "inconclusive"
+  },
+  "H5": {
+    "params_M": 1.743,
+    "cpu_ms_LFN": 24.1,
+    "cpu_ms_LabCrop_MNV3L": 45.7,
+    "mean_seen_worst_LFN": 96.31,
+    "mean_seen_worst_LabCrop_MNV3L": 97.65,
+    "mean_unseen_worst_LFN": 43.42,
+    "mean_unseen_worst_LabCrop_MNV3L": 47.62,
+    "params<=2.0": true,
+    "cpu<LabCrop": true,
+    "seen_worst>=LabCrop-1": false,
+    "secondary_unseen_worst>=LabCrop-1": false,
+    "supported": false
+  },
+  "H9a": {
+    "difference_of_3seed_means": -11.39,
+    "difference_seeds_43_44": -12.66,
+    "pooled_bootstrap": {
+      "comparison": "LeafFocusNet - MobileNetV3-S + BroadRand",
+      "metric": "worst of 5 sets",
+      "seeds_pooled": [
+        42,
+        43,
+        44
+      ],
+      "point_raw": -10.43,
+      "boot_mean": -10.16,
+      "ci_lo": -14.25,
+      "ci_hi": -5.1,
+      "ci_excludes_0": true,
+      "direction": "below_0"
+    },
+    "supported": false
+  },
+  "H6": {
+    "paired": [
+      {
+        "comparison": "LeafFocusNet - MobileNetV3-S + BroadRand",
+        "point_raw": 0.35,
+        "boot_mean": 0.35,
+        "ci_lo": 0.334,
+        "ci_hi": 0.368,
+        "ci_excludes_0": true,
+        "direction": "above_0"
+      },
+      {
+        "comparison": "LeafFocusNet - MobileNetV3-L",
+        "point_raw": 0.174,
+        "boot_mean": 0.174,
+        "ci_lo": 0.153,
+        "ci_hi": 0.198,
+        "ci_excludes_0": true,
+        "direction": "above_0"
+      },
+      {
+        "comparison": "LeafFocusNet - MobileNetV3-L + ClothRand",
+        "point_raw": 0.158,
+        "boot_mean": 0.158,
+        "ci_lo": 0.143,
+        "ci_hi": 0.175,
+        "ci_excludes_0": true,
+        "direction": "above_0"
+      }
+    ],
+    "LFN_share_in_box_outside_leaf": 0.393,
+    "supported": true,
+    "caveat": "LeafFocusNet's map is zero outside its predicted box by construction, which favours isolation"
+  }
+}

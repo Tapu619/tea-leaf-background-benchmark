@@ -1,0 +1,4 @@
+data,n_images,n_groups,n_classes,chance,dummy_bal_acc,bg_only_bal_acc,sd
+"primary, 7 classes",13083,6655,7,0.143,0.156,0.443,0.017
+"primary, 4 shared classes",7486,3351,4,0.25,0.26,0.608,0.025
+"external, 4 classes",728,552,4,0.25,0.23,0.286,0.046

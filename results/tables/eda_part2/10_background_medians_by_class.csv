@@ -1,0 +1,13 @@
+dataset,label,bg_r,bg_g,bg_b,bg_std,bg_v,bg_chroma
+external,algal_spot,197.7,194.5,190.2,17.4,197.7,7.0
+external,brown_blight,198.3,195.4,190.9,18.5,198.3,6.7
+external,gray_blight,193.9,189.3,184.6,18.9,193.9,7.2
+external,healthy,197.1,194.0,189.6,17.9,197.1,7.2
+external,red_spot,194.3,189.5,184.8,19.8,194.3,7.2
+primary,algal_spot,92.5,99.2,103.7,16.1,104.0,7.4
+primary,brown_blight,102.3,103.6,106.4,16.4,106.9,4.1
+primary,gray_blight,34.3,33.4,33.1,8.9,34.9,3.8
+primary,healthy,41.1,42.8,47.7,9.4,48.9,6.1
+primary,helopeltis,58.5,57.8,60.2,13.6,61.0,4.0
+primary,red_rust,46.5,46.0,50.3,11.6,50.8,4.5
+primary,red_spider,82.0,78.0,79.0,12.2,82.0,4.0

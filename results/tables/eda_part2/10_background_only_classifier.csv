@@ -1,0 +1,4 @@
+data,cv,n,n_classes,chance,bal_acc_mean,bal_acc_sd,chi2_bgcluster_vs_class_p,cramers_v
+primary (7 classes),StratifiedKFold(5) — groups ignored,13083,7,0.143,0.449,0.005,0.0,0.458
+primary (4 shared classes),StratifiedKFold(5) — groups ignored,7486,4,0.25,0.62,0.012,,
+external (4 classes),StratifiedKFold(5) — groups ignored,728,4,0.25,0.356,0.024,,

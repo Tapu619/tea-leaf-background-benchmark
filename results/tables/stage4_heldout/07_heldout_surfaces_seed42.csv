@@ -1,0 +1,13 @@
+model,description,ref_clean_F1,HS1_dtd_F1,HS2_dtd_tight_F1,HS3_stripes_F1,HS4_checker_F1,HS5_noise_F1,unseen_worst_F1,unseen_mean_F1,drop_ref_to_unseen_worst
+LeafFocusNet,locked design,96.84,53.96,48.07,63.78,67.2,44.87,44.87,55.58,51.97
+Ab0,"no locator, no randomisation",97.74,32.06,29.0,29.73,29.07,17.7,17.7,27.51,80.04
+Ab1,"no locator, randomisation",97.04,67.5,53.71,78.92,77.74,72.59,53.71,70.09,43.33
+Ab2,"box crop, no mask",97.01,61.57,52.78,81.94,84.83,47.03,47.03,65.63,49.98
+Ab3,locator without randomisation,96.9,58.41,50.84,80.19,77.77,65.63,50.84,66.57,46.06
+Ab4,classifier without randomisation,97.21,39.89,33.5,40.52,37.39,22.36,22.36,34.73,74.85
+Ab5,1024-px crop source,97.28,56.02,48.3,67.06,73.21,58.21,48.3,60.56,48.98
+A,"MobileNetV3-L, GAP (10 ep)",98.22,53.18,45.27,56.87,49.96,46.03,45.27,50.26,52.95
+C,"Lab crop, MobileNetV3-L (10 ep)",96.84,56.61,49.23,66.11,60.16,58.32,49.23,58.09,47.61
+C_small,"Lab crop, MobileNetV3-S (10 ep)",95.76,48.3,44.88,55.59,49.26,47.37,44.88,49.08,50.88
+D,"MobileNetV3-L, real-tile randomisation (10 ep)",97.34,70.96,56.13,68.35,71.55,61.17,56.13,65.63,41.21
+tea_ownrecipe,"Lien & Lai, own recipe (100 ep)",97.98,42.31,36.36,40.33,31.77,22.96,22.96,34.75,75.02

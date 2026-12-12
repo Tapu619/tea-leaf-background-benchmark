@@ -1,0 +1,7 @@
+model,non_shared_total_%,algal_spot,brown_blight,gray_blight,healthy,helopeltis,red_rust,red_spider
+LeafFocusNet,29.3,8.5,4.3,24.4,33.6,5.5,13.5,10.3
+MobileNetV3-S + BroadRand,13.8,4.1,0.9,39.6,41.6,4.2,4.5,5.1
+LabCrop + MobileNetV3-L,26.8,9.9,6.5,15.8,41.1,6.2,15.2,5.4
+LabCrop + MobileNetV3-S,46.6,7.2,6.7,14.6,24.9,2.9,39.6,4.1
+m-EfficientNetB0-ECA (Lien & Lai),14.2,2.3,2.9,33.4,47.2,1.9,1.2,11.1
+MobileNetV3-L,16.8,8.2,1.6,37.2,36.1,4.8,1.4,10.6

@@ -1,0 +1,96 @@
+7.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 3 0.00s - to python to disable frozen modules.
+7.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s 7 0.00s - to python to disable frozen modules.
+8.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.1s 9 Amendment A5 appended (UTC 2026-12-06T16:25:20+00:00)
+43.1s 10 device=cuda | train=9204 val=1951 | sw2 recipients=1743
+93.0s 11 mask_pass: train 91.7% | val 93.0% (failed-mask val subset: 136 images)
+194.4s 12 {'clean_all': 1951, 'control': 1743, 'swap2': 1743, 'bright': 1743, 'black': 1743, 'failed_mask': 136, 'bright_tight': 1743}
+195.5s 13 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+195.7s 14 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+195.9s 15 0%|          | 0.00/9.83M [00:00<?, ?B/s]  1%|▏         | 128k/9.83M [00:00<00:09, 1.03MB/s]
+196.0s 16 1%|▏         | 128k/9.83M [00:00<00:09, 1.03MB/s]  4%|▍         | 384k/9.83M [00:00<00:05, 1.71MB/s]
+196.1s 17 4%|▍         | 384k/9.83M [00:00<00:05, 1.71MB/s] 15%|█▌        | 1.50M/9.83M [00:00<00:01, 5.70MB/s]
+196.2s 18 15%|█▌        | 1.50M/9.83M [00:00<00:01, 5.70MB/s] 60%|█████▉    | 5.88M/9.83M [00:00<00:00, 20.1MB/s]
+196.3s 19 60%|█████▉    | 5.88M/9.83M [00:00<00:00, 20.1MB/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 19.9MB/s]
+196.3s 20 100%|██████████| 9.83M/9.83M [00:00<00:00, 19.9MB/s]
+196.3s 21 
+196.3s 22 
+196.7s 23 loaded /kaggle/input/notebooks/tishitapu/notebook-3-part-1/nb3a_checkpoints/locator_e30.pt
+196.7s 24 === A5 fix: classifier on locator crops of background-randomised images (30 epochs) ===
+281.6s 25 [lfn_cls_bgrand_e30_loc32] epoch 1/30 loss 1.2221 lr 5.0e-04 (1.4 min)
+359.1s 26 [lfn_cls_bgrand_e30_loc32] epoch 2/30 loss 0.7083 lr 4.9e-04 (2.7 min)
+436.9s 27 [lfn_cls_bgrand_e30_loc32] epoch 3/30 loss 0.6392 lr 4.9e-04 (4.0 min)
+514.6s 28 [lfn_cls_bgrand_e30_loc32] epoch 4/30 loss 0.6104 lr 4.8e-04 (5.3 min)
+591.9s 29 [lfn_cls_bgrand_e30_loc32] epoch 5/30 loss 0.5877 lr 4.7e-04 (6.6 min)
+669.6s 30 [lfn_cls_bgrand_e30_loc32] epoch 6/30 loss 0.5688 lr 4.5e-04 (7.9 min)
+748.2s 31 [lfn_cls_bgrand_e30_loc32] epoch 7/30 loss 0.5587 lr 4.4e-04 (9.2 min)
+826.1s 32 [lfn_cls_bgrand_e30_loc32] epoch 8/30 loss 0.5487 lr 4.2e-04 (10.5 min)
+904.5s 33 [lfn_cls_bgrand_e30_loc32] epoch 9/30 loss 0.5394 lr 4.0e-04 (11.8 min)
+983.2s 34 [lfn_cls_bgrand_e30_loc32] epoch 10/30 loss 0.5303 lr 3.8e-04 (13.1 min)
+1061.4s 35 [lfn_cls_bgrand_e30_loc32] epoch 11/30 loss 0.5227 lr 3.5e-04 (14.4 min)
+1139.8s 36 [lfn_cls_bgrand_e30_loc32] epoch 12/30 loss 0.5146 lr 3.3e-04 (15.7 min)
+1219.2s 37 [lfn_cls_bgrand_e30_loc32] epoch 13/30 loss 0.5136 lr 3.0e-04 (17.0 min)
+1297.2s 38 [lfn_cls_bgrand_e30_loc32] epoch 14/30 loss 0.5068 lr 2.8e-04 (18.3 min)
+1375.3s 39 [lfn_cls_bgrand_e30_loc32] epoch 15/30 loss 0.4977 lr 2.5e-04 (19.6 min)
+1453.3s 40 [lfn_cls_bgrand_e30_loc32] epoch 16/30 loss 0.4943 lr 2.2e-04 (20.9 min)
+1531.2s 41 [lfn_cls_bgrand_e30_loc32] epoch 17/30 loss 0.4945 lr 2.0e-04 (22.2 min)
+1609.8s 42 [lfn_cls_bgrand_e30_loc32] epoch 18/30 loss 0.4898 lr 1.7e-04 (23.6 min)
+1687.9s 43 [lfn_cls_bgrand_e30_loc32] epoch 19/30 loss 0.4861 lr 1.5e-04 (24.9 min)
+1764.4s 44 [lfn_cls_bgrand_e30_loc32] epoch 20/30 loss 0.4836 lr 1.3e-04 (26.1 min)
+1840.5s 45 [lfn_cls_bgrand_e30_loc32] epoch 21/30 loss 0.4789 lr 1.0e-04 (27.4 min)
+1916.8s 46 [lfn_cls_bgrand_e30_loc32] epoch 22/30 loss 0.4791 lr 8.3e-05 (28.7 min)
+1992.7s 47 [lfn_cls_bgrand_e30_loc32] epoch 23/30 loss 0.4761 lr 6.4e-05 (29.9 min)
+2068.3s 48 [lfn_cls_bgrand_e30_loc32] epoch 24/30 loss 0.4722 lr 4.8e-05 (31.2 min)
+2144.0s 49 [lfn_cls_bgrand_e30_loc32] epoch 25/30 loss 0.4726 lr 3.3e-05 (32.5 min)
+2219.9s 50 [lfn_cls_bgrand_e30_loc32] epoch 26/30 loss 0.4755 lr 2.2e-05 (33.7 min)
+2297.9s 51 [lfn_cls_bgrand_e30_loc32] epoch 27/30 loss 0.4695 lr 1.2e-05 (35.0 min)
+2375.8s 52 [lfn_cls_bgrand_e30_loc32] epoch 28/30 loss 0.4704 lr 5.5e-06 (36.3 min)
+2453.5s 53 [lfn_cls_bgrand_e30_loc32] epoch 29/30 loss 0.4713 lr 1.4e-06 (37.6 min)
+2531.2s 54 [lfn_cls_bgrand_e30_loc32] epoch 30/30 loss 0.4726 lr 0.0e+00 (38.9 min)
+2577.9s 55 {'clean_all_F1': np.float64(96.88), 'locator_empty_%': 0.0, 'control_F1': np.float64(96.86), 'swap2_F1': np.float64(96.95), 'bright_F1': np.float64(96.9), 'black_F1': np.float64(96.95), 'failed_mask_F1': np.float64(95.92), 'bright_tight_F1': np.float64(93.69), 'worst_case_F1': np.float64(96.9), 'final_train_loss': 0.4726}
+2577.9s 56 worst-case 96.9 vs clean - 2 = 94.88 → fallback not needed
+2596.2s 57 LeafFocusNet_A5fix_loc32: 1.743 M params (locator 0.218 M) | CPU 24.3 ms | Arm C total in this session 46.7 ms
+2597.2s 58 {
+2597.2s 59 "final_model": "LeafFocusNet_A5fix_loc32",
+2597.2s 60 "fallback_applied": false,
+2597.2s 61 "locator_gate": [
+2597.2s 62 {
+2597.2s 63 "locator": "loc32 (Notebook 3a)",
+2597.2s 64 "IoU_clean": 0.906,
+2597.2s 65 "IoU_bright": 0.927,
+2597.2s 66 "IoU_black": 0.925,
+2597.2s 67 "gate_pass": true
+2597.2s 68 }
+2597.2s 69 ],
+2597.2s 70 "LFN_params_M": 1.743,
+2597.2s 71 "LFN_cpu_ms": 24.3,
+2597.2s 72 "C_total_cpu_ms_same_session": 46.7,
+2597.2s 73 "lab_preprocessing_ms": 15.3,
+2597.2s 74 "pilot_hypothesis_check (NOT the formal test)": {
+2597.2s 75 "H3_clean>=95.95": true,
+2597.2s 76 "H3_worst>=clean-2": true,
+2597.2s 77 "H4_failedmask_LFN_minus_Csmall (needs >= 2.0)": 1.75,
+2597.2s 78 "H5_params<=2.0M": true,
+2597.2s 79 "H5_cpu<C_total(same session)": true,
+2597.2s 80 "H5_worst>=C_worst-1": true
+2597.2s 81 },
+2597.2s 82 "disclosure": "bright and bright_tight informed the A5 design decision: development stress tests, not untouched results",
+2597.2s 83 "note": "seed 42; formal tests on 3 seeds in Part 2; test and external sets untouched"
+2597.2s 84 }
+2598.7s 85 zipped → /kaggle/working/nb3c_outputs.zip | checkpoints: /kaggle/working/nb3c_checkpoints
+2604.2s 86 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+2604.2s 87 cells[i][c] = re.sub('\\\\\|', '|', cell)
+2604.4s 88 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+2604.4s 89 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+2605.2s 90 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+2605.2s 91 [NbConvertApp] Writing 167457 bytes to __notebook__.ipynb
+2607.7s 92 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+2608.5s 93 [NbConvertApp] Support files will be in __results___files/
+2608.5s 94 [NbConvertApp] Making directory __results___files
+2608.5s 95 [NbConvertApp] Making directory __results___files
+2608.5s 96 [NbConvertApp] Writing 551450 bytes to __results__.html

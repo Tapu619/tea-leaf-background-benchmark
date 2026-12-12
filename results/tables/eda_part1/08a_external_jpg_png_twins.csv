@@ -1,0 +1,292 @@
+label,num,jpg,png,dist,same_size
+algal_spot,1,Algal Spot_1.jpg,Algal Spot (1).png,26,False
+algal_spot,2,Algal Spot_2.jpg,Algal Spot (2).png,20,False
+algal_spot,3,Algal Spot_3.jpg,Algal Spot (3).png,28,False
+algal_spot,4,Algal Spot_4.jpg,Algal Spot (4).png,28,False
+algal_spot,5,Algal Spot_5.jpg,Algal Spot (5).png,30,False
+algal_spot,6,Algal Spot_6.jpg,Algal Spot (6).png,24,False
+algal_spot,7,Algal Spot_7.jpg,Algal Spot (7).png,24,False
+algal_spot,8,Algal Spot_8.jpg,Algal Spot (8).png,28,False
+algal_spot,9,Algal Spot_9.jpg,Algal Spot (9).png,28,False
+algal_spot,10,Algal Spot_10.jpg,Algal Spot (10).png,28,False
+algal_spot,11,Algal Spot_11.jpg,Algal Spot (11).png,26,False
+algal_spot,12,Algal Spot_12.jpg,Algal Spot (12).png,32,False
+algal_spot,13,Algal Spot_13.jpg,Algal Spot (13).png,26,False
+algal_spot,14,Algal Spot_14.jpg,Algal Spot (14).png,28,False
+algal_spot,15,Algal Spot_15.jpg,Algal Spot (15).png,28,False
+algal_spot,16,Algal Spot_16.jpg,Algal Spot (16).png,26,False
+algal_spot,17,Algal Spot_17.jpg,Algal Spot (17).png,28,False
+algal_spot,18,Algal Spot_18.jpg,Algal Spot (18).png,34,False
+algal_spot,19,Algal Spot_19.jpg,Algal Spot (19).png,24,False
+algal_spot,20,Algal Spot_20.jpg,Algal Spot (20).png,30,False
+algal_spot,21,Algal Spot_21.jpg,Algal Spot (21).png,20,False
+algal_spot,22,Algal Spot_22.jpg,Algal Spot (22).png,28,False
+algal_spot,23,Algal Spot_23.jpg,Algal Spot (23).png,22,False
+algal_spot,24,Algal Spot_24.jpg,Algal Spot (24).png,24,False
+algal_spot,25,Algal Spot_25.jpg,Algal Spot (25).png,30,False
+algal_spot,26,Algal Spot_26.jpg,Algal Spot (26).png,28,False
+algal_spot,27,Algal Spot_27.jpg,Algal Spot (27).png,28,False
+algal_spot,28,Algal Spot_28.jpg,Algal Spot (28).png,28,False
+algal_spot,29,Algal Spot_29.jpg,Algal Spot (29).png,30,False
+algal_spot,30,Algal Spot_30.jpg,Algal Spot (30).png,22,False
+algal_spot,31,Algal Spot_31.jpg,Algal Spot (31).png,28,False
+algal_spot,32,Algal Spot_32.jpg,Algal Spot (32).png,26,False
+algal_spot,33,Algal Spot_33.jpg,Algal Spot (33).png,28,False
+algal_spot,34,Algal Spot_34.jpg,Algal Spot (34).png,24,False
+algal_spot,35,Algal Spot_35.jpg,Algal Spot (35).png,28,False
+algal_spot,36,Algal Spot_36.jpg,Algal Spot (36).png,34,False
+algal_spot,37,Algal Spot_37.jpg,Algal Spot (37).png,32,False
+algal_spot,38,Algal Spot_38.jpg,Algal Spot (38).png,28,False
+algal_spot,39,Algal Spot_39.jpg,Algal Spot (39).png,28,False
+algal_spot,40,Algal Spot_40.jpg,Algal Spot (40).png,26,False
+algal_spot,41,Algal Spot_41.jpg,Algal Spot (41).png,28,False
+algal_spot,42,Algal Spot_42.jpg,Algal Spot (42).png,24,False
+algal_spot,43,Algal Spot_43.jpg,Algal Spot (43).png,22,False
+algal_spot,44,Algal Spot_44.jpg,Algal Spot (44).png,24,False
+algal_spot,45,Algal Spot_45.jpg,Algal Spot (45).png,14,False
+algal_spot,46,Algal Spot_46.jpg,Algal Spot (46).png,26,False
+algal_spot,47,Algal Spot_47.jpg,Algal Spot (47).png,26,False
+algal_spot,48,Algal Spot_48.jpg,Algal Spot (48).png,24,False
+algal_spot,49,Algal Spot_49.jpg,Algal Spot (49).png,24,False
+algal_spot,50,Algal Spot_50.jpg,Algal Spot (50).png,28,False
+algal_spot,51,Algal Spot_51.jpg,Algal Spot (51).png,26,False
+algal_spot,52,Algal Spot_52.jpg,Algal Spot (52).png,28,False
+algal_spot,53,Algal Spot_53.jpg,Algal Spot (53).png,30,False
+algal_spot,54,Algal Spot_54.jpg,Algal Spot (54).png,30,False
+algal_spot,55,Algal Spot_55.jpg,Algal Spot (55).png,20,False
+algal_spot,56,Algal Spot_56.jpg,Algal Spot (56).png,26,False
+algal_spot,57,Algal Spot_57.jpg,Algal Spot (57).png,30,False
+algal_spot,58,Algal Spot_58.jpg,Algal Spot (58).png,30,False
+algal_spot,59,Algal Spot_59.jpg,Algal Spot (59).png,26,False
+algal_spot,60,Algal Spot_60.jpg,Algal Spot (60).png,28,False
+algal_spot,61,Algal Spot_61.jpg,Algal Spot (61).png,26,False
+algal_spot,62,Algal Spot_62.jpg,Algal Spot (62).png,28,False
+algal_spot,63,Algal Spot_63.jpg,Algal Spot (63).png,28,False
+algal_spot,64,Algal Spot_64.jpg,Algal Spot (64).png,28,False
+algal_spot,65,Algal Spot_65.jpg,Algal Spot (65).png,30,False
+algal_spot,66,Algal Spot_66.jpg,Algal Spot (66).png,28,False
+algal_spot,67,Algal Spot_67.jpg,Algal Spot (67).png,26,False
+algal_spot,68,Algal Spot_68.jpg,Algal Spot (68).png,30,False
+algal_spot,69,Algal Spot_69.jpg,Algal Spot (69).png,32,False
+algal_spot,70,Algal Spot_70.jpg,Algal Spot (70).png,26,False
+algal_spot,71,Algal Spot_71.jpg,Algal Spot (71).png,22,False
+algal_spot,72,Algal Spot_72.jpg,Algal Spot (72).png,26,False
+algal_spot,73,Algal Spot_73.jpg,Algal Spot (73).png,28,False
+algal_spot,74,Algal Spot_74.jpg,Algal Spot (74).png,26,False
+algal_spot,75,Algal Spot_75.jpg,Algal Spot (75).png,30,False
+algal_spot,76,Algal Spot_76.jpg,Algal Spot (76).png,28,False
+algal_spot,77,Algal Spot_77.jpg,Algal Spot (77).png,24,False
+algal_spot,78,Algal Spot_78.jpg,Algal Spot (78).png,30,False
+algal_spot,79,Algal Spot_79.jpg,Algal Spot (79).png,30,False
+algal_spot,80,Algal Spot_80.jpg,Algal Spot (80).png,36,False
+algal_spot,81,Algal Spot_81.jpg,Algal Spot (81).png,28,False
+algal_spot,82,Algal Spot_82.jpg,Algal Spot (82).png,26,False
+algal_spot,83,Algal Spot_83.jpg,Algal Spot (83).png,22,False
+algal_spot,84,Algal Spot_84.jpg,Algal Spot (84).png,22,False
+algal_spot,85,Algal Spot_85.jpg,Algal Spot (85).png,28,False
+algal_spot,86,Algal Spot_86.jpg,Algal Spot (86).png,20,False
+algal_spot,87,Algal Spot_87.jpg,Algal Spot (87).png,26,False
+algal_spot,88,Algal Spot_88.jpg,Algal Spot (88).png,26,False
+algal_spot,89,Algal Spot_89.jpg,Algal Spot (89).png,30,False
+algal_spot,90,Algal Spot_90.jpg,Algal Spot (90).png,28,False
+algal_spot,91,Algal Spot_91.jpg,Algal Spot (91).png,30,False
+algal_spot,92,Algal Spot_92.jpg,Algal Spot (92).png,26,False
+algal_spot,93,Algal Spot_93.jpg,Algal Spot (93).png,30,False
+algal_spot,94,Algal Spot_94.jpg,Algal Spot (94).png,32,False
+algal_spot,95,Algal Spot_95.jpg,Algal Spot (95).png,26,False
+algal_spot,96,Algal Spot_96.jpg,Algal Spot (96).png,28,False
+algal_spot,97,Algal Spot_97.jpg,Algal Spot (97).png,28,False
+algal_spot,98,Algal Spot_98.jpg,Algal Spot (98).png,34,False
+algal_spot,99,Algal Spot_99.jpg,Algal Spot (99).png,30,False
+brown_blight,1,Brown Blight (1).jpg,Brown Blight (1).png,30,False
+brown_blight,2,Brown Blight (2).jpg,Brown Blight (2).png,26,False
+brown_blight,3,Brown Blight (3).jpg,Brown Blight (3).png,32,False
+brown_blight,4,Brown Blight (4).jpg,Brown Blight (4).png,32,False
+brown_blight,5,Brown Blight (5).jpg,Brown Blight (5).png,22,False
+brown_blight,6,Brown Blight (6).jpg,Brown Blight (6).png,26,False
+brown_blight,7,Brown Blight (7).jpg,Brown Blight (7).png,28,False
+brown_blight,8,Brown Blight (8).jpg,Brown Blight (8).png,26,False
+brown_blight,9,Brown Blight (9).jpg,Brown Blight (9).png,32,False
+brown_blight,10,Brown Blight (10).jpg,Brown Blight (10).png,28,False
+brown_blight,11,Brown Blight (11).jpg,Brown Blight (11).png,28,False
+brown_blight,12,Brown Blight (12).jpg,Brown Blight (12).png,26,False
+brown_blight,13,Brown Blight (13).jpg,Brown Blight (13).png,24,False
+brown_blight,14,Brown Blight (14).jpg,Brown Blight (14).png,32,False
+brown_blight,15,Brown Blight (15).jpg,Brown Blight (15).png,28,False
+brown_blight,16,Brown Blight (16).jpg,Brown Blight (16).png,24,False
+brown_blight,17,Brown Blight (17).jpg,Brown Blight (17).png,18,False
+brown_blight,18,Brown Blight (18).jpg,Brown Blight (18).png,28,False
+brown_blight,19,Brown Blight (19).jpg,Brown Blight (19).png,30,False
+brown_blight,20,Brown Blight (20).jpg,Brown Blight (20).png,24,False
+brown_blight,21,Brown Blight (21).jpg,Brown Blight (21).png,28,False
+brown_blight,22,Brown Blight (22).jpg,Brown Blight (22).png,28,False
+brown_blight,23,Brown Blight (23).jpg,Brown Blight (23).png,32,False
+brown_blight,24,Brown Blight (24).jpg,Brown Blight (24).png,26,False
+brown_blight,25,Brown Blight (25).jpg,Brown Blight (25).png,24,False
+brown_blight,26,Brown Blight (26).jpg,Brown Blight (26).png,26,False
+brown_blight,27,Brown Blight (27).jpg,Brown Blight (27).png,24,False
+brown_blight,28,Brown Blight (28).jpg,Brown Blight (28).png,24,False
+brown_blight,29,Brown Blight (29).jpg,Brown Blight (29).png,24,False
+brown_blight,30,Brown Blight (30).jpg,Brown Blight (30).png,24,False
+brown_blight,31,Brown Blight (31).jpg,Brown Blight (31).png,28,False
+brown_blight,32,Brown Blight (32).jpg,Brown Blight (32).png,26,False
+brown_blight,33,Brown Blight (33).jpg,Brown Blight (33).png,22,False
+brown_blight,34,Brown Blight (34).jpg,Brown Blight (34).png,26,False
+brown_blight,35,Brown Blight (35).jpg,Brown Blight (35).png,28,False
+brown_blight,36,Brown Blight (36).jpg,Brown Blight (36).png,18,False
+brown_blight,37,Brown Blight (37).jpg,Brown Blight (37).png,26,False
+brown_blight,38,Brown Blight (38).jpg,Brown Blight (38).png,22,False
+brown_blight,39,Brown Blight (39).jpg,Brown Blight (39).png,28,False
+brown_blight,40,Brown Blight (40).jpg,Brown Blight (40).png,30,False
+brown_blight,41,Brown Blight (41).jpg,Brown Blight (41).png,18,False
+brown_blight,42,Brown Blight (42).jpg,Brown Blight (42).png,32,False
+brown_blight,43,Brown Blight (43).jpg,Brown Blight (43).png,28,False
+brown_blight,44,Brown Blight (44).jpg,Brown Blight (44).png,22,False
+brown_blight,45,Brown Blight (45).jpg,Brown Blight (45).png,22,False
+brown_blight,46,Brown Blight (46).jpg,Brown Blight (46).png,26,False
+brown_blight,47,Brown Blight (47).jpg,Brown Blight (47).png,20,False
+brown_blight,48,Brown Blight (48).jpg,Brown Blight (48).png,26,False
+gray_blight,1,Grey Blight (1).jpg,Grey Blight (1).png,20,False
+gray_blight,2,Grey Blight (2).jpg,Grey Blight (2).png,28,False
+gray_blight,3,Grey Blight (3).jpg,Grey Blight (3).png,26,False
+gray_blight,4,Grey Blight (4).jpg,Grey Blight (4).png,28,False
+gray_blight,5,Grey Blight (5).jpg,Grey Blight (5).png,32,False
+gray_blight,6,Grey Blight (6).jpg,Grey Blight (6).png,22,False
+gray_blight,7,Grey Blight (7).jpg,Grey Blight (7).png,28,False
+gray_blight,8,Grey Blight (8).jpg,Grey Blight (8).png,30,False
+gray_blight,9,Grey Blight (9).jpg,Grey Blight (9).png,30,False
+gray_blight,10,Grey Blight (10).jpg,Grey Blight (10).png,28,False
+gray_blight,11,Grey Blight (11).jpg,Grey Blight (11).png,28,False
+gray_blight,12,Grey Blight (12).jpg,Grey Blight (12).png,30,False
+gray_blight,13,Grey Blight (13).jpg,Grey Blight (13).png,32,False
+gray_blight,14,Grey Blight (14).jpg,Grey Blight (14).png,26,False
+gray_blight,15,Grey Blight (15).jpg,Grey Blight (15).png,24,False
+gray_blight,16,Grey Blight (16).jpg,Grey Blight (16).png,28,False
+gray_blight,17,Grey Blight (17).jpg,Grey Blight (17).png,24,False
+gray_blight,18,Grey Blight (18).jpg,Grey Blight (18).png,30,False
+gray_blight,19,Grey Blight (19).jpg,Grey Blight (19).png,30,False
+gray_blight,20,Grey Blight (20).jpg,Grey Blight (20).png,24,False
+gray_blight,21,Grey Blight (21).jpg,Grey Blight (21).png,28,False
+gray_blight,22,Grey Blight (22).jpg,Grey Blight (22).png,24,False
+gray_blight,23,Grey Blight (23).jpg,Grey Blight (23).png,24,False
+gray_blight,24,Grey Blight (24).jpg,Grey Blight (24).png,28,False
+gray_blight,25,Grey Blight (25).jpg,Grey Blight (25).png,24,False
+gray_blight,26,Grey Blight (26).jpg,Grey Blight (26).png,28,False
+gray_blight,27,Grey Blight (27).jpg,Grey Blight (27).png,26,False
+gray_blight,28,Grey Blight (28).jpg,Grey Blight (28).png,30,False
+gray_blight,29,Grey Blight (29).jpg,Grey Blight (29).png,20,False
+gray_blight,30,Grey Blight (30).jpg,Grey Blight (30).png,28,False
+gray_blight,31,Grey Blight (31).jpg,Grey Blight (31).png,26,False
+gray_blight,32,Grey Blight (32).jpg,Grey Blight (32).png,26,False
+gray_blight,33,Grey Blight (33).jpg,Grey Blight (33).png,24,False
+gray_blight,34,Grey Blight (34).jpg,Grey Blight (34).png,26,False
+gray_blight,35,Grey Blight (35).jpg,Grey Blight (35).png,24,False
+gray_blight,36,Grey Blight (36).jpg,Grey Blight (36).png,32,False
+gray_blight,37,Grey Blight (37).jpg,Grey Blight (37).png,24,False
+gray_blight,38,Grey Blight (38).jpg,Grey Blight (38).png,22,False
+gray_blight,39,Grey Blight (39).jpg,Grey Blight (39).png,30,False
+gray_blight,40,Grey Blight (40).jpg,Grey Blight (40).png,30,False
+gray_blight,41,Grey Blight (41).jpg,Grey Blight (41).png,24,False
+gray_blight,42,Grey Blight (42).jpg,Grey Blight (42).png,26,False
+gray_blight,43,Grey Blight (43).jpg,Grey Blight (43).png,30,False
+gray_blight,44,Grey Blight (44).jpg,Grey Blight (44).png,30,False
+gray_blight,45,Grey Blight (45).jpg,Grey Blight (45).png,32,False
+gray_blight,46,Grey Blight (46).jpg,Grey Blight (46).png,32,False
+gray_blight,47,Grey Blight (47).jpg,Grey Blight (47).png,18,False
+gray_blight,48,Grey Blight (48).jpg,Grey Blight (48).png,18,False
+gray_blight,49,Grey Blight (49).jpg,Grey Blight (49).png,30,False
+gray_blight,50,Grey Blight (50).jpg,Grey Blight (50).png,30,False
+gray_blight,51,Grey Blight (51).jpg,Grey Blight (51).png,26,False
+gray_blight,52,Grey Blight (52).jpg,Grey Blight (52).png,30,False
+gray_blight,53,Grey Blight (53).jpg,Grey Blight (53).png,28,False
+healthy,1,Healthy (1).jpg,Healthy (1).png,28,False
+healthy,2,Healthy (2).jpg,Healthy (2).png,28,False
+healthy,3,Healthy (3).jpg,Healthy (3).png,28,False
+healthy,4,Healthy (4).jpg,Healthy (4).png,32,False
+healthy,5,Healthy (5).jpg,Healthy (5).png,30,False
+healthy,6,Healthy (6).jpg,Healthy (6).png,30,False
+healthy,7,Healthy (7).jpg,Healthy (7).png,26,False
+healthy,8,Healthy (8).jpg,Healthy (8).png,28,False
+healthy,9,Healthy (9).jpg,Healthy (9).png,26,False
+healthy,10,Healthy (10).jpg,Healthy (10).png,28,False
+healthy,11,Healthy (11).jpg,Healthy (11).png,26,False
+healthy,12,Healthy (12).jpg,Healthy (12).png,26,False
+healthy,13,Healthy (13).jpg,Healthy (13).png,28,False
+healthy,14,Healthy (14).jpg,Healthy (14).png,24,False
+healthy,15,Healthy (15).jpg,Healthy (15).png,22,False
+healthy,16,Healthy (16).jpg,Healthy (16).png,28,False
+healthy,17,Healthy (17).jpg,Healthy (17).png,28,False
+healthy,18,Healthy (18).jpg,Healthy (18).png,24,False
+healthy,19,Healthy (19).jpg,Healthy (19).png,22,False
+healthy,20,Healthy (20).jpg,Healthy (20).png,28,False
+healthy,21,Healthy (21).jpg,Healthy (21).png,30,False
+healthy,22,Healthy (22).jpg,Healthy (22).png,28,False
+healthy,23,Healthy (23).jpg,Healthy (23).png,30,False
+healthy,24,Healthy (24).jpg,Healthy (24).png,26,False
+healthy,25,Healthy (25).jpg,Healthy (25).png,26,False
+healthy,26,Healthy (26).jpg,Healthy (26).png,24,False
+healthy,27,Healthy (27).jpg,Healthy (27).png,26,False
+healthy,28,Healthy (28).jpg,Healthy (28).png,26,False
+healthy,29,Healthy (29).jpg,Healthy (29).png,28,False
+healthy,30,Healthy (30).jpg,Healthy (30).png,28,False
+healthy,31,Healthy (31).jpg,Healthy (31).png,22,False
+healthy,32,Healthy (32).jpg,Healthy (32).png,24,False
+healthy,33,Healthy (33).jpg,Healthy (33).png,28,False
+healthy,34,Healthy (34).jpg,Healthy (34).png,22,False
+healthy,35,Healthy (35).jpg,Healthy (35).png,24,False
+healthy,36,Healthy (36).jpg,Healthy (36).png,28,False
+healthy,37,Healthy (37).jpg,Healthy (37).png,24,False
+healthy,38,Healthy (38).jpg,Healthy (38).png,28,False
+healthy,39,Healthy (39).jpg,Healthy (39).png,28,False
+healthy,40,Healthy (40).jpg,Healthy (40).png,30,False
+healthy,41,Healthy (41).jpg,Healthy (41).png,20,False
+healthy,42,Healthy (42).jpg,Healthy (42).png,26,False
+healthy,43,Healthy (43).jpg,Healthy (43).png,30,False
+healthy,44,Healthy (44).jpg,Healthy (44).png,24,False
+healthy,45,Healthy (45).jpg,Healthy (45).png,24,False
+healthy,46,Healthy (46).jpg,Healthy (46).png,26,False
+healthy,47,Healthy (47).jpg,Healthy (47).png,28,False
+healthy,48,Healthy (48).jpg,Healthy (48).png,30,False
+red_spot,1,Red Spot (1).jpg,Red Spot (1).png,28,False
+red_spot,2,Red Spot (2).jpg,Red Spot (2).png,28,False
+red_spot,3,Red Spot (3).jpg,Red Spot (3).png,22,False
+red_spot,4,Red Spot (4).jpg,Red Spot (4).png,26,False
+red_spot,5,Red Spot (5).jpg,Red Spot (5).png,28,False
+red_spot,6,Red Spot (6).jpg,Red Spot (6).png,28,False
+red_spot,7,Red Spot (7).jpg,Red Spot (7).png,20,False
+red_spot,8,Red Spot (8).jpg,Red Spot (8).png,30,False
+red_spot,9,Red Spot (9).jpg,Red Spot (9).png,20,False
+red_spot,10,Red Spot (10).jpg,Red Spot (10).png,28,False
+red_spot,11,Red Spot (11).jpg,Red Spot (11).png,26,False
+red_spot,12,Red Spot (12).jpg,Red Spot (12).png,20,False
+red_spot,13,Red Spot (13).jpg,Red Spot (13).png,28,False
+red_spot,14,Red Spot (14).jpg,Red Spot (14).png,26,False
+red_spot,15,Red Spot (15).jpg,Red Spot (15).png,22,False
+red_spot,16,Red Spot (16).jpg,Red Spot (16).png,18,False
+red_spot,17,Red Spot (17).jpg,Red Spot (17).png,26,False
+red_spot,18,Red Spot (18).jpg,Red Spot (18).png,28,False
+red_spot,19,Red Spot (19).jpg,Red Spot (19).png,32,False
+red_spot,20,Red Spot (20).jpg,Red Spot (20).png,22,False
+red_spot,21,Red Spot (21).jpg,Red Spot (21).png,18,False
+red_spot,22,Red Spot (22).jpg,Red Spot (22).png,28,False
+red_spot,23,Red Spot (23).jpg,Red Spot (23).png,30,False
+red_spot,24,Red Spot (24).jpg,Red Spot (24).png,24,False
+red_spot,25,Red Spot (25).jpg,Red Spot (25).png,26,False
+red_spot,26,Red Spot (26).jpg,Red Spot (26).png,26,False
+red_spot,27,Red Spot (27).jpg,Red Spot (27).png,20,False
+red_spot,28,Red Spot (28).jpg,Red Spot (28).png,26,False
+red_spot,29,Red Spot (29).jpg,Red Spot (29).png,26,False
+red_spot,30,Red Spot (30).jpg,Red Spot (30).png,22,False
+red_spot,31,Red Spot (31).jpg,Red Spot (31).png,24,False
+red_spot,32,Red Spot (32).jpg,Red Spot (32).png,26,False
+red_spot,33,Red Spot (33).jpg,Red Spot (33).png,28,False
+red_spot,34,Red Spot (34).jpg,Red Spot (34).png,24,False
+red_spot,35,Red Spot (35).jpg,Red Spot (35).png,28,False
+red_spot,36,Red Spot (36).jpg,Red Spot (36).png,24,False
+red_spot,37,Red Spot (37).jpg,Red Spot (37).png,28,False
+red_spot,38,Red Spot (38).jpg,Red Spot (38).png,22,False
+red_spot,39,Red Spot (39).jpg,Red Spot (39).png,24,False
+red_spot,40,Red Spot (40).jpg,Red Spot (40).png,22,False
+red_spot,41,Red Spot (41).jpg,Red Spot (41).png,24,False
+red_spot,42,Red Spot (42).jpg,Red Spot (42).png,30,False
+red_spot,43,Red Spot (43).jpg,Red Spot (43).png,26,False

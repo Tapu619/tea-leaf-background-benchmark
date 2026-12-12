@@ -1,0 +1,25 @@
+dataset,model,similarity_band,n_pairs,pct_within_10,median_num_gap
+primary,sscd,"[0.0, 0.5)",48723,2.9,506.0
+primary,sscd,"[0.5, 0.6)",57017,13.5,161.0
+primary,sscd,"[0.6, 0.7)",74163,23.2,56.0
+primary,sscd,"[0.7, 0.8)",28740,29.5,38.0
+primary,sscd,"[0.8, 0.9)",2765,44.1,16.0
+primary,sscd,"[0.9, 1.01)",66,93.9,2.0
+primary,dino,"[0.0, 0.9)",130754,17.2,91.0
+primary,dino,"[0.9, 0.94)",68563,15.5,189.0
+primary,dino,"[0.94, 0.96)",10642,22.2,122.0
+primary,dino,"[0.96, 0.97)",1185,38.7,38.0
+primary,dino,"[0.97, 0.98)",266,71.1,4.0
+primary,dino,"[0.98, 1.01)",74,95.9,3.5
+external,sscd,"[0.0, 0.5)",945,16.9,36.0
+external,sscd,"[0.5, 0.6)",2094,26.4,23.0
+external,sscd,"[0.6, 0.7)",3070,35.0,17.0
+external,sscd,"[0.7, 0.8)",733,35.5,17.0
+external,sscd,"[0.8, 0.9)",23,39.1,13.0
+external,sscd,"[0.9, 1.01)",7,85.7,1.0
+external,dino,"[0.0, 0.9)",3834,34.2,18.0
+external,dino,"[0.9, 0.94)",2498,24.9,25.0
+external,dino,"[0.94, 0.96)",481,22.2,26.0
+external,dino,"[0.96, 0.97)",43,27.9,29.0
+external,dino,"[0.97, 0.98)",10,40.0,31.0
+external,dino,"[0.98, 1.01)",6,100.0,1.0

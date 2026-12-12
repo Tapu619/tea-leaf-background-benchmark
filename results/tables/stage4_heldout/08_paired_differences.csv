@@ -1,0 +1,25 @@
+comparison,set,diff,lo,hi
+LeafFocusNet - Ab1,HS1_dtd,-13.08,-16.74,-7.89
+LeafFocusNet - Ab1,HS2_dtd_tight,-5.2,-8.97,-0.03
+LeafFocusNet - Ab1,HS3_stripes,-15.09,-18.05,-12.17
+LeafFocusNet - Ab1,HS4_checker,-10.49,-13.22,-7.57
+LeafFocusNet - Ab1,HS5_noise,-26.37,-32.36,-17.34
+LeafFocusNet - Ab1,unseen_worst,-7.85,-12.62,-1.38
+LeafFocusNet - C,HS1_dtd,-2.63,-5.24,0.02
+LeafFocusNet - C,HS2_dtd_tight,-1.16,-3.74,1.64
+LeafFocusNet - C,HS3_stripes,-2.51,-5.57,0.42
+LeafFocusNet - C,HS4_checker,6.95,3.58,10.31
+LeafFocusNet - C,HS5_noise,-13.45,-17.73,-9.83
+LeafFocusNet - C,unseen_worst,-3.81,-7.63,-0.21
+LeafFocusNet - C_small,HS1_dtd,5.8,3.32,8.6
+LeafFocusNet - C_small,HS2_dtd_tight,3.4,0.5,6.88
+LeafFocusNet - C_small,HS3_stripes,8.01,5.23,10.69
+LeafFocusNet - C_small,HS4_checker,17.76,14.81,20.6
+LeafFocusNet - C_small,HS5_noise,-2.63,-6.76,0.92
+LeafFocusNet - C_small,unseen_worst,0.83,-2.84,5.23
+Ab1 - D,HS1_dtd,-3.45,-6.57,-0.3
+Ab1 - D,HS2_dtd_tight,-2.51,-5.34,0.48
+Ab1 - D,HS3_stripes,10.42,7.58,13.11
+Ab1 - D,HS4_checker,6.19,3.68,8.87
+Ab1 - D,HS5_noise,11.15,7.48,14.66
+Ab1 - D,unseen_worst,-2.51,-5.34,0.48
