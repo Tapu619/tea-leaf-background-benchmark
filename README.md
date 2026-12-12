@@ -3,8 +3,11 @@
 Code, data split, results and pre-registration record for the paper of the same title
 (submitted to *Smart Agricultural Technology*).
 
-**Archived release (DOI):** [Zenodo DOI — added after the first release]
-**Trained checkpoints and saved predictions:** in the Zenodo record (too large for GitHub)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25115456.svg)](https://doi.org/10.5281/zenodo.25115456)
+
+**Archived release (v1.0.0, as submitted):** https://doi.org/10.5281/zenodo.25115456
+**Trained model weights:** not included; they can be retrained with these notebooks, settings and seeds, and are
+available from the corresponding author on reasonable request.
 
 ## What this study does
 

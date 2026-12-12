@@ -2,7 +2,7 @@
 
 This deposit holds the pre-registration record of the study reported in:
 "Randomise or isolate? Background robustness and cross-dataset failure in lightweight tea leaf disease recognition"
-(manuscript submitted to *Smart Agricultural Technology*). Code, data split and trained models: [repository DOI].
+(manuscript submitted to *Smart Agricultural Technology*). Code, data split and results: https://doi.org/10.5281/zenodo.25115456.
 
 ## What this record is, and what it is not
 
@@ -11,7 +11,7 @@ This deposit holds the pre-registration record of the study reported in:
   `preregistration.md` as the original entry or as an amendment (A1–A9).
 - Each entry carries a UTC timestamp and the SHA-256 hash of its JSON block. The notebooks wrote both automatically.
 - The file was kept by the authors during the study. It was **not** lodged with an external registry before the study
-  began. It is deposited here, unchanged, on [deposit date], after the study was completed.
+  began. It is deposited here, unchanged, on 12 December 2026, after the study was completed.
 - The hashes show that no entry has been edited since it was written. On their own they do not prove when an entry
   was written. The Kaggle notebook version dates in `amendment_timeline.csv` are independent evidence of when each
   stage was run.
