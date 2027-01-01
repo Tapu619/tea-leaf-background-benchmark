@@ -1,0 +1,5 @@
+model,seed,published unseen worst,now
+MobileNetV3-L + ClothRand (10 epochs),42,56.13,56.13
+MobileNetV3-S + BroadRand,42,53.71,53.71
+MobileNetV3-S + BroadRand,43,56.15,56.15
+MobileNetV3-S + BroadRand,44,54.57,54.57

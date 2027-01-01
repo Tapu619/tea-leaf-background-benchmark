@@ -1,0 +1,9 @@
+{
+  "three-seed mean of the unseen worst case": {
+    "MobileNetV3-L + ClothRand (10 epochs)": 57.31,
+    "MobileNetV3-L + ClothRand (30 epochs)": 59.6,
+    "MobileNetV3-S + BroadRand": 54.81
+  },
+  "claim 'no model reached 55'": "does NOT hold: MobileNetV3-L + ClothRand (10 epochs), MobileNetV3-L + ClothRand (30 epochs)",
+  "status": "post hoc, exploratory"
+}

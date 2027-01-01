@@ -1,0 +1,6 @@
+,clean_all,clean_all,seen_worst,seen_worst,failed_mask,failed_mask,HS1_dtd,HS1_dtd,HS2_dtd_tight,HS2_dtd_tight,HS3_stripes,HS3_stripes,HS4_checker,HS4_checker,HS5_noise,HS5_noise,unseen_worst,unseen_worst,unseen_mean,unseen_mean
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+code,,,,,,,,,,,,,,,,,,,,
+Ab1,96.75,0.34,95.85,0.42,96.94,0.36,66.74,0.67,54.81,1.24,78.6,1.58,77.87,1.12,75.56,2.72,54.81,1.24,70.72,0.59
+D10,97.58,0.33,80.9,16.61,97.19,0.64,71.16,0.21,57.31,1.48,63.88,3.89,66.26,4.99,63.27,1.91,57.31,1.48,64.37,1.09
+D30,97.75,0.28,91.83,1.81,97.83,0.68,76.21,1.32,62.47,1.33,61.4,7.53,68.85,5.57,65.31,3.31,59.6,4.93,66.85,2.53
