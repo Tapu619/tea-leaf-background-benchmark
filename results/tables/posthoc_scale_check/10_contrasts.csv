@@ -1,0 +1,56 @@
+set,effect,contrast,difference,ci_groups_lo,ci_groups_hi,ci_seed_groups_lo,ci_seed_groups_hi,per_seed_difference,shown
+test,total gap,LFN - Ab1,0.39,-0.3,1.13,-0.4,1.26,"+0.18, +0.68, +0.31",False
+test,cropping,Ab2 - Ab1,1.03,0.35,1.82,0.18,1.95,"+1.19, +0.64, +1.25",False
+test,masking,LFN - Ab2,-0.64,-1.16,-0.16,-1.45,0.16,"-1.01, +0.04, -0.94",False
+test,scale augmentation,Ab1RRC - Ab1,-0.3,-0.94,0.33,-1.16,0.47,"-0.88, -0.04, +0.01",False
+test,remaining gap,LFN - Ab1RRC,0.7,0.02,1.41,-0.14,1.63,"+1.06, +0.73, +0.30",False
+test,test-time zoom,Ab1+zoom - Ab1,-11.99,-14.35,-10.12,-14.54,-9.95,"-11.61, -11.54, -12.83",False
+test,test-time zoom after RRC,Ab1RRC+zoom - Ab1RRC,0.86,0.08,1.66,-0.05,1.84,"+1.33, +0.76, +0.49",False
+test,"LabCrop-S, archived mask",Cs - Ab1,0.4,-0.41,1.26,-0.54,1.34,"+0.17, +0.49, +0.55",False
+test,"LabCrop-S, corrected mask",Cs_fix - Ab1,0.4,-0.41,1.26,-0.54,1.34,"+0.17, +0.49, +0.55",False
+test,LabCrop-S mask correction,Cs_fix - Cs,0.0,0.0,0.0,0.0,0.0,"+0.00, +0.00, +0.00",False
+test,LabCrop-L mask correction,C_fix - C,0.0,0.0,0.0,0.0,0.0,"+0.00, +0.00, +0.00",False
+external,total gap,LFN - Ab1,8.61,5.58,11.47,3.44,14.19,"+5.50, +15.35, +4.99",True
+external,cropping,Ab2 - Ab1,9.89,6.72,13.14,5.82,14.12,"+6.56, +13.02, +10.08",True
+external,masking,LFN - Ab2,-1.27,-3.2,0.57,-5.58,2.76,"-1.06, +2.33, -5.09",False
+external,scale augmentation,Ab1RRC - Ab1,1.25,-1.16,3.6,-3.13,5.86,"+2.20, +2.37, -0.81",False
+external,remaining gap,LFN - Ab1RRC,7.36,4.74,10.01,2.23,12.59,"+3.31, +12.99, +5.80",True
+external,test-time zoom,Ab1+zoom - Ab1,-2.05,-5.63,1.64,-5.85,1.78,"-1.08, -3.11, -1.96",False
+external,test-time zoom after RRC,Ab1RRC+zoom - Ab1RRC,3.16,0.21,6.11,-0.22,6.5,"+1.93, +3.77, +3.78",False
+external,"LabCrop-S, archived mask",Cs - Ab1,9.87,6.09,13.18,4.51,14.92,"+7.14, +15.44, +7.03",True
+external,"LabCrop-S, corrected mask",Cs_fix - Ab1,12.73,9.19,15.85,7.68,17.69,"+10.64, +18.19, +9.37",True
+external,LabCrop-S mask correction,Cs_fix - Cs,2.86,0.06,5.66,-0.52,5.96,"+3.50, +2.75, +2.34",False
+external,LabCrop-L mask correction,C_fix - C,1.16,-1.0,3.38,-2.4,5.07,"+4.29, +1.16, -1.98",False
+external_white_paper,total gap,LFN - Ab1,5.36,2.06,8.57,-0.12,10.7,"+2.21, +11.80, +2.09",False
+external_white_paper,cropping,Ab2 - Ab1,6.3,3.18,9.4,1.65,11.25,"+3.04, +10.53, +5.33",True
+external_white_paper,masking,LFN - Ab2,-0.94,-3.12,1.3,-4.31,2.47,"-0.84, +1.27, -3.25",False
+external_white_paper,scale augmentation,Ab1RRC - Ab1,0.58,-2.36,3.55,-4.89,6.26,"+0.94, +1.71, -0.90",False
+external_white_paper,remaining gap,LFN - Ab1RRC,4.78,1.82,7.6,-0.42,9.97,"+1.26, +10.09, +2.99",False
+external_white_paper,test-time zoom,Ab1+zoom - Ab1,-9.12,-12.09,-6.03,-12.62,-5.68,"-10.33, -8.56, -8.48",False
+external_white_paper,test-time zoom after RRC,Ab1RRC+zoom - Ab1RRC,-1.67,-4.7,1.32,-5.32,1.86,"-2.77, -1.92, -0.31",False
+external_white_paper,"LabCrop-S, archived mask",Cs - Ab1,5.33,2.24,8.41,-1.07,11.4,"+2.45, +12.96, +0.57",False
+external_white_paper,"LabCrop-S, corrected mask",Cs_fix - Ab1,10.42,6.91,14.03,4.39,16.3,"+7.67, +17.53, +6.05",True
+external_white_paper,LabCrop-S mask correction,Cs_fix - Cs,5.09,1.76,8.39,1.33,9.12,"+5.23, +4.57, +5.48",True
+external_white_paper,LabCrop-L mask correction,C_fix - C,1.48,-1.67,4.45,-3.93,6.73,"+5.73, +1.52, -2.82",False
+external_bg_removed,total gap,LFN - Ab1,17.17,10.7,21.76,8.73,24.67,"+13.31, +23.88, +14.31",True
+external_bg_removed,cropping,Ab2 - Ab1,20.17,13.24,25.67,11.14,26.8,"+15.31, +21.68, +23.51",True
+external_bg_removed,masking,LFN - Ab2,-3.0,-7.5,1.01,-10.99,4.1,"-2.00, +2.20, -9.20",False
+external_bg_removed,scale augmentation,Ab1RRC - Ab1,4.14,-0.05,7.88,-1.37,8.85,"+5.59, +5.96, +0.86",False
+external_bg_removed,remaining gap,LFN - Ab1RRC,13.03,6.35,18.27,3.82,21.44,"+7.72, +17.92, +13.45",True
+external_bg_removed,test-time zoom,Ab1+zoom - Ab1,13.71,6.39,20.69,4.89,22.31,"+18.56, +8.99, +13.58",True
+external_bg_removed,test-time zoom after RRC,Ab1RRC+zoom - Ab1RRC,15.08,8.09,21.42,7.46,21.75,"+13.85, +15.96, +15.42",True
+external_bg_removed,"LabCrop-S, archived mask",Cs - Ab1,17.57,11.11,23.11,10.58,23.56,"+16.94, +18.09, +17.68",True
+external_bg_removed,"LabCrop-S, corrected mask",Cs_fix - Ab1,18.02,11.52,23.37,10.98,24.03,"+15.93, +19.99, +18.14",True
+external_bg_removed,LabCrop-S mask correction,Cs_fix - Cs,0.45,-1.19,1.84,-2.04,2.58,"-1.01, +1.90, +0.46",False
+external_bg_removed,LabCrop-L mask correction,C_fix - C,1.11,-1.1,2.87,-1.72,3.61,"+2.04, +0.85, +0.43",False
+external_7class,total gap,LFN - Ab1,5.25,2.62,7.76,0.71,9.98,"+0.33, +9.92, +5.50",True
+external_7class,cropping,Ab2 - Ab1,6.91,3.93,9.75,2.36,11.13,"+2.26, +7.90, +10.58",True
+external_7class,masking,LFN - Ab2,-1.67,-3.36,0.13,-5.69,2.26,"-1.94, +2.02, -5.08",False
+external_7class,scale augmentation,Ab1RRC - Ab1,0.42,-1.81,2.52,-3.75,4.26,"-0.64, +0.68, +1.23",False
+external_7class,remaining gap,LFN - Ab1RRC,4.82,2.43,7.36,0.89,8.98,"+0.97, +9.23, +4.26",True
+external_7class,test-time zoom,Ab1+zoom - Ab1,-5.78,-9.39,-2.53,-10.12,-1.44,"-7.50, -6.74, -3.12",False
+external_7class,test-time zoom after RRC,Ab1RRC+zoom - Ab1RRC,0.01,-2.56,2.81,-2.95,3.03,"-1.09, +0.32, +0.81",False
+external_7class,"LabCrop-S, archived mask",Cs - Ab1,3.41,-0.4,6.85,-1.74,7.82,"+1.79, +4.84, +3.61",False
+external_7class,"LabCrop-S, corrected mask",Cs_fix - Ab1,8.59,5.28,11.59,3.75,12.81,"+5.27, +11.52, +8.99",True
+external_7class,LabCrop-S mask correction,Cs_fix - Cs,5.18,2.46,7.81,2.01,8.6,"+3.48, +6.68, +5.37",True
+external_7class,LabCrop-L mask correction,C_fix - C,0.1,-2.13,2.39,-4.66,4.54,"+3.66, +1.21, -4.57",False

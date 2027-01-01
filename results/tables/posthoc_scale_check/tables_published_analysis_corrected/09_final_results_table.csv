@@ -1,0 +1,7 @@
+model,test,external,external_7class,external_white_paper,external_bg_removed
+LeafFocusNet,96.32 ± 0.16,38.67 ± 3.82,32.90 ± 2.76,34.67 ± 3.05,44.82 ± 5.46
+MobileNetV3-S + BroadRand,95.93 ± 0.11,30.06 ± 2.46,27.65 ± 2.84,29.31 ± 3.43,27.65 ± 0.56
+LabCrop + MobileNetV3-L,97.51 ± 0.30,43.06 ± 3.47,37.87 ± 3.46,36.74 ± 4.50,52.73 ± 1.59
+LabCrop + MobileNetV3-S,96.33 ± 0.14,39.93 ± 2.80,31.07 ± 1.62,34.63 ± 4.40,45.22 ± 0.11
+m-EfficientNetB0-ECA (Lien & Lai),98.03 ± 0.10,28.59 ± 2.71,27.03 ± 1.70,22.68 ± 3.81,36.46 ± 6.94
+MobileNetV3-L,98.31,35.64,32.44,34.89,24.49

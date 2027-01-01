@@ -1,0 +1,5 @@
+label,"external, background removed","external, white paper",training
+algal_spot,0.396,0.544,0.607
+brown_blight,0.361,0.594,0.576
+gray_blight,0.415,0.552,0.516
+healthy,0.521,0.598,0.859

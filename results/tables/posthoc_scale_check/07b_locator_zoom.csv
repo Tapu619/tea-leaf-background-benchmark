@@ -1,0 +1,10 @@
+locator seed,set,median box side,median zoom,box >= 90% of image side (%),no leaf found (%)
+42,validation,0.607,1.65,6.9,0.0
+42,"external, white paper",0.613,1.63,1.9,0.0
+42,"external, background removed",0.418,2.39,0.0,0.0
+43,validation,0.607,1.65,6.9,0.0
+43,"external, white paper",0.602,1.66,1.3,0.0
+43,"external, background removed",0.417,2.4,0.0,0.0
+44,validation,0.604,1.65,7.0,0.0
+44,"external, white paper",0.639,1.57,6.6,0.0
+44,"external, background removed",0.417,2.4,0.0,0.0

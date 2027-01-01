@@ -1,0 +1,4 @@
+set,leaf_area,leaf_side,zoom_by_cropping
+"external, background removed",0.05,0.405,2.245
+"external, white paper",0.1,0.578,1.572
+training,0.111,0.62,1.467

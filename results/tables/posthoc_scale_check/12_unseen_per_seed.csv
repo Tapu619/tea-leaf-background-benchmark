@@ -1,0 +1,13 @@
+model,seed,HS1_dtd,HS2_dtd_tight,HS3_stripes,HS4_checker,HS5_noise,unseen_worst,unseen_mean
+MobileNetV3-S + BroadRand,42,67.5,53.71,78.92,77.74,72.59,53.71,70.09
+MobileNetV3-S + BroadRand,43,66.25,56.15,76.88,79.04,77.92,56.15,71.25
+MobileNetV3-S + BroadRand,44,66.47,54.57,80.0,76.82,76.17,54.57,70.81
+MobileNetV3-S + BroadRand + RandomResizedCrop,42,53.38,43.34,79.58,74.11,34.96,34.96,57.07
+MobileNetV3-S + BroadRand + RandomResizedCrop,43,57.83,46.13,77.18,72.79,36.75,36.75,58.13
+MobileNetV3-S + BroadRand + RandomResizedCrop,44,52.83,41.93,76.66,71.74,37.82,37.82,56.2
+"LeafFocusNet (box crop, no mask)",42,61.57,52.78,81.94,84.83,47.03,47.03,65.63
+"LeafFocusNet (box crop, no mask)",43,59.52,50.67,73.95,79.16,49.55,49.55,62.57
+"LeafFocusNet (box crop, no mask)",44,60.65,52.34,80.8,85.62,44.72,44.72,64.83
+LeafFocusNet,42,53.96,48.07,63.78,67.2,44.87,44.87,55.58
+LeafFocusNet,43,48.96,41.75,55.72,59.64,40.97,40.97,49.41
+LeafFocusNet,44,52.84,44.42,66.03,76.35,46.68,44.42,57.27

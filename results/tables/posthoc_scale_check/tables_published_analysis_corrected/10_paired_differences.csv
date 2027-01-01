@@ -1,0 +1,21 @@
+comparison,set,seeds_a,seeds_b,point_raw,boot_mean,ci_lo,ci_hi,ci_excludes_0,direction
+LeafFocusNet - MobileNetV3-S + BroadRand,external_white_paper,"[42, 43, 44]","[42, 43, 44]",5.29,5.28,2.09,8.33,True,above_0
+LeafFocusNet - MobileNetV3-L,external,[42],[42],2.24,2.22,-1.71,6.2,False,includes_0
+LeafFocusNet - MobileNetV3-L,external_white_paper,[42],[42],-0.01,0.05,-4.13,4.45,False,includes_0
+LeafFocusNet - MobileNetV3-L,external_bg_removed,[42],[42],17.1,17.19,10.84,23.87,True,above_0
+LeafFocusNet - MobileNetV3-L,external,"[42, 43, 44]",[42],3.13,3.07,-0.74,6.87,False,includes_0
+LeafFocusNet - MobileNetV3-L,external_white_paper,"[42, 43, 44]",[42],-0.19,-0.14,-4.14,3.94,False,includes_0
+LeafFocusNet - MobileNetV3-L,external_bg_removed,"[42, 43, 44]",[42],20.75,20.83,15.21,26.7,True,above_0
+LeafFocusNet - MobileNetV3-S + BroadRand,test,"[42, 43, 44]","[42, 43, 44]",0.39,0.41,-0.3,1.15,False,includes_0
+LeafFocusNet - MobileNetV3-S + BroadRand,external,"[42, 43, 44]","[42, 43, 44]",8.67,8.62,5.56,11.5,True,above_0
+LeafFocusNet - MobileNetV3-S + BroadRand,external_bg_removed,"[42, 43, 44]","[42, 43, 44]",17.58,17.06,11.03,22.12,True,above_0
+MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,test,"[42, 43, 44]","[42, 43, 44]",-1.58,-1.58,-2.42,-0.75,True,below_0
+MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,external,"[42, 43, 44]","[42, 43, 44]",-13.08,-12.94,-16.79,-8.98,True,below_0
+MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,external_white_paper,"[42, 43, 44]","[42, 43, 44]",-7.72,-7.75,-11.75,-3.65,True,below_0
+MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,external_bg_removed,"[42, 43, 44]","[42, 43, 44]",-25.2,-24.62,-30.98,-17.99,True,below_0
+LeafFocusNet - LabCrop + MobileNetV3-L,test,"[42, 43, 44]","[42, 43, 44]",-1.19,-1.18,-1.92,-0.43,True,below_0
+LeafFocusNet - LabCrop + MobileNetV3-L,external,"[42, 43, 44]","[42, 43, 44]",-4.4,-4.33,-7.47,-1.0,True,below_0
+LeafFocusNet - m-EfficientNetB0-ECA (Lien & Lai),test,"[42, 43, 44]","[42, 43, 44]",-1.71,-1.71,-2.48,-0.96,True,below_0
+LeafFocusNet - m-EfficientNetB0-ECA (Lien & Lai),external,"[42, 43, 44]","[42, 43, 44]",10.16,10.09,7.37,12.84,True,above_0
+MobileNetV3-S + BroadRand - m-EfficientNetB0-ECA (Lien & Lai),test,"[42, 43, 44]","[42, 43, 44]",-2.1,-2.12,-2.94,-1.35,True,below_0
+MobileNetV3-S + BroadRand - m-EfficientNetB0-ECA (Lien & Lai),external,"[42, 43, 44]","[42, 43, 44]",1.48,1.47,-1.37,4.28,False,includes_0

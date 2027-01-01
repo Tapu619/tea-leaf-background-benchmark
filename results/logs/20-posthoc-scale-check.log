@@ -1,0 +1,293 @@
+8.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 3 0.00s - to python to disable frozen modules.
+8.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.4s 7 0.00s - to python to disable frozen modules.
+9.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.3s 9 plan written (UTC 2027-01-01T15:09:13+00:00), SHA-256 7c132ad62bc94dd1…
+44.7s 10 device=cuda | train=9204 val=1951
+47.2s 11 restored 0 files from an earlier session of this notebook
+100.7s 12 mask_pass: train 91.7% | val 93.0% (failed-mask val subset: 136 images)
+102.9s 13 external rows that shared a cached image in notebook 17: 294 (294 expected)
+102.9s 14 test: 1926 images, 1014 groups | external: 728 images, 547 groups | subgroups: {'white_paper_jpg': 528, 'background_removed_png': 200}
+341.5s 15 test + external images built in 4.0 min | Lab mask usable: 100.0% of 2654 newly built
+459.2s 16 Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+459.2s 17 0%|          | 0.00/9.83M [00:00<?, ?B/s]
+459.3s 18 0%|          | 0.00/9.83M [00:00<?, ?B/s]100%|██████████| 9.83M/9.83M [00:00<00:00, 128MB/s]
+459.4s 19 100%|██████████| 9.83M/9.83M [00:00<00:00, 128MB/s]
+459.4s 20 
+459.4s 21 
+479.9s 22 LeafFocusNet | seed 42: test 96.23 | external 37.88
+489.6s 23 MobileNetV3-S + BroadRand | seed 42: test 96.04 | external 32.38
+500.4s 24 MobileNetV3-S + BroadRand, tested on box crops | seed 42: test 84.43 | external 31.30
+509.6s 25 LabCrop + MobileNetV3-S (mask after padding, as published) | seed 42: test 96.21 | external 39.52
+512.0s 26 LabCrop + MobileNetV3-S (mask before padding) | seed 42: test 96.21 | external 43.02
+524.4s 27 LabCrop + MobileNetV3-L (mask after padding, as published) | seed 42: test 97.81 | external 39.44
+527.0s 28 LabCrop + MobileNetV3-L (mask before padding) | seed 42: test 97.81 | external 43.73
+527.2s 29 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+527.2s 30 0%|          | 0.00/20.5M [00:00<?, ?B/s]
+527.3s 31 0%|          | 0.00/20.5M [00:00<?, ?B/s] 72%|███████▏  | 14.6M/20.5M [00:00<00:00, 153MB/s]
+527.3s 32 72%|███████▏  | 14.6M/20.5M [00:00<00:00, 153MB/s]100%|██████████| 20.5M/20.5M [00:00<00:00, 171MB/s]
+527.4s 33 100%|██████████| 20.5M/20.5M [00:00<00:00, 171MB/s]
+527.4s 34 
+527.4s 35 
+538.9s 36 m-EfficientNetB0-ECA (Lien & Lai) | seed 42: test 97.91 | external 30.73
+553.0s 37 LeafFocusNet | seed 43: test 96.51 | external 42.82
+562.8s 38 MobileNetV3-S + BroadRand | seed 43: test 95.82 | external 27.47
+573.7s 39 MobileNetV3-S + BroadRand, tested on box crops | seed 43: test 84.29 | external 24.37
+583.1s 40 LabCrop + MobileNetV3-S (mask after padding, as published) | seed 43: test 96.31 | external 42.92
+585.4s 41 LabCrop + MobileNetV3-S (mask before padding) | seed 43: test 96.31 | external 45.66
+595.7s 42 LabCrop + MobileNetV3-L (mask after padding, as published) | seed 43: test 97.50 | external 43.39
+598.3s 43 LabCrop + MobileNetV3-L (mask before padding) | seed 43: test 97.50 | external 44.54
+609.4s 44 m-EfficientNetB0-ECA (Lien & Lai) | seed 43: test 98.07 | external 25.55
+623.8s 45 LeafFocusNet | seed 44: test 96.24 | external 35.31
+633.5s 46 MobileNetV3-S + BroadRand | seed 44: test 95.93 | external 30.32
+644.5s 47 MobileNetV3-S + BroadRand, tested on box crops | seed 44: test 83.10 | external 28.36
+654.4s 48 LabCrop + MobileNetV3-S (mask after padding, as published) | seed 44: test 96.49 | external 37.35
+656.7s 49 LabCrop + MobileNetV3-S (mask before padding) | seed 44: test 96.49 | external 39.69
+667.4s 50 LabCrop + MobileNetV3-L (mask after padding, as published) | seed 44: test 97.22 | external 46.36
+670.0s 51 LabCrop + MobileNetV3-L (mask before padding) | seed 44: test 97.22 | external 44.38
+681.0s 52 m-EfficientNetB0-ECA (Lien & Lai) | seed 44: test 98.11 | external 29.49
+692.0s 53 MobileNetV3-L | seed 42: test 98.31 | external 35.64
+692.2s 54 largest difference from the published TEST values: 0.00 points
+727.4s 55 {
+727.4s 56 "H9b": {
+727.4s 57 "comparison": "LeafFocusNet - MobileNetV3-S + BroadRand",
+727.4s 58 "set": "external_white_paper",
+727.4s 59 "seeds_a": [
+727.4s 60 42,
+727.4s 61 43,
+727.4s 62 44
+727.4s 63 ],
+727.4s 64 "seeds_b": [
+727.4s 65 42,
+727.4s 66 43,
+727.4s 67 44
+727.4s 68 ],
+727.4s 69 "point_raw": 5.29,
+727.4s 70 "boot_mean": 5.28,
+727.4s 71 "ci_lo": 2.09,
+727.4s 72 "ci_hi": 8.33,
+727.4s 73 "ci_excludes_0": true,
+727.4s 74 "direction": "above_0",
+727.4s 75 "verdict": "supported"
+727.4s 76 },
+727.4s 77 "H7": {
+727.4s 78 "advantage_overall": 2.24,
+727.4s 79 "advantage_white_paper": -0.01,
+727.4s 80 "advantage_bg_removed": 17.1,
+727.4s 81 "larger_than_overall_in": [
+727.4s 82 "bg_removed"
+727.4s 83 ],
+727.4s 84 "falsified": false,
+727.4s 85 "note": "exploratory and weak by construction (A9)"
+727.4s 86 }
+727.4s 87 }
+727.4s 88 === LeafFocusNet (box crop, no mask) | seed 42 ===
+741.2s 89 LeafFocusNet (box crop, no mask) | seed 42: test 97.23 | external 38.94
+741.2s 90 === LeafFocusNet (box crop, no mask) | seed 43 ===
+819.6s 91 [Ab2_cls_e30_seed43] epoch 1/30 loss 1.2366 (1.3 min)
+895.3s 92 [Ab2_cls_e30_seed43] epoch 2/30 loss 0.6996 (2.6 min)
+971.5s 93 [Ab2_cls_e30_seed43] epoch 3/30 loss 0.6355 (3.8 min)
+1046.2s 94 [Ab2_cls_e30_seed43] epoch 4/30 loss 0.6010 (5.1 min)
+1120.9s 95 [Ab2_cls_e30_seed43] epoch 5/30 loss 0.5866 (6.3 min)
+1196.2s 96 [Ab2_cls_e30_seed43] epoch 6/30 loss 0.5690 (7.6 min)
+1271.1s 97 [Ab2_cls_e30_seed43] epoch 7/30 loss 0.5592 (8.8 min)
+1345.2s 98 [Ab2_cls_e30_seed43] epoch 8/30 loss 0.5448 (10.1 min)
+1418.8s 99 [Ab2_cls_e30_seed43] epoch 9/30 loss 0.5346 (11.3 min)
+1492.9s 100 [Ab2_cls_e30_seed43] epoch 10/30 loss 0.5328 (12.5 min)
+1568.3s 101 [Ab2_cls_e30_seed43] epoch 11/30 loss 0.5257 (13.8 min)
+1642.4s 102 [Ab2_cls_e30_seed43] epoch 12/30 loss 0.5168 (15.0 min)
+1717.2s 103 [Ab2_cls_e30_seed43] epoch 13/30 loss 0.5110 (16.3 min)
+1791.6s 104 [Ab2_cls_e30_seed43] epoch 14/30 loss 0.5058 (17.5 min)
+1866.2s 105 [Ab2_cls_e30_seed43] epoch 15/30 loss 0.5009 (18.7 min)
+1940.1s 106 [Ab2_cls_e30_seed43] epoch 16/30 loss 0.4977 (20.0 min)
+2012.9s 107 [Ab2_cls_e30_seed43] epoch 17/30 loss 0.4926 (21.2 min)
+2086.8s 108 [Ab2_cls_e30_seed43] epoch 18/30 loss 0.4886 (22.4 min)
+2160.2s 109 [Ab2_cls_e30_seed43] epoch 19/30 loss 0.4875 (23.6 min)
+2234.3s 110 [Ab2_cls_e30_seed43] epoch 20/30 loss 0.4806 (24.9 min)
+2307.5s 111 [Ab2_cls_e30_seed43] epoch 21/30 loss 0.4773 (26.1 min)
+2381.0s 112 [Ab2_cls_e30_seed43] epoch 22/30 loss 0.4808 (27.3 min)
+2454.6s 113 [Ab2_cls_e30_seed43] epoch 23/30 loss 0.4775 (28.6 min)
+2528.6s 114 [Ab2_cls_e30_seed43] epoch 24/30 loss 0.4782 (29.8 min)
+2602.9s 115 [Ab2_cls_e30_seed43] epoch 25/30 loss 0.4736 (31.0 min)
+2676.7s 116 [Ab2_cls_e30_seed43] epoch 26/30 loss 0.4726 (32.3 min)
+2750.2s 117 [Ab2_cls_e30_seed43] epoch 27/30 loss 0.4713 (33.5 min)
+2824.3s 118 [Ab2_cls_e30_seed43] epoch 28/30 loss 0.4718 (34.7 min)
+2897.9s 119 [Ab2_cls_e30_seed43] epoch 29/30 loss 0.4718 (35.9 min)
+2971.8s 120 [Ab2_cls_e30_seed43] epoch 30/30 loss 0.4700 (37.2 min)
+2982.8s 121 LeafFocusNet (box crop, no mask) | seed 43: test 96.47 | external 40.49
+2982.9s 122 === LeafFocusNet (box crop, no mask) | seed 44 ===
+2985.3s 123 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2985.3s 124 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+2985.3s 125 
+2985.3s 126 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+2985.3s 127 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+3056.9s 128 [Ab2_cls_e30_seed44] epoch 1/30 loss 1.2290 (1.2 min)
+3131.2s 129 [Ab2_cls_e30_seed44] epoch 2/30 loss 0.6988 (2.5 min)
+3205.2s 130 [Ab2_cls_e30_seed44] epoch 3/30 loss 0.6389 (3.7 min)
+3279.2s 131 [Ab2_cls_e30_seed44] epoch 4/30 loss 0.6058 (4.9 min)
+3352.8s 132 [Ab2_cls_e30_seed44] epoch 5/30 loss 0.5881 (6.2 min)
+3427.1s 133 [Ab2_cls_e30_seed44] epoch 6/30 loss 0.5679 (7.4 min)
+3500.9s 134 [Ab2_cls_e30_seed44] epoch 7/30 loss 0.5545 (8.6 min)
+3575.5s 135 [Ab2_cls_e30_seed44] epoch 8/30 loss 0.5488 (9.9 min)
+3649.5s 136 [Ab2_cls_e30_seed44] epoch 9/30 loss 0.5388 (11.1 min)
+3723.7s 137 [Ab2_cls_e30_seed44] epoch 10/30 loss 0.5280 (12.3 min)
+3798.3s 138 [Ab2_cls_e30_seed44] epoch 11/30 loss 0.5200 (13.6 min)
+3872.6s 139 [Ab2_cls_e30_seed44] epoch 12/30 loss 0.5160 (14.8 min)
+3947.2s 140 [Ab2_cls_e30_seed44] epoch 13/30 loss 0.5108 (16.1 min)
+4021.9s 141 [Ab2_cls_e30_seed44] epoch 14/30 loss 0.5040 (17.3 min)
+4096.3s 142 [Ab2_cls_e30_seed44] epoch 15/30 loss 0.5036 (18.6 min)
+4169.8s 143 [Ab2_cls_e30_seed44] epoch 16/30 loss 0.5004 (19.8 min)
+4243.1s 144 [Ab2_cls_e30_seed44] epoch 17/30 loss 0.4936 (21.0 min)
+4315.7s 145 [Ab2_cls_e30_seed44] epoch 18/30 loss 0.4873 (22.2 min)
+4389.5s 146 [Ab2_cls_e30_seed44] epoch 19/30 loss 0.4886 (23.4 min)
+4462.8s 147 [Ab2_cls_e30_seed44] epoch 20/30 loss 0.4825 (24.7 min)
+4536.3s 148 [Ab2_cls_e30_seed44] epoch 21/30 loss 0.4772 (25.9 min)
+4608.9s 149 [Ab2_cls_e30_seed44] epoch 22/30 loss 0.4781 (27.1 min)
+4681.9s 150 [Ab2_cls_e30_seed44] epoch 23/30 loss 0.4766 (28.3 min)
+4754.6s 151 [Ab2_cls_e30_seed44] epoch 24/30 loss 0.4770 (29.5 min)
+4827.2s 152 [Ab2_cls_e30_seed44] epoch 25/30 loss 0.4731 (30.7 min)
+4899.9s 153 [Ab2_cls_e30_seed44] epoch 26/30 loss 0.4710 (31.9 min)
+4972.7s 154 [Ab2_cls_e30_seed44] epoch 27/30 loss 0.4725 (33.2 min)
+5045.9s 155 [Ab2_cls_e30_seed44] epoch 28/30 loss 0.4713 (34.4 min)
+5120.0s 156 [Ab2_cls_e30_seed44] epoch 29/30 loss 0.4716 (35.6 min)
+5193.8s 157 [Ab2_cls_e30_seed44] epoch 30/30 loss 0.4699 (36.8 min)
+5204.9s 158 LeafFocusNet (box crop, no mask) | seed 44: test 97.18 | external 40.40
+5204.9s 159 === MobileNetV3-S + BroadRand + RandomResizedCrop | seed 42 ===
+5207.3s 160 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+5207.3s 161 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+5207.3s 162 
+5207.3s 163 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+5207.3s 164 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+5268.2s 165 [Ab1RRC_cls_e30_seed42] epoch 1/30 loss 1.3343 (1.1 min)
+5331.6s 166 [Ab1RRC_cls_e30_seed42] epoch 2/30 loss 0.7677 (2.1 min)
+5394.6s 167 [Ab1RRC_cls_e30_seed42] epoch 3/30 loss 0.6860 (3.2 min)
+5457.0s 168 [Ab1RRC_cls_e30_seed42] epoch 4/30 loss 0.6568 (4.2 min)
+5519.8s 169 [Ab1RRC_cls_e30_seed42] epoch 5/30 loss 0.6294 (5.2 min)
+5581.9s 170 [Ab1RRC_cls_e30_seed42] epoch 6/30 loss 0.6134 (6.3 min)
+5644.2s 171 [Ab1RRC_cls_e30_seed42] epoch 7/30 loss 0.6080 (7.3 min)
+5706.9s 172 [Ab1RRC_cls_e30_seed42] epoch 8/30 loss 0.5953 (8.4 min)
+5769.1s 173 [Ab1RRC_cls_e30_seed42] epoch 9/30 loss 0.5793 (9.4 min)
+5831.7s 174 [Ab1RRC_cls_e30_seed42] epoch 10/30 loss 0.5744 (10.4 min)
+5895.4s 175 [Ab1RRC_cls_e30_seed42] epoch 11/30 loss 0.5692 (11.5 min)
+5958.4s 176 [Ab1RRC_cls_e30_seed42] epoch 12/30 loss 0.5611 (12.6 min)
+6021.4s 177 [Ab1RRC_cls_e30_seed42] epoch 13/30 loss 0.5582 (13.6 min)
+6084.9s 178 [Ab1RRC_cls_e30_seed42] epoch 14/30 loss 0.5493 (14.7 min)
+6149.0s 179 [Ab1RRC_cls_e30_seed42] epoch 15/30 loss 0.5456 (15.7 min)
+6211.9s 180 [Ab1RRC_cls_e30_seed42] epoch 16/30 loss 0.5387 (16.8 min)
+6275.2s 181 [Ab1RRC_cls_e30_seed42] epoch 17/30 loss 0.5323 (17.8 min)
+6338.1s 182 [Ab1RRC_cls_e30_seed42] epoch 18/30 loss 0.5278 (18.9 min)
+6401.2s 183 [Ab1RRC_cls_e30_seed42] epoch 19/30 loss 0.5234 (19.9 min)
+6464.0s 184 [Ab1RRC_cls_e30_seed42] epoch 20/30 loss 0.5217 (21.0 min)
+6527.2s 185 [Ab1RRC_cls_e30_seed42] epoch 21/30 loss 0.5161 (22.0 min)
+6590.2s 186 [Ab1RRC_cls_e30_seed42] epoch 22/30 loss 0.5146 (23.1 min)
+6653.6s 187 [Ab1RRC_cls_e30_seed42] epoch 23/30 loss 0.5136 (24.1 min)
+6716.8s 188 [Ab1RRC_cls_e30_seed42] epoch 24/30 loss 0.5032 (25.2 min)
+6779.6s 189 [Ab1RRC_cls_e30_seed42] epoch 25/30 loss 0.5075 (26.2 min)
+6842.0s 190 [Ab1RRC_cls_e30_seed42] epoch 26/30 loss 0.5046 (27.3 min)
+6904.5s 191 [Ab1RRC_cls_e30_seed42] epoch 27/30 loss 0.5030 (28.3 min)
+6967.3s 192 [Ab1RRC_cls_e30_seed42] epoch 28/30 loss 0.5065 (29.4 min)
+7029.9s 193 [Ab1RRC_cls_e30_seed42] epoch 29/30 loss 0.5070 (30.4 min)
+7092.4s 194 [Ab1RRC_cls_e30_seed42] epoch 30/30 loss 0.5038 (31.5 min)
+7100.5s 195 MobileNetV3-S + BroadRand + RandomResizedCrop | seed 42: test 95.16 | external 34.57
+7111.4s 196 MobileNetV3-S + BroadRand + RandomResizedCrop, tested on box crops | seed 42: test 96.49 | external 36.50
+7111.4s 197 === MobileNetV3-S + BroadRand + RandomResizedCrop | seed 43 ===
+7113.7s 198 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+7113.7s 199 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+7113.7s 200 
+7113.7s 201 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+7113.7s 202 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+7174.1s 203 [Ab1RRC_cls_e30_seed43] epoch 1/30 loss 1.3304 (1.0 min)
+7236.5s 204 [Ab1RRC_cls_e30_seed43] epoch 2/30 loss 0.7628 (2.1 min)
+7298.7s 205 [Ab1RRC_cls_e30_seed43] epoch 3/30 loss 0.6941 (3.1 min)
+7360.7s 206 [Ab1RRC_cls_e30_seed43] epoch 4/30 loss 0.6569 (4.2 min)
+7423.1s 207 [Ab1RRC_cls_e30_seed43] epoch 5/30 loss 0.6278 (5.2 min)
+7485.9s 208 [Ab1RRC_cls_e30_seed43] epoch 6/30 loss 0.6208 (6.2 min)
+7548.1s 209 [Ab1RRC_cls_e30_seed43] epoch 7/30 loss 0.6026 (7.3 min)
+7611.1s 210 [Ab1RRC_cls_e30_seed43] epoch 8/30 loss 0.5931 (8.3 min)
+7675.0s 211 [Ab1RRC_cls_e30_seed43] epoch 9/30 loss 0.5798 (9.4 min)
+7739.8s 212 [Ab1RRC_cls_e30_seed43] epoch 10/30 loss 0.5734 (10.5 min)
+7804.3s 213 [Ab1RRC_cls_e30_seed43] epoch 11/30 loss 0.5689 (11.5 min)
+7869.8s 214 [Ab1RRC_cls_e30_seed43] epoch 12/30 loss 0.5553 (12.6 min)
+7935.0s 215 [Ab1RRC_cls_e30_seed43] epoch 13/30 loss 0.5587 (13.7 min)
+7999.5s 216 [Ab1RRC_cls_e30_seed43] epoch 14/30 loss 0.5444 (14.8 min)
+8063.1s 217 [Ab1RRC_cls_e30_seed43] epoch 15/30 loss 0.5479 (15.9 min)
+8126.8s 218 [Ab1RRC_cls_e30_seed43] epoch 16/30 loss 0.5329 (16.9 min)
+8190.1s 219 [Ab1RRC_cls_e30_seed43] epoch 17/30 loss 0.5305 (18.0 min)
+8253.4s 220 [Ab1RRC_cls_e30_seed43] epoch 18/30 loss 0.5272 (19.0 min)
+8317.2s 221 [Ab1RRC_cls_e30_seed43] epoch 19/30 loss 0.5284 (20.1 min)
+8380.8s 222 [Ab1RRC_cls_e30_seed43] epoch 20/30 loss 0.5166 (21.2 min)
+8444.6s 223 [Ab1RRC_cls_e30_seed43] epoch 21/30 loss 0.5144 (22.2 min)
+8508.0s 224 [Ab1RRC_cls_e30_seed43] epoch 22/30 loss 0.5156 (23.3 min)
+8570.7s 225 [Ab1RRC_cls_e30_seed43] epoch 23/30 loss 0.5101 (24.3 min)
+8633.5s 226 [Ab1RRC_cls_e30_seed43] epoch 24/30 loss 0.5118 (25.4 min)
+8696.5s 227 [Ab1RRC_cls_e30_seed43] epoch 25/30 loss 0.5080 (26.4 min)
+8759.8s 228 [Ab1RRC_cls_e30_seed43] epoch 26/30 loss 0.5068 (27.5 min)
+8822.4s 229 [Ab1RRC_cls_e30_seed43] epoch 27/30 loss 0.5082 (28.5 min)
+8884.8s 230 [Ab1RRC_cls_e30_seed43] epoch 28/30 loss 0.5041 (29.6 min)
+8947.2s 231 [Ab1RRC_cls_e30_seed43] epoch 29/30 loss 0.5087 (30.6 min)
+9010.8s 232 [Ab1RRC_cls_e30_seed43] epoch 30/30 loss 0.5042 (31.7 min)
+9019.1s 233 MobileNetV3-S + BroadRand + RandomResizedCrop | seed 43: test 95.78 | external 29.84
+9029.1s 234 MobileNetV3-S + BroadRand + RandomResizedCrop, tested on box crops | seed 43: test 96.54 | external 33.60
+9029.2s 235 === MobileNetV3-S + BroadRand + RandomResizedCrop | seed 44 ===
+9031.5s 236 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+9031.5s 237 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+9031.5s 238 
+9031.5s 239 /tmp/ipykernel_22/102676336.py:107: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+9031.5s 240 opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+9092.3s 241 [Ab1RRC_cls_e30_seed44] epoch 1/30 loss 1.3270 (1.0 min)
+9155.4s 242 [Ab1RRC_cls_e30_seed44] epoch 2/30 loss 0.7669 (2.1 min)
+9218.4s 243 [Ab1RRC_cls_e30_seed44] epoch 3/30 loss 0.6947 (3.2 min)
+9282.1s 244 [Ab1RRC_cls_e30_seed44] epoch 4/30 loss 0.6592 (4.2 min)
+9345.3s 245 [Ab1RRC_cls_e30_seed44] epoch 5/30 loss 0.6344 (5.3 min)
+9408.3s 246 [Ab1RRC_cls_e30_seed44] epoch 6/30 loss 0.6192 (6.3 min)
+9471.1s 247 [Ab1RRC_cls_e30_seed44] epoch 7/30 loss 0.6035 (7.4 min)
+9534.3s 248 [Ab1RRC_cls_e30_seed44] epoch 8/30 loss 0.5939 (8.4 min)
+9597.6s 249 [Ab1RRC_cls_e30_seed44] epoch 9/30 loss 0.5818 (9.5 min)
+9661.1s 250 [Ab1RRC_cls_e30_seed44] epoch 10/30 loss 0.5681 (10.5 min)
+9725.1s 251 [Ab1RRC_cls_e30_seed44] epoch 11/30 loss 0.5586 (11.6 min)
+9788.6s 252 [Ab1RRC_cls_e30_seed44] epoch 12/30 loss 0.5660 (12.7 min)
+9852.1s 253 [Ab1RRC_cls_e30_seed44] epoch 13/30 loss 0.5513 (13.7 min)
+9915.4s 254 [Ab1RRC_cls_e30_seed44] epoch 14/30 loss 0.5467 (14.8 min)
+9978.1s 255 [Ab1RRC_cls_e30_seed44] epoch 15/30 loss 0.5465 (15.8 min)
+10040.8s 256 [Ab1RRC_cls_e30_seed44] epoch 16/30 loss 0.5407 (16.9 min)
+10103.0s 257 [Ab1RRC_cls_e30_seed44] epoch 17/30 loss 0.5346 (17.9 min)
+10165.8s 258 [Ab1RRC_cls_e30_seed44] epoch 18/30 loss 0.5301 (18.9 min)
+10228.3s 259 [Ab1RRC_cls_e30_seed44] epoch 19/30 loss 0.5233 (20.0 min)
+10291.1s 260 [Ab1RRC_cls_e30_seed44] epoch 20/30 loss 0.5185 (21.0 min)
+10353.9s 261 [Ab1RRC_cls_e30_seed44] epoch 21/30 loss 0.5177 (22.1 min)
+10417.5s 262 [Ab1RRC_cls_e30_seed44] epoch 22/30 loss 0.5134 (23.1 min)
+10480.3s 263 [Ab1RRC_cls_e30_seed44] epoch 23/30 loss 0.5111 (24.2 min)
+10543.6s 264 [Ab1RRC_cls_e30_seed44] epoch 24/30 loss 0.5072 (25.2 min)
+10606.8s 265 [Ab1RRC_cls_e30_seed44] epoch 25/30 loss 0.5077 (26.3 min)
+10669.8s 266 [Ab1RRC_cls_e30_seed44] epoch 26/30 loss 0.5060 (27.3 min)
+10733.5s 267 [Ab1RRC_cls_e30_seed44] epoch 27/30 loss 0.5082 (28.4 min)
+10796.7s 268 [Ab1RRC_cls_e30_seed44] epoch 28/30 loss 0.5010 (29.5 min)
+10861.0s 269 [Ab1RRC_cls_e30_seed44] epoch 29/30 loss 0.5058 (30.5 min)
+10924.2s 270 [Ab1RRC_cls_e30_seed44] epoch 30/30 loss 0.5015 (31.6 min)
+10932.5s 271 MobileNetV3-S + BroadRand + RandomResizedCrop | seed 44: test 95.95 | external 29.52
+10942.6s 272 MobileNetV3-S + BroadRand + RandomResizedCrop, tested on box crops | seed 44: test 96.44 | external 33.30
+10972.5s 273 {
+10972.5s 274 "rule outcome (external, all 728 images)": "cropping shown, scale augmentation not shown",
+10972.5s 275 "reading fixed in the plan": "cropping helps, but scale augmentation alone does not reproduce it; cropping also centres the leaf and removes surroundings, so scale is not isolated",
+10972.5s 276 "total gap": 8.61,
+10972.5s 277 "of which cropping": 9.89,
+10972.5s 278 "of which masking": -1.27,
+10972.5s 279 "scale augmentation": 1.25,
+10972.5s 280 "status": "post hoc, exploratory"
+10972.5s 281 }
+10983.8s 282 unseen surfaces: 1743 images (1,743 expected)
+11391.5s 283 zipped → /kaggle/working/scale_outputs.zip | send this zip back; keep /kaggle/working/scale_checkpoints and /kaggle/working/scale_runs
+11397.2s 284 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+11397.2s 285 cells[i][c] = re.sub('\\\\\|', '|', cell)
+11397.4s 286 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+11397.4s 287 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+11398.2s 288 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+11398.3s 289 [NbConvertApp] Writing 244151 bytes to __notebook__.ipynb
+11400.8s 290 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+11401.7s 291 [NbConvertApp] Support files will be in __results___files/
+11401.7s 292 [NbConvertApp] Making directory __results___files
+11401.7s 293 [NbConvertApp] Writing 763434 bytes to __results__.html

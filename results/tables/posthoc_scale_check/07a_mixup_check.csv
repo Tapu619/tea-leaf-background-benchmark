@@ -1,0 +1,4 @@
+model,pairs,pairs with identical saved scores,agreement with the old predictions on unaffected images (%)
+LeafFocusNet,147,147,100.0
+MobileNetV3-S + BroadRand,147,147,100.0
+"LabCrop + MobileNetV3-S (mask after padding, as published)",147,147,100.0

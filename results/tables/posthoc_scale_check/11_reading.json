@@ -1,0 +1,9 @@
+{
+  "rule outcome (external, all 728 images)": "cropping shown, scale augmentation not shown",
+  "reading fixed in the plan": "cropping helps, but scale augmentation alone does not reproduce it; cropping also centres the leaf and removes surroundings, so scale is not isolated",
+  "total gap": 8.61,
+  "of which cropping": 9.89,
+  "of which masking": -1.27,
+  "scale augmentation": 1.25,
+  "status": "post hoc, exploratory"
+}

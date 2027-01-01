@@ -1,0 +1,7 @@
+,unseen_worst,unseen_worst,unseen_mean,unseen_mean
+,mean,std,mean,std
+model,,,,
+MobileNetV3-S + BroadRand,54.81,1.24,70.72,0.59
+MobileNetV3-S + BroadRand + RandomResizedCrop,36.51,1.45,57.13,0.97
+"LeafFocusNet (box crop, no mask)",47.1,2.42,64.34,1.59
+LeafFocusNet,43.42,2.13,54.09,4.14

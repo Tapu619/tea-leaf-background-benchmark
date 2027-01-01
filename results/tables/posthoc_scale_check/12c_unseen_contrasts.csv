@@ -1,0 +1,4 @@
+contrast,metric,difference,ci_groups_lo,ci_groups_hi,ci_seed_groups_lo,ci_seed_groups_hi,per_seed_difference
+Ab1RRC - Ab1,unseen worst case,-18.3,-22.98,-8.58,-23.35,-8.43,"-18.75, -19.40, -16.76"
+Ab2 - Ab1,unseen worst case,-7.71,-12.1,-1.1,-12.88,-0.87,"-6.68, -6.60, -9.86"
+LFN - Ab2,unseen worst case,-3.68,-6.54,-1.46,-8.41,0.97,"-2.16, -8.58, -0.29"
