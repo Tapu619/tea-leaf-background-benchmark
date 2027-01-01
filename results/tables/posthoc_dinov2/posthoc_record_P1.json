@@ -1,0 +1,42 @@
+{
+  "written_utc": "2027-01-01T14:14:22+00:00",
+  "sha256_of_spec": "467884934f710af1ea29c433c78d550afc64773b08bf5ac9af0fea5238c171cd",
+  "spec": {
+    "entry": "post-hoc baseline P1 (not part of the original plan or amendments A1-A9)",
+    "reason": "requested in review after the test and external results were known; both sets had already been opened once (A9)",
+    "backbone": "DINOv2 ViT-S/14 without registers (torch.hub facebookresearch/dinov2, dinov2_vits14), frozen; final class token (384-d)",
+    "input": "same 384-px square-padded image as the whole-image models, resized to 252 px (INTER_AREA), ImageNet normalisation; no crop, no mask",
+    "classifier": "features standardised on the training data; multinomial logistic regression (L2, lbfgs, max_iter 5000, no class weights)",
+    "training data": "train.csv, clean images only; no augmentation, no background randomisation",
+    "selection of C": {
+      "grid": [
+        0.0001,
+        0.00031622776601683794,
+        0.001,
+        0.0031622776601683794,
+        0.01,
+        0.03162277660168379,
+        0.1,
+        0.31622776601683794,
+        1.0,
+        3.1622776601683795,
+        10.0
+      ],
+      "rule": "highest mean macro-F1 over the cv_fold folds restricted to train.csv (duplicate groups kept together); smallest C on ties. Validation, surface, test and external results play no part"
+    },
+    "sets and metrics": "as A7-A9: macro-F1; seen worst = min(swap2, bright, black); unseen worst/mean over HS1-HS5; external primary = argmax over the 4 shared-class scores",
+    "seeds": "none: the features are fixed and the fit is a deterministic convex problem, so there is one result and no seed SD",
+    "comparisons": {
+      "models": [
+        "Ab1",
+        "LFN",
+        "C",
+        "tea"
+      ],
+      "method": "paired group bootstrap (2,000), three seeds of the comparator pooled as in A8/A9; descriptive, no hypothesis test and no multiplicity correction"
+    },
+    "known caveat": "DINOv2 similarity on leaf crops was one of two signals used to form the duplicate groups, so the split is not independent of this backbone (near-duplicates in DINOv2 space were kept on the same side of the split)",
+    "external file names": "147 external photos exist as both .jpg and .png under one name; notebook 17 cached them under one shared key. This notebook gives each file its own key, tests whether the saved scores show the mix-up, and if so compares models only on the 434 external images with unique names",
+    "one run": "a re-run is allowed only for a technical failure; all results are reported whatever they show"
+  }
+}

@@ -1,0 +1,13 @@
+model,set,paper,recomputed,match
+MobileNetV3-S + BroadRand,HS2_dtd_tight,54.81,54.81,True
+LeafFocusNet,HS2_dtd_tight,44.75,44.75,True
+LabCrop + MobileNetV3-L,HS2_dtd_tight,47.62,47.62,True
+m-EfficientNetB0-ECA (Lien & Lai),HS2_dtd_tight,35.81,35.81,True
+MobileNetV3-S + BroadRand,test,95.93,95.93,True
+LeafFocusNet,test,96.32,96.32,True
+LabCrop + MobileNetV3-L,test,97.51,97.51,True
+m-EfficientNetB0-ECA (Lien & Lai),test,98.03,98.03,True
+MobileNetV3-S + BroadRand,external,30.41,30.41,True
+LeafFocusNet,external,40.92,40.92,True
+LabCrop + MobileNetV3-L,external,43.04,43.04,True
+m-EfficientNetB0-ECA (Lien & Lai),external,31.1,31.1,True

@@ -1,0 +1,16 @@
+set,class,n,recall
+test,algal_spot,231,91.8
+test,brown_blight,295,93.6
+test,gray_blight,293,88.7
+test,healthy,265,97.4
+test,helopeltis,283,97.2
+test,red_rust,320,95.3
+test,red_spider,239,91.6
+external,algal_spot,152,9.2
+external,brown_blight,192,8.3
+external,gray_blight,185,57.3
+external,healthy,199,66.3
+external_7class,algal_spot,152,7.9
+external_7class,brown_blight,192,6.2
+external_7class,gray_blight,185,47.6
+external_7class,healthy,199,65.8

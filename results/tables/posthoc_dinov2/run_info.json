@@ -1,0 +1,15 @@
+{
+  "finished_utc": "2027-01-01T14:24:32+00:00",
+  "selected_C": 0.1,
+  "pretrained": true,
+  "weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "device": "cuda",
+  "notebook17_external_images_mixed_up": true,
+  "alignment_check_passed": true,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "sklearn": "1.6.1",
+    "opencv": "4.14.0"
+  }
+}

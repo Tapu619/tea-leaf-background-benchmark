@@ -1,0 +1,13 @@
+model,seed,pairs,pairs_with_same_scores
+MobileNetV3-S + BroadRand,42,147,147
+MobileNetV3-S + BroadRand,43,147,147
+MobileNetV3-S + BroadRand,44,147,147
+LeafFocusNet,42,147,147
+LeafFocusNet,43,147,147
+LeafFocusNet,44,147,147
+LabCrop + MobileNetV3-L,42,147,147
+LabCrop + MobileNetV3-L,43,147,147
+LabCrop + MobileNetV3-L,44,147,147
+m-EfficientNetB0-ECA (Lien & Lai),42,147,147
+m-EfficientNetB0-ECA (Lien & Lai),43,147,147
+m-EfficientNetB0-ECA (Lien & Lai),44,147,147

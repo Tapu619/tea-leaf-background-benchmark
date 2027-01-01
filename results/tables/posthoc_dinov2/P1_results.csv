@@ -1,0 +1,21 @@
+model,set,n_images,macro_F1,ci_lo,ci_hi
+DINOv2 ViT-S/14 linear probe (post hoc),clean_all,1951,92.4,90.33,94.01
+DINOv2 ViT-S/14 linear probe (post hoc),control,1743,65.65,62.53,68.76
+DINOv2 ViT-S/14 linear probe (post hoc),swap2,1743,50.79,47.0,55.86
+DINOv2 ViT-S/14 linear probe (post hoc),bright,1743,54.9,49.83,60.66
+DINOv2 ViT-S/14 linear probe (post hoc),black,1743,49.49,44.5,55.66
+DINOv2 ViT-S/14 linear probe (post hoc),bright_tight,1743,56.38,52.28,60.29
+DINOv2 ViT-S/14 linear probe (post hoc),HS1_dtd,1743,26.9,23.98,29.5
+DINOv2 ViT-S/14 linear probe (post hoc),HS2_dtd_tight,1743,24.94,22.01,27.8
+DINOv2 ViT-S/14 linear probe (post hoc),HS3_stripes,1743,31.25,27.17,38.04
+DINOv2 ViT-S/14 linear probe (post hoc),HS4_checker,1743,37.8,34.04,44.5
+DINOv2 ViT-S/14 linear probe (post hoc),HS5_noise,1743,24.85,22.4,29.31
+DINOv2 ViT-S/14 linear probe (post hoc),test,1926,93.55,92.06,94.82
+DINOv2 ViT-S/14 linear probe (post hoc),external,728,31.41,25.85,35.5
+DINOv2 ViT-S/14 linear probe (post hoc),external_7class,728,30.6,24.97,34.84
+DINOv2 ViT-S/14 linear probe (post hoc),external_white_paper,528,33.44,28.04,37.42
+DINOv2 ViT-S/14 linear probe (post hoc),external_bg_removed,200,15.57,10.51,18.94
+DINOv2 ViT-S/14 linear probe (post hoc),external_unique_names,434,29.61,22.64,34.1
+DINOv2 ViT-S/14 linear probe (post hoc),seen_worst,1743,49.49,44.49,54.55
+DINOv2 ViT-S/14 linear probe (post hoc),unseen_worst,1743,24.85,21.84,27.26
+DINOv2 ViT-S/14 linear probe (post hoc),unseen_mean,1743,29.15,26.34,33.31

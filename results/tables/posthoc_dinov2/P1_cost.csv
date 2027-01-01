@@ -1,0 +1,3 @@
+model,params_M,cpu_ms
+DINOv2 ViT-S/14 linear probe,22.059,106.8
+"MobileNetV3-S (reference, architecture only)",1.525,15.9
