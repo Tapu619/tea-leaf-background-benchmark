@@ -1,0 +1,16 @@
+{
+ "quick_test": false,
+ "reproduction_ok": true,
+ "LabCrop + MobileNetV3-S": {
+  "R1 (oracle - threshold)": "above 0",
+  "R2 (SAM - threshold)": "above 0",
+  "R3 (SAM - BroadRand)": "above 0",
+  "SAM crops mismatch training crops (retrain before concluding)": false
+ },
+ "LabCrop + MobileNetV3-L": {
+  "R1 (oracle - threshold)": "above 0",
+  "R2 (SAM - threshold)": "above 0",
+  "R3 (SAM - BroadRand)": "above 0",
+  "SAM crops mismatch training crops (retrain before concluding)": false
+ }
+}

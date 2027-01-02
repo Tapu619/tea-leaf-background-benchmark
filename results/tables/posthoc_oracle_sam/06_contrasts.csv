@@ -1,0 +1,32 @@
+contrast,A,B,set,A_score,B_score,A_minus_B,se_images,se_seeds,ci_lo,ci_hi,interval
+R1 mask quality,LabCrop + MobileNetV3-S [construction],LabCrop + MobileNetV3-S [threshold],unseen worst,78.49,43.78,34.71,2.03,0.56,30.56,38.86,above 0
+R2 better segmenter,LabCrop + MobileNetV3-S [sam_auto],LabCrop + MobileNetV3-S [threshold],unseen worst,82.87,43.78,39.09,1.55,0.17,36.03,42.15,above 0
+R3 isolation vs randomisation,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],unseen worst,82.87,54.81,28.06,1.87,0.71,24.09,32.03,above 0
+R4 remaining gap,LabCrop + MobileNetV3-S [construction],LabCrop + MobileNetV3-S [sam_auto],unseen worst,78.49,82.87,-4.38,2.32,0.55,-9.06,0.3,includes 0
+matched LabCrop vs BroadRand,LabCrop + MobileNetV3-S [threshold],MobileNetV3-S + BroadRand [none],seen worst,84.96,95.81,-10.85,1.33,0.78,-13.98,-7.72,below 0
+seen cost of recomputing the mask,LabCrop + MobileNetV3-S [threshold],LabCrop + MobileNetV3-S [construction],seen worst,84.96,96.09,-11.14,1.39,0.69,-14.25,-8.02,below 0
+SAM crop mismatch,LabCrop + MobileNetV3-S [sam_auto],LabCrop + MobileNetV3-S [threshold],clean,94.55,96.44,-1.9,0.97,0.16,-3.83,0.03,includes 0
+secondary: other SAM prompts vs BroadRand,LabCrop + MobileNetV3-S [sam_centre],MobileNetV3-S + BroadRand [none],unseen worst,82.08,54.81,27.27,1.96,0.8,23.08,31.46,above 0
+secondary: other SAM prompts vs BroadRand,LabCrop + MobileNetV3-S [sam_box],MobileNetV3-S + BroadRand [none],unseen worst,92.75,54.81,37.94,2.29,0.72,33.21,42.66,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],HS1_dtd,89.1,66.74,22.36,1.7,0.5,18.88,25.83,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],HS2_dtd_tight,82.87,54.81,28.06,1.87,0.71,24.09,32.03,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],HS3_stripes,92.57,78.6,13.96,1.37,0.96,10.5,17.43,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],HS4_checker,95.51,77.87,17.64,2.61,0.66,12.36,22.92,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-S [sam_auto],MobileNetV3-S + BroadRand [none],HS5_noise,94.93,75.56,19.37,2.13,1.6,13.75,24.99,above 0
+R1 mask quality,LabCrop + MobileNetV3-L [construction],LabCrop + MobileNetV3-L [threshold],unseen worst,82.44,47.62,34.82,2.1,0.82,30.36,39.29,above 0
+R2 better segmenter,LabCrop + MobileNetV3-L [sam_auto],LabCrop + MobileNetV3-L [threshold],unseen worst,84.34,47.62,36.72,1.86,0.31,33.02,40.42,above 0
+R3 isolation vs randomisation,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],unseen worst,84.34,54.81,29.53,1.82,0.72,25.65,33.41,above 0
+R4 remaining gap,LabCrop + MobileNetV3-L [construction],LabCrop + MobileNetV3-L [sam_auto],unseen worst,82.44,84.34,-1.9,2.47,0.95,-7.15,3.35,includes 0
+matched LabCrop vs BroadRand,LabCrop + MobileNetV3-L [threshold],MobileNetV3-S + BroadRand [none],seen worst,91.49,95.81,-4.32,1.1,0.7,-6.99,-1.66,below 0
+seen cost of recomputing the mask,LabCrop + MobileNetV3-L [threshold],LabCrop + MobileNetV3-L [construction],seen worst,91.49,97.5,-6.01,1.14,0.75,-8.85,-3.17,below 0
+SAM crop mismatch,LabCrop + MobileNetV3-L [sam_auto],LabCrop + MobileNetV3-L [threshold],clean,95.83,97.69,-1.86,0.82,0.2,-3.53,-0.2,below 0
+secondary: other SAM prompts vs BroadRand,LabCrop + MobileNetV3-L [sam_centre],MobileNetV3-S + BroadRand [none],unseen worst,83.61,54.81,28.8,1.94,0.75,24.68,32.91,above 0
+secondary: other SAM prompts vs BroadRand,LabCrop + MobileNetV3-L [sam_box],MobileNetV3-S + BroadRand [none],unseen worst,93.97,54.81,39.16,2.35,0.76,34.3,44.02,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],HS1_dtd,89.78,66.74,23.04,1.66,0.41,19.69,26.39,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],HS2_dtd_tight,84.34,54.81,29.53,1.82,0.72,25.65,33.41,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],HS3_stripes,93.31,78.6,14.7,1.36,0.96,11.25,18.16,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],HS4_checker,96.2,77.87,18.33,2.7,0.66,12.88,23.79,above 0
+secondary: R3 by surface,LabCrop + MobileNetV3-L [sam_auto],MobileNetV3-S + BroadRand [none],HS5_noise,95.34,75.56,19.78,2.14,1.58,14.16,25.4,above 0
+secondary: LeafFocusNet mask quality,LeafFocusNet [construction],LeafFocusNet [locator],unseen worst,84.72,43.42,41.29,1.52,1.14,37.25,45.34,above 0
+secondary: LeafFocusNet with SAM,LeafFocusNet [sam_auto],LeafFocusNet [locator],unseen worst,76.73,43.42,33.3,2.74,0.88,27.63,38.98,above 0
+secondary: LeafFocusNet with SAM vs BroadRand,LeafFocusNet [sam_auto],MobileNetV3-S + BroadRand [none],unseen worst,76.73,54.81,21.92,1.74,1.23,17.57,26.26,above 0

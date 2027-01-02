@@ -1,0 +1,61 @@
+model,mask,seed,surface,published,now,difference
+LabCrop + MobileNetV3-L,threshold,42,HS1_dtd,52.31,52.31,0.0
+LabCrop + MobileNetV3-L,threshold,42,HS2_dtd_tight,47.2,47.2,0.0
+LabCrop + MobileNetV3-L,threshold,42,HS3_stripes,64.76,64.76,0.0
+LabCrop + MobileNetV3-L,threshold,42,HS4_checker,57.28,57.28,0.0
+LabCrop + MobileNetV3-L,threshold,42,HS5_noise,54.7,54.7,0.0
+LabCrop + MobileNetV3-L,threshold,43,HS1_dtd,53.2,53.2,0.0
+LabCrop + MobileNetV3-L,threshold,43,HS2_dtd_tight,47.63,47.63,0.0
+LabCrop + MobileNetV3-L,threshold,43,HS3_stripes,66.17,66.17,0.0
+LabCrop + MobileNetV3-L,threshold,43,HS4_checker,60.88,60.88,0.0
+LabCrop + MobileNetV3-L,threshold,43,HS5_noise,56.94,56.94,0.0
+LabCrop + MobileNetV3-L,threshold,44,HS1_dtd,53.9,53.9,0.0
+LabCrop + MobileNetV3-L,threshold,44,HS2_dtd_tight,48.03,48.03,0.0
+LabCrop + MobileNetV3-L,threshold,44,HS3_stripes,66.87,66.87,0.0
+LabCrop + MobileNetV3-L,threshold,44,HS4_checker,59.79,59.79,0.0
+LabCrop + MobileNetV3-L,threshold,44,HS5_noise,56.52,56.52,0.0
+LabCrop + MobileNetV3-S,threshold,42,HS1_dtd,48.26,48.26,0.0
+LabCrop + MobileNetV3-S,threshold,42,HS2_dtd_tight,43.74,43.74,0.0
+LabCrop + MobileNetV3-S,threshold,42,HS3_stripes,53.94,53.94,0.0
+LabCrop + MobileNetV3-S,threshold,42,HS4_checker,47.98,47.98,0.0
+LabCrop + MobileNetV3-S,threshold,42,HS5_noise,47.17,47.17,0.0
+LabCrop + MobileNetV3-S,threshold,43,HS1_dtd,47.99,47.99,0.0
+LabCrop + MobileNetV3-S,threshold,43,HS2_dtd_tight,43.52,43.52,0.0
+LabCrop + MobileNetV3-S,threshold,43,HS3_stripes,56.46,56.46,0.0
+LabCrop + MobileNetV3-S,threshold,43,HS4_checker,50.6,50.6,0.0
+LabCrop + MobileNetV3-S,threshold,43,HS5_noise,48.09,48.09,0.0
+LabCrop + MobileNetV3-S,threshold,44,HS1_dtd,47.85,47.85,0.0
+LabCrop + MobileNetV3-S,threshold,44,HS2_dtd_tight,44.08,44.08,0.0
+LabCrop + MobileNetV3-S,threshold,44,HS3_stripes,56.2,56.2,0.0
+LabCrop + MobileNetV3-S,threshold,44,HS4_checker,50.92,50.92,0.0
+LabCrop + MobileNetV3-S,threshold,44,HS5_noise,45.45,45.45,0.0
+LeafFocusNet,locator,42,HS1_dtd,53.96,53.96,0.0
+LeafFocusNet,locator,42,HS2_dtd_tight,48.07,48.07,0.0
+LeafFocusNet,locator,42,HS3_stripes,63.78,63.78,0.0
+LeafFocusNet,locator,42,HS4_checker,67.2,67.2,0.0
+LeafFocusNet,locator,42,HS5_noise,44.87,44.87,0.0
+LeafFocusNet,locator,43,HS1_dtd,48.96,48.96,0.0
+LeafFocusNet,locator,43,HS2_dtd_tight,41.75,41.75,0.0
+LeafFocusNet,locator,43,HS3_stripes,55.72,55.72,0.0
+LeafFocusNet,locator,43,HS4_checker,59.64,59.64,0.0
+LeafFocusNet,locator,43,HS5_noise,40.97,40.97,0.0
+LeafFocusNet,locator,44,HS1_dtd,52.84,52.84,0.0
+LeafFocusNet,locator,44,HS2_dtd_tight,44.42,44.42,0.0
+LeafFocusNet,locator,44,HS3_stripes,66.03,66.03,0.0
+LeafFocusNet,locator,44,HS4_checker,76.35,76.35,0.0
+LeafFocusNet,locator,44,HS5_noise,46.68,46.68,0.0
+MobileNetV3-S + BroadRand,none,42,HS1_dtd,67.5,67.5,0.0
+MobileNetV3-S + BroadRand,none,42,HS2_dtd_tight,53.71,53.71,0.0
+MobileNetV3-S + BroadRand,none,42,HS3_stripes,78.92,78.92,0.0
+MobileNetV3-S + BroadRand,none,42,HS4_checker,77.74,77.74,0.0
+MobileNetV3-S + BroadRand,none,42,HS5_noise,72.59,72.59,0.0
+MobileNetV3-S + BroadRand,none,43,HS1_dtd,66.25,66.25,0.0
+MobileNetV3-S + BroadRand,none,43,HS2_dtd_tight,56.15,56.15,0.0
+MobileNetV3-S + BroadRand,none,43,HS3_stripes,76.88,76.88,0.0
+MobileNetV3-S + BroadRand,none,43,HS4_checker,79.04,79.04,0.0
+MobileNetV3-S + BroadRand,none,43,HS5_noise,77.92,77.92,0.0
+MobileNetV3-S + BroadRand,none,44,HS1_dtd,66.47,66.47,0.0
+MobileNetV3-S + BroadRand,none,44,HS2_dtd_tight,54.57,54.57,0.0
+MobileNetV3-S + BroadRand,none,44,HS3_stripes,80.0,80.0,0.0
+MobileNetV3-S + BroadRand,none,44,HS4_checker,76.82,76.82,0.0
+MobileNetV3-S + BroadRand,none,44,HS5_noise,76.17,76.17,0.0

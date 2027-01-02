@@ -1,0 +1,10 @@
+surface,mean_abs_pixel_difference
+swap,0.5
+bright,0.44
+black,0.53
+bright_tight,3.77
+HS1_dtd,0.48
+HS2_dtd_tight,2.63
+HS3_stripes,0.49
+HS4_checker,0.49
+HS5_noise,0.49

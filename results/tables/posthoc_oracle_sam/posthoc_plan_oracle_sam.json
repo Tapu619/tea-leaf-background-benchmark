@@ -1,0 +1,42 @@
+{
+ "written_utc": "2027-01-01T21:50:01+00:00",
+ "sha256_of_plan": "d64ade48253e5f97bf53cf7b84701490d5c54a50484efce2c173eefb39d7431e",
+ "sam_model": "facebook/sam-vit-huge",
+ "plan": {
+  "title": "Post hoc analysis: oracle and SAM masks on seen and unseen surfaces; matched evaluation of LabCrop",
+  "status": "POST HOC. Written after all stage 1-7 results were known, in reply to a supervisor's review. Not part of preregistration.md.",
+  "already known when this was written": "three-seed unseen worst case: BroadRand 54.81, LabCrop-L 47.62, LabCrop-S 43.78, LeafFocusNet 43.42; IoU with the construction mask on HS1-HS5: threshold 0.40-0.50, locator 0.21-0.39. No oracle-mask or SAM result was known.",
+  "fixed": "classifiers, locators and BroadRand are the stage 5 checkpoints (seeds 42-44); nothing is trained; validation recipients of the swap set only",
+  "surfaces": "seen: clean photo, swap, bright, black, bright_tight; unseen: HS1-HS5 (recipe and seeds of A7). All built at 1024 px and downsampled to 384 px, so every mask source sees the same image",
+  "mask sources": {
+   "construction": "mask used to build the composite, called the reference mask in the manuscript (oracle; an upper bound, not a deployable method)",
+   "threshold": "Lab colour-threshold mask recomputed on the image shown, on seen AND unseen surfaces",
+   "locator": "LeafFocusNet's own locator (LeafFocusNet only)",
+   "sam_auto": "16x16 point grid, 3 masks per point; keep masks with predicted IoU >= 0.88, stability >= 0.95, area 1-60 %, at most 5 % of the image border covered, solidity >= 0.75; take the largest. The last three limits are the A1 quality-control values. No hint about leaf position",
+   "sam_centre": "one positive point at the image centre; of the 3 masks keep those passing the same area and border limits, take the highest predicted IoU",
+   "sam_box": "tight box of the construction mask as prompt, single mask (partly oracle)",
+   "no usable mask": "the whole image is used (the LabCrop rule of stage 1) and the image is counted as a fallback"
+  },
+  "metrics": "macro-F1 per surface; worst and mean over HS1-HS5; seen worst = min(swap, bright, black); IoU with the construction mask",
+  "contrasts (unseen worst case)": [
+   "R1 mask quality: LabCrop[construction] - LabCrop[threshold]",
+   "R2 better segmenter: LabCrop[sam_auto] - LabCrop[threshold]",
+   "R3 isolation vs randomisation: LabCrop-S[sam_auto] - BroadRand (same MobileNetV3-S backbone); LabCrop-L is secondary",
+   "R4 remaining gap: LabCrop[construction] - LabCrop[sam_auto]"
+  ],
+  "uncertainty": "95 % interval combining image variance (2000 resamples of duplicate groups) and variance over the three training seeds, t distribution; same method as the revised manuscript",
+  "interpretation rules": {
+   "R1 above 0": "failure on unseen surfaces is largely a mask failure, not a failure of the isolated-leaf classifier",
+   "R2 above 0": "the colour threshold, not isolation as such, limits LabCrop",
+   "R3 above 0 / includes 0 / below 0": "isolation with a strong segmenter is better than / not distinguishable from / worse than broad randomisation here",
+   "clean score of sam_auto more than 2 points below threshold": "SAM crops do not match the crops the classifier was trained on; R2 and R3 then probably understate SAM isolation, and no claim that isolation is weak may be made without retraining on SAM crops"
+  },
+  "known limits": [
+   "With the construction mask the cropped pixels are almost the same on every surface except HS2, so a high oracle score is expected by construction. The notebook measures this pixel difference. The oracle shows what perfect masks are worth; it does not show that they can be obtained.",
+   "The construction mask is itself a colour-threshold mask of the original photo that passed quality control. It is exact for the composites, not a hand-drawn leaf outline.",
+   "Composites have sharp artificial edges and may be easier to segment than real scenes.",
+   "Three seeds give a rough estimate of seed variance."
+  ],
+  "reporting": "all mask sources are reported; sam_auto stays the main SAM condition whatever the results are"
+ }
+}

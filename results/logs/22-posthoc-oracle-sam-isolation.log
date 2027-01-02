@@ -1,0 +1,70 @@
+8.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.6s 3 0.00s - to python to disable frozen modules.
+8.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 7 0.00s - to python to disable frozen modules.
+9.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.9s 9 post hoc plan written (UTC) 2027-01-01T21:50:01+00:00
+58.7s 10 all 15 checkpoints found
+77.4s 11 unpacked tea_cache.tar (0.3 min)
+103.9s 12 unpacked tea_cache_hr.tar (0.4 min)
+108.6s 13 unpacked val_swap_v2.tar (0.1 min)
+117.1s 14 device=cuda | images=1743 | DTD textures=5520 (5520 in the original run)
+118.1s 15 rebuilt swap vs stored swap: mean absolute difference 1.65 grey levels (max image 2.97)
+137.3s 16 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+137.3s 17 
+137.3s 18 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+156.1s 19 SAM: facebook/sam-vit-huge | 641 M parameters | transformers 5.20.2
+3026.7s 20 [clean] 1743 images, 47.8 min, SAM 1629 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.892, 'sam_box': 0.906, 'sam_centre': 0.817, 'threshold': 0.983}
+5905.4s 21 [swap] 1743 images, 48.0 min, SAM 1629 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.923, 'sam_box': 0.94, 'sam_centre': 0.834, 'threshold': 0.881}
+8803.5s 22 [bright] 1743 images, 48.3 min, SAM 1628 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.93, 'sam_box': 0.933, 'sam_centre': 0.824, 'threshold': 0.832}
+11664.4s 23 [black] 1743 images, 47.7 min, SAM 1620 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.937, 'sam_box': 0.94, 'sam_centre': 0.834, 'threshold': 0.921}
+14559.9s 24 [bright_tight] 1743 images, 48.3 min, SAM 1627 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.855, 'sam_box': 0.854, 'sam_centre': 0.717, 'threshold': 0.824}
+17454.9s 25 [HS1_dtd] 1743 images, 48.2 min, SAM 1633 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.865, 'sam_box': 0.943, 'sam_centre': 0.837, 'threshold': 0.442}
+20342.1s 26 [HS2_dtd_tight] 1743 images, 48.1 min, SAM 1633 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.767, 'sam_box': 0.865, 'sam_centre': 0.731, 'threshold': 0.409}
+23237.6s 27 [HS3_stripes] 1743 images, 48.3 min, SAM 1632 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.91, 'sam_box': 0.944, 'sam_centre': 0.832, 'threshold': 0.463}
+26136.1s 28 [HS4_checker] 1743 images, 48.3 min, SAM 1629 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.946, 'sam_box': 0.947, 'sam_centre': 0.832, 'threshold': 0.404}
+29266.6s 29 [HS5_noise] 1743 images, 52.2 min, SAM 1650 ms/image, mean IoU {'construction': 1.0, 'sam_auto': 0.943, 'sam_box': 0.951, 'sam_centre': 0.844, 'threshold': 0.5}
+29266.9s 30 fallback to the whole image, % of images:
+29267.1s 31 image centre lies on the leaf in 87.7 % of images (relevant for sam_centre)
+29269.8s 32 Values near 0 mean the classifier sees almost the same crop on every surface, so an unchanged oracle score is expected there.
+29381.2s 33 [clean] predicted (1.8 min)
+29488.9s 34 [swap] predicted (3.6 min)
+29596.5s 35 [bright] predicted (5.4 min)
+29703.8s 36 [black] predicted (7.2 min)
+29810.1s 37 [bright_tight] predicted (8.9 min)
+29920.5s 38 [HS1_dtd] predicted (10.8 min)
+30031.0s 39 [HS2_dtd_tight] predicted (12.6 min)
+30141.7s 40 [HS3_stripes] predicted (14.5 min)
+30251.6s 41 [HS4_checker] predicted (16.3 min)
+30362.9s 42 [HS5_noise] predicted (18.1 min)
+30363.6s 43 reproduction check: largest difference from the published value 0.00 points -> OK
+30365.8s 44 {
+30365.8s 45 "quick_test": false,
+30365.8s 46 "reproduction_ok": true,
+30365.8s 47 "LabCrop + MobileNetV3-S": {
+30365.8s 48 "R1 (oracle - threshold)": "above 0",
+30365.8s 49 "R2 (SAM - threshold)": "above 0",
+30365.8s 50 "R3 (SAM - BroadRand)": "above 0",
+30365.8s 51 "SAM crops mismatch training crops (retrain before concluding)": false
+30365.8s 52 },
+30365.8s 53 "LabCrop + MobileNetV3-L": {
+30365.8s 54 "R1 (oracle - threshold)": "above 0",
+30365.8s 55 "R2 (SAM - threshold)": "above 0",
+30365.8s 56 "R3 (SAM - BroadRand)": "above 0",
+30365.8s 57 "SAM crops mismatch training crops (retrain before concluding)": false
+30365.8s 58 }
+30365.8s 59 }
+30370.6s 60 send back this file: /kaggle/working/nb6a_outputs.zip
+30376.5s 61 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+30376.5s 62 cells[i][c] = re.sub('\\\\\|', '|', cell)
+30376.7s 63 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+30376.7s 64 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+30377.5s 65 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+30377.6s 66 [NbConvertApp] Writing 853045 bytes to __notebook__.ipynb
+30380.2s 67 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+30381.1s 68 [NbConvertApp] Support files will be in __results___files/
+30381.1s 69 [NbConvertApp] Making directory __results___files
+30381.1s 70 [NbConvertApp] Writing 606056 bytes to __results__.html
