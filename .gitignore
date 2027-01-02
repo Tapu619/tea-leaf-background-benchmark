@@ -1,4 +1,4 @@
-# images and large binaries never go to GitHub (checkpoints and predictions are on Zenodo)
+# images and large binaries never go to GitHub
 *.jpg
 *.jpeg
 *.png
