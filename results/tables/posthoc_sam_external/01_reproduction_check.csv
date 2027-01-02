@@ -1,0 +1,16 @@
+model,mask,seed,notebook 20,now,difference
+LabCrop + MobileNetV3-L,threshold,42,43.73,43.73,0.0
+LabCrop + MobileNetV3-L,threshold,43,44.54,44.54,0.0
+LabCrop + MobileNetV3-L,threshold,44,44.38,44.38,0.0
+LabCrop + MobileNetV3-S,threshold,42,43.02,43.02,0.0
+LabCrop + MobileNetV3-S,threshold,43,45.66,45.66,0.0
+LabCrop + MobileNetV3-S,threshold,44,39.69,39.69,0.0
+LeafFocusNet,locator,42,37.88,37.88,0.0
+LeafFocusNet,locator,43,42.82,42.82,0.0
+LeafFocusNet,locator,44,35.31,35.31,0.0
+"LeafFocusNet (box crop, no mask)",locator,42,38.94,38.94,0.0
+"LeafFocusNet (box crop, no mask)",locator,43,40.49,40.49,0.0
+"LeafFocusNet (box crop, no mask)",locator,44,40.4,40.4,0.0
+MobileNetV3-S + BroadRand,none,42,32.38,32.38,0.0
+MobileNetV3-S + BroadRand,none,43,27.47,27.47,0.0
+MobileNetV3-S + BroadRand,none,44,30.32,30.32,0.0

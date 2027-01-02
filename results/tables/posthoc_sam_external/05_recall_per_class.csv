@@ -1,0 +1,22 @@
+model,mask,recall_algal_spot,recall_brown_blight,recall_gray_blight,recall_healthy
+LabCrop + MobileNetV3-L,threshold,33.1,36.8,27.0,86.6
+LabCrop + MobileNetV3-L,sam_auto,27.4,22.0,37.7,86.4
+LabCrop + MobileNetV3-L,sam_relaxed,27.6,21.4,36.8,85.6
+LabCrop + MobileNetV3-L,sam_centre,27.9,20.7,40.0,86.6
+LabCrop + MobileNetV3-L,sam_thrbox,27.4,20.1,37.1,87.1
+LabCrop + MobileNetV3-S,threshold,32.7,43.8,18.9,82.6
+LabCrop + MobileNetV3-S,sam_auto,23.0,31.8,36.0,82.2
+LabCrop + MobileNetV3-S,sam_relaxed,23.2,29.7,35.7,80.7
+LabCrop + MobileNetV3-S,sam_centre,23.0,28.0,40.5,83.8
+LabCrop + MobileNetV3-S,sam_thrbox,22.8,27.3,38.4,83.4
+LeafFocusNet,locator,21.5,20.3,38.0,83.8
+LeafFocusNet,sam_auto,12.3,22.4,25.6,93.5
+LeafFocusNet,sam_relaxed,12.3,20.5,25.6,93.5
+LeafFocusNet,sam_centre,13.8,22.4,26.3,94.1
+LeafFocusNet,sam_thrbox,12.7,22.0,25.2,92.8
+"LeafFocusNet (box crop, no mask)",locator,21.9,23.4,36.9,86.8
+"LeafFocusNet (box crop, no mask)",sam_auto,20.8,22.6,38.4,87.3
+"LeafFocusNet (box crop, no mask)",sam_relaxed,20.8,22.0,37.8,87.3
+"LeafFocusNet (box crop, no mask)",sam_centre,21.3,21.7,38.4,87.4
+"LeafFocusNet (box crop, no mask)",sam_thrbox,20.0,22.6,38.2,87.3
+MobileNetV3-S + BroadRand,none,12.5,4.0,44.0,84.3

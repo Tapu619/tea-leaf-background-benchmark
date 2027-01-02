@@ -1,0 +1,48 @@
+{
+ "written_utc": "2027-01-02T07:20:39+00:00",
+ "sha256_of_plan": "653eef7f0260df0904f67f0d11c53c2434e5583ee15092037efec8d60b80e617",
+ "sam_model": "facebook/sam-vit-huge",
+ "plan": {
+  "title": "Post hoc analysis: SAM masks on the external dataset",
+  "status": "POST HOC. Written after the external results (notebooks 17 and 20) and the SAM results on artificial surfaces (notebook 22) were known. Exploratory. Not part of preregistration.md.",
+  "already known when this was written": [
+   "external macro-F1, corrected, three-seed means: LabCrop-L 44.22, LabCrop-S 42.79, box crop without mask 39.95, LeafFocusNet 38.67, BroadRand 30.06",
+   "unseen artificial surfaces, worst case: LabCrop-S 43.78 with the colour threshold and 82.87 with SAM; BroadRand 54.81",
+   "the corrected colour-threshold mask already has a plausible leaf size on external photos (median 10 % of the square image on white paper, 5 % on background-removed images), so the room for improvement by a better mask may be small. No SAM result on external photos was known"
+  ],
+  "fixed": "classifiers and locators are the saved checkpoints (seeds 42-44); nothing is trained or tuned; all 728 external images are used",
+  "image handling": "images are identified by name INCLUDING the extension and checked by MD5; masks are computed on the photo before any padding; these are the two corrections of notebook 20",
+  "mask sources": {
+   "threshold": "Lab colour-threshold mask of notebook 20 (corrected)",
+   "locator": "LeafFocusNet's own locator",
+   "sam_auto (main)": "rule of notebook 22 unchanged: 16x16 grid over the photo, 3 masks per point, predicted IoU >= 0.88, stability >= 0.95, area 1-60 % of the photo, at most 5 % of the photo border covered, solidity >= 0.75; take the largest",
+   "sam_relaxed": "same candidates; area 0.5-90 %, border <= 30 %",
+   "sam_centre": "one point at the photo centre; area 1-60 %, border <= 5 %, highest predicted IoU",
+   "sam_thrbox": "box of the colour-threshold mask as prompt, one mask",
+   "alpha": "transparency channel, background-removed images only",
+   "no usable mask": "the whole photo is used and counted as a fallback (rule of stage 1)"
+  },
+  "outcome": "external macro-F1 with the four shared classes, as in A9; all 728 images. Secondary: seven-class scoring, the two subgroups, and the images on which the two masks disagree (IoU < 0.8)",
+  "main contrasts (LabCrop + MobileNetV3-S; LabCrop + MobileNetV3-L is reported beside it)": {
+   "E1 better segmenter": "LabCrop[sam_auto] - LabCrop[threshold]",
+   "E2 isolation vs randomisation": "LabCrop[sam_auto] - BroadRand (same backbone for LabCrop-S)"
+  },
+  "secondary contrasts": {
+   "E3": "LeafFocusNet[sam_auto] - LeafFocusNet[locator]",
+   "E4 masking": "LeafFocusNet[sam_auto] - box crop without mask[sam_auto], i.e. same box, background blacked out or not",
+   "E5": "LabCrop[alpha] - LabCrop[sam_auto] and LabCrop[alpha] - LabCrop[threshold], background-removed images"
+  },
+  "uncertainty": "95 % interval combining image variance (2000 resamples of duplicate groups) and variance over three seeds, t distribution; same method as the revised manuscript and notebook 22. When one classifier is compared with two masks, the three seed differences are paired (main interval, as in notebook 22). The unpaired interval, used for the mask comparison of notebook 20, is given beside it; if the two lead to different readings, both are reported and the result is called uncertain. No correction for multiple contrasts",
+  "reading rules": {
+   "E1 above 0": "the colour-threshold mask also limits LabCrop on external photos; the size of the gain is reported",
+   "E1 includes 0": "no gain from a better segmenter is shown externally; the repair seen on artificial surfaces was not shown to carry over. This is not proof of no gain",
+   "E1 below 0": "SAM crops score lower; possible mismatch with the crops used in training; isolation itself may not be called weak on this basis",
+   "E2": "above 0 / includes 0 / below 0: isolation with SAM is better than / not distinguishable from / worse than broad randomisation on this dataset",
+   "median IoU between sam_auto and threshold >= 0.90": "the two masks are nearly the same on most photos; E1 then mainly says that the colour threshold was already adequate there, and is a weak test of mask quality",
+   "sam_auto fallback > 10 %": "E1 also measures the selection rule; sam_relaxed must be reported next to it",
+   "remaining gap": "if LabCrop[sam_auto] stays more than 20 points below its in-domain test score (96.33 small, 97.51 large), the paper must say that the cross-dataset failure remains with SAM masks. The test score covers seven classes and the external score four, so the gap is descriptive",
+   "cause": "a remaining failure may come from lighting, camera, symptom appearance, class mix or labels. This notebook cannot tell these apart"
+  },
+  "reporting": "every mask source is reported; sam_auto stays the main SAM condition whatever the results are"
+ }
+}

@@ -1,0 +1,177 @@
+model,mask,set,classes_scored,n_images,seed42,seed43,seed44,mean,sd
+LabCrop + MobileNetV3-L,threshold,all,4,728,43.73,44.54,44.38,44.22,0.43
+LabCrop + MobileNetV3-L,threshold,all,7,728,38.02,39.17,36.72,37.97,1.23
+LabCrop + MobileNetV3-L,threshold,white_paper,4,528,37.62,39.1,37.94,38.22,0.78
+LabCrop + MobileNetV3-L,threshold,white_paper,7,528,28.99,32.07,28.26,29.77,2.02
+LabCrop + MobileNetV3-L,threshold,background_removed,4,200,53.3,55.26,52.95,53.84,1.25
+LabCrop + MobileNetV3-L,threshold,background_removed,7,200,50.87,50.55,48.81,50.07,1.11
+LabCrop + MobileNetV3-L,threshold,masks_disagree,4,4,50.0,33.33,50.0,44.44,9.62
+LabCrop + MobileNetV3-L,threshold,masks_disagree,7,4,33.33,33.33,33.33,33.33,0.0
+LabCrop + MobileNetV3-L,sam_auto,all,4,728,41.58,40.96,40.62,41.05,0.48
+LabCrop + MobileNetV3-L,sam_auto,all,7,728,36.55,36.01,35.59,36.05,0.48
+LabCrop + MobileNetV3-L,sam_auto,white_paper,4,528,35.82,33.39,33.69,34.3,1.33
+LabCrop + MobileNetV3-L,sam_auto,white_paper,7,528,29.15,27.39,26.39,27.64,1.4
+LabCrop + MobileNetV3-L,sam_auto,background_removed,4,200,52.14,56.37,53.11,53.87,2.22
+LabCrop + MobileNetV3-L,sam_auto,background_removed,7,200,47.59,50.55,50.21,49.45,1.62
+LabCrop + MobileNetV3-L,sam_auto,masks_disagree,4,4,22.22,22.22,22.22,22.22,0.0
+LabCrop + MobileNetV3-L,sam_auto,masks_disagree,7,4,22.22,33.33,22.22,25.93,6.42
+LabCrop + MobileNetV3-L,sam_relaxed,all,4,728,40.4,40.71,40.26,40.46,0.23
+LabCrop + MobileNetV3-L,sam_relaxed,all,7,728,35.5,35.26,35.36,35.37,0.12
+LabCrop + MobileNetV3-L,sam_relaxed,white_paper,4,528,34.13,33.15,33.18,33.49,0.56
+LabCrop + MobileNetV3-L,sam_relaxed,white_paper,7,528,27.67,26.27,26.1,26.68,0.86
+LabCrop + MobileNetV3-L,sam_relaxed,background_removed,4,200,52.14,56.37,53.11,53.87,2.22
+LabCrop + MobileNetV3-L,sam_relaxed,background_removed,7,200,47.59,50.55,50.21,49.45,1.62
+LabCrop + MobileNetV3-L,sam_relaxed,masks_disagree,4,4,22.22,22.22,22.22,22.22,0.0
+LabCrop + MobileNetV3-L,sam_relaxed,masks_disagree,7,4,22.22,33.33,22.22,25.93,6.42
+LabCrop + MobileNetV3-L,sam_centre,all,4,728,42.31,41.22,40.37,41.3,0.97
+LabCrop + MobileNetV3-L,sam_centre,all,7,728,37.3,36.37,35.8,36.49,0.76
+LabCrop + MobileNetV3-L,sam_centre,white_paper,4,528,36.88,33.42,33.26,34.52,2.04
+LabCrop + MobileNetV3-L,sam_centre,white_paper,7,528,29.81,27.01,26.85,27.89,1.67
+LabCrop + MobileNetV3-L,sam_centre,background_removed,4,200,52.23,56.52,52.66,53.8,2.36
+LabCrop + MobileNetV3-L,sam_centre,background_removed,7,200,49.29,52.27,49.25,50.27,1.73
+LabCrop + MobileNetV3-L,sam_centre,masks_disagree,4,4,22.22,16.67,16.67,18.52,3.21
+LabCrop + MobileNetV3-L,sam_centre,masks_disagree,7,4,22.22,22.22,22.22,22.22,0.0
+LabCrop + MobileNetV3-L,sam_thrbox,all,4,728,41.05,40.48,39.67,40.4,0.69
+LabCrop + MobileNetV3-L,sam_thrbox,all,7,728,36.42,36.17,34.7,35.76,0.93
+LabCrop + MobileNetV3-L,sam_thrbox,white_paper,4,528,35.22,32.93,33.1,33.75,1.27
+LabCrop + MobileNetV3-L,sam_thrbox,white_paper,7,528,29.04,27.17,26.04,27.41,1.52
+LabCrop + MobileNetV3-L,sam_thrbox,background_removed,4,200,51.89,55.95,51.49,53.11,2.47
+LabCrop + MobileNetV3-L,sam_thrbox,background_removed,7,200,47.6,51.56,48.17,49.11,2.14
+LabCrop + MobileNetV3-L,sam_thrbox,masks_disagree,4,4,33.33,33.33,50.0,38.89,9.62
+LabCrop + MobileNetV3-L,sam_thrbox,masks_disagree,7,4,33.33,33.33,33.33,33.33,0.0
+LabCrop + MobileNetV3-L,alpha,background_removed,4,200,50.97,56.95,50.78,52.9,3.51
+LabCrop + MobileNetV3-L,alpha,background_removed,7,200,49.04,52.86,47.41,49.77,2.8
+LabCrop + MobileNetV3-S,threshold,all,4,728,43.02,45.66,39.69,42.79,2.99
+LabCrop + MobileNetV3-S,threshold,all,7,728,36.2,37.69,34.84,36.24,1.42
+LabCrop + MobileNetV3-S,threshold,white_paper,4,528,40.35,43.34,35.49,39.72,3.96
+LabCrop + MobileNetV3-S,threshold,white_paper,7,528,31.26,33.25,28.87,31.13,2.19
+LabCrop + MobileNetV3-S,threshold,background_removed,4,200,44.21,47.22,45.57,45.67,1.51
+LabCrop + MobileNetV3-S,threshold,background_removed,7,200,41.81,43.92,43.81,43.18,1.19
+LabCrop + MobileNetV3-S,threshold,masks_disagree,4,4,33.33,33.33,33.33,33.33,0.0
+LabCrop + MobileNetV3-S,threshold,masks_disagree,7,4,33.33,33.33,33.33,33.33,0.0
+LabCrop + MobileNetV3-S,sam_auto,all,4,728,42.1,43.84,40.09,42.01,1.88
+LabCrop + MobileNetV3-S,sam_auto,all,7,728,35.02,37.67,34.62,35.77,1.66
+LabCrop + MobileNetV3-S,sam_auto,white_paper,4,528,38.85,40.02,36.5,38.46,1.79
+LabCrop + MobileNetV3-S,sam_auto,white_paper,7,528,30.72,31.89,28.53,30.38,1.7
+LabCrop + MobileNetV3-S,sam_auto,background_removed,4,200,46.44,49.06,45.31,46.94,1.92
+LabCrop + MobileNetV3-S,sam_auto,background_removed,7,200,40.99,46.78,44.83,44.2,2.95
+LabCrop + MobileNetV3-S,sam_auto,masks_disagree,4,4,50.0,50.0,50.0,50.0,0.0
+LabCrop + MobileNetV3-S,sam_auto,masks_disagree,7,4,50.0,55.56,50.0,51.85,3.21
+LabCrop + MobileNetV3-S,sam_relaxed,all,4,728,41.19,42.98,38.95,41.04,2.02
+LabCrop + MobileNetV3-S,sam_relaxed,all,7,728,34.53,37.2,33.93,35.22,1.74
+LabCrop + MobileNetV3-S,sam_relaxed,white_paper,4,528,37.53,38.78,34.79,37.03,2.04
+LabCrop + MobileNetV3-S,sam_relaxed,white_paper,7,528,30.15,31.27,27.58,29.67,1.89
+LabCrop + MobileNetV3-S,sam_relaxed,background_removed,4,200,46.44,49.06,45.31,46.94,1.92
+LabCrop + MobileNetV3-S,sam_relaxed,background_removed,7,200,40.99,46.78,44.83,44.2,2.95
+LabCrop + MobileNetV3-S,sam_relaxed,masks_disagree,4,4,50.0,50.0,50.0,50.0,0.0
+LabCrop + MobileNetV3-S,sam_relaxed,masks_disagree,7,4,50.0,55.56,50.0,51.85,3.21
+LabCrop + MobileNetV3-S,sam_centre,all,4,728,42.32,44.51,40.1,42.31,2.2
+LabCrop + MobileNetV3-S,sam_centre,all,7,728,33.89,36.63,34.48,35.0,1.44
+LabCrop + MobileNetV3-S,sam_centre,white_paper,4,528,39.17,40.51,35.96,38.55,2.34
+LabCrop + MobileNetV3-S,sam_centre,white_paper,7,528,29.46,32.5,29.3,30.42,1.81
+LabCrop + MobileNetV3-S,sam_centre,background_removed,4,200,46.82,50.99,46.91,48.24,2.38
+LabCrop + MobileNetV3-S,sam_centre,background_removed,7,200,39.69,42.93,43.41,42.01,2.02
+LabCrop + MobileNetV3-S,sam_centre,masks_disagree,4,4,22.22,50.0,50.0,40.74,16.04
+LabCrop + MobileNetV3-S,sam_centre,masks_disagree,7,4,33.33,55.56,55.56,48.15,12.83
+LabCrop + MobileNetV3-S,sam_thrbox,all,4,728,42.31,42.76,39.12,41.4,1.99
+LabCrop + MobileNetV3-S,sam_thrbox,all,7,728,34.79,37.68,34.99,35.82,1.61
+LabCrop + MobileNetV3-S,sam_thrbox,white_paper,4,528,39.61,39.73,35.33,38.22,2.51
+LabCrop + MobileNetV3-S,sam_thrbox,white_paper,7,528,29.64,32.64,28.87,30.38,1.99
+LabCrop + MobileNetV3-S,sam_thrbox,background_removed,4,200,45.81,46.63,45.04,45.83,0.8
+LabCrop + MobileNetV3-S,sam_thrbox,background_removed,7,200,42.85,45.53,45.87,44.75,1.65
+LabCrop + MobileNetV3-S,sam_thrbox,masks_disagree,4,4,22.22,77.78,50.0,50.0,27.78
+LabCrop + MobileNetV3-S,sam_thrbox,masks_disagree,7,4,33.33,55.56,50.0,46.3,11.56
+LabCrop + MobileNetV3-S,alpha,background_removed,4,200,46.96,49.08,47.32,47.79,1.14
+LabCrop + MobileNetV3-S,alpha,background_removed,7,200,42.97,45.97,44.94,44.63,1.53
+LeafFocusNet,locator,all,4,728,37.88,42.82,35.31,38.67,3.82
+LeafFocusNet,locator,all,7,728,31.26,36.08,31.36,32.9,2.76
+LeafFocusNet,locator,white_paper,4,528,34.88,37.61,31.52,34.67,3.05
+LeafFocusNet,locator,white_paper,7,528,29.2,34.19,28.73,30.71,3.02
+LeafFocusNet,locator,background_removed,4,200,41.6,51.11,41.74,44.82,5.46
+LeafFocusNet,locator,background_removed,7,200,32.0,37.74,33.64,34.46,2.96
+LeafFocusNet,locator,masks_disagree,4,4,16.67,38.89,16.67,24.07,12.83
+LeafFocusNet,locator,masks_disagree,7,4,22.22,50.0,22.22,31.48,16.04
+LeafFocusNet,sam_auto,all,4,728,34.28,35.72,32.52,34.17,1.6
+LeafFocusNet,sam_auto,all,7,728,30.66,28.77,28.98,29.47,1.03
+LeafFocusNet,sam_auto,white_paper,4,528,29.03,27.18,25.11,27.11,1.96
+LeafFocusNet,sam_auto,white_paper,7,528,26.34,24.21,23.76,24.77,1.38
+LeafFocusNet,sam_auto,background_removed,4,200,43.72,51.91,46.72,47.45,4.14
+LeafFocusNet,sam_auto,background_removed,7,200,40.85,39.18,41.18,40.41,1.07
+LeafFocusNet,sam_auto,masks_disagree,4,4,13.33,13.33,13.33,13.33,0.0
+LeafFocusNet,sam_auto,masks_disagree,7,4,16.67,16.67,16.67,16.67,0.0
+LeafFocusNet,sam_relaxed,all,4,728,33.54,35.01,31.9,33.48,1.55
+LeafFocusNet,sam_relaxed,all,7,728,29.96,28.05,28.69,28.9,0.97
+LeafFocusNet,sam_relaxed,white_paper,4,528,27.83,26.02,24.08,25.98,1.88
+LeafFocusNet,sam_relaxed,white_paper,7,528,25.3,23.17,23.33,23.94,1.19
+LeafFocusNet,sam_relaxed,background_removed,4,200,43.72,51.91,46.72,47.45,4.14
+LeafFocusNet,sam_relaxed,background_removed,7,200,40.85,39.18,41.18,40.41,1.07
+LeafFocusNet,sam_relaxed,masks_disagree,4,4,13.33,13.33,13.33,13.33,0.0
+LeafFocusNet,sam_relaxed,masks_disagree,7,4,16.67,16.67,16.67,16.67,0.0
+LeafFocusNet,sam_centre,all,4,728,35.54,35.96,33.67,35.06,1.22
+LeafFocusNet,sam_centre,all,7,728,30.74,29.64,29.31,29.9,0.75
+LeafFocusNet,sam_centre,white_paper,4,528,28.98,27.42,26.17,27.52,1.41
+LeafFocusNet,sam_centre,white_paper,7,528,24.94,25.09,24.35,24.79,0.39
+LeafFocusNet,sam_centre,background_removed,4,200,48.6,52.55,48.59,49.91,2.28
+LeafFocusNet,sam_centre,background_removed,7,200,43.69,39.94,41.44,41.69,1.89
+LeafFocusNet,sam_centre,masks_disagree,4,4,50.0,13.33,13.33,25.56,21.17
+LeafFocusNet,sam_centre,masks_disagree,7,4,16.67,13.33,16.67,15.56,1.92
+LeafFocusNet,sam_thrbox,all,4,728,34.47,35.61,32.07,34.05,1.81
+LeafFocusNet,sam_thrbox,all,7,728,29.56,29.11,28.46,29.05,0.55
+LeafFocusNet,sam_thrbox,white_paper,4,528,29.11,27.69,25.23,27.34,1.96
+LeafFocusNet,sam_thrbox,white_paper,7,528,25.13,25.38,24.22,24.91,0.61
+LeafFocusNet,sam_thrbox,background_removed,4,200,44.52,50.56,45.09,46.72,3.34
+LeafFocusNet,sam_thrbox,background_removed,7,200,39.86,37.93,38.58,38.79,0.98
+LeafFocusNet,sam_thrbox,masks_disagree,4,4,38.89,13.33,13.33,21.85,14.75
+LeafFocusNet,sam_thrbox,masks_disagree,7,4,44.44,16.67,16.67,25.93,16.04
+LeafFocusNet,alpha,background_removed,4,200,43.78,51.76,48.4,47.98,4.01
+LeafFocusNet,alpha,background_removed,7,200,41.29,40.46,42.37,41.37,0.96
+"LeafFocusNet (box crop, no mask)",locator,all,4,728,38.94,40.49,40.4,39.95,0.87
+"LeafFocusNet (box crop, no mask)",locator,all,7,728,33.19,34.06,36.44,34.57,1.68
+"LeafFocusNet (box crop, no mask)",locator,white_paper,4,528,35.71,36.34,34.77,35.61,0.79
+"LeafFocusNet (box crop, no mask)",locator,white_paper,7,528,29.31,31.52,31.64,30.82,1.32
+"LeafFocusNet (box crop, no mask)",locator,background_removed,4,200,43.59,48.92,50.94,47.82,3.79
+"LeafFocusNet (box crop, no mask)",locator,background_removed,7,200,39.95,37.82,45.22,41.0,3.81
+"LeafFocusNet (box crop, no mask)",locator,masks_disagree,4,4,44.44,50.0,50.0,48.15,3.21
+"LeafFocusNet (box crop, no mask)",locator,masks_disagree,7,4,33.33,66.67,66.67,55.56,19.25
+"LeafFocusNet (box crop, no mask)",sam_auto,all,4,728,40.07,39.35,39.6,39.67,0.36
+"LeafFocusNet (box crop, no mask)",sam_auto,all,7,728,33.83,35.09,35.73,34.88,0.96
+"LeafFocusNet (box crop, no mask)",sam_auto,white_paper,4,528,35.98,35.02,33.3,34.77,1.36
+"LeafFocusNet (box crop, no mask)",sam_auto,white_paper,7,528,29.52,31.18,30.17,30.29,0.84
+"LeafFocusNet (box crop, no mask)",sam_auto,background_removed,4,200,46.64,47.16,51.67,48.49,2.76
+"LeafFocusNet (box crop, no mask)",sam_auto,background_removed,7,200,40.81,41.35,46.11,42.76,2.92
+"LeafFocusNet (box crop, no mask)",sam_auto,masks_disagree,4,4,77.78,77.78,50.0,68.52,16.04
+"LeafFocusNet (box crop, no mask)",sam_auto,masks_disagree,7,4,66.67,66.67,66.67,66.67,0.0
+"LeafFocusNet (box crop, no mask)",sam_relaxed,all,4,728,39.73,38.93,39.33,39.33,0.4
+"LeafFocusNet (box crop, no mask)",sam_relaxed,all,7,728,33.97,34.57,35.33,34.62,0.68
+"LeafFocusNet (box crop, no mask)",sam_relaxed,white_paper,4,528,35.45,34.38,32.88,34.24,1.29
+"LeafFocusNet (box crop, no mask)",sam_relaxed,white_paper,7,528,29.76,30.42,29.56,29.92,0.45
+"LeafFocusNet (box crop, no mask)",sam_relaxed,background_removed,4,200,46.64,47.16,51.67,48.49,2.76
+"LeafFocusNet (box crop, no mask)",sam_relaxed,background_removed,7,200,40.81,41.35,46.11,42.76,2.92
+"LeafFocusNet (box crop, no mask)",sam_relaxed,masks_disagree,4,4,77.78,77.78,50.0,68.52,16.04
+"LeafFocusNet (box crop, no mask)",sam_relaxed,masks_disagree,7,4,66.67,66.67,66.67,66.67,0.0
+"LeafFocusNet (box crop, no mask)",sam_centre,all,4,728,40.2,39.07,39.29,39.52,0.6
+"LeafFocusNet (box crop, no mask)",sam_centre,all,7,728,34.2,35.14,35.46,34.94,0.66
+"LeafFocusNet (box crop, no mask)",sam_centre,white_paper,4,528,35.92,34.47,33.84,34.75,1.07
+"LeafFocusNet (box crop, no mask)",sam_centre,white_paper,7,528,29.59,31.15,29.97,30.24,0.81
+"LeafFocusNet (box crop, no mask)",sam_centre,background_removed,4,200,48.03,47.7,49.86,48.53,1.16
+"LeafFocusNet (box crop, no mask)",sam_centre,background_removed,7,200,42.44,41.26,45.79,43.16,2.35
+"LeafFocusNet (box crop, no mask)",sam_centre,masks_disagree,4,4,77.78,44.44,50.0,57.41,17.86
+"LeafFocusNet (box crop, no mask)",sam_centre,masks_disagree,7,4,66.67,66.67,66.67,66.67,0.0
+"LeafFocusNet (box crop, no mask)",sam_thrbox,all,4,728,39.31,39.29,39.47,39.36,0.1
+"LeafFocusNet (box crop, no mask)",sam_thrbox,all,7,728,33.41,34.95,35.36,34.57,1.02
+"LeafFocusNet (box crop, no mask)",sam_thrbox,white_paper,4,528,35.98,35.1,33.69,34.92,1.15
+"LeafFocusNet (box crop, no mask)",sam_thrbox,white_paper,7,528,29.47,30.4,30.17,30.01,0.49
+"LeafFocusNet (box crop, no mask)",sam_thrbox,background_removed,4,200,44.04,46.22,50.35,46.87,3.21
+"LeafFocusNet (box crop, no mask)",sam_thrbox,background_removed,7,200,39.9,42.47,45.12,42.5,2.61
+"LeafFocusNet (box crop, no mask)",sam_thrbox,masks_disagree,4,4,50.0,50.0,50.0,50.0,0.0
+"LeafFocusNet (box crop, no mask)",sam_thrbox,masks_disagree,7,4,50.0,55.56,55.56,53.7,3.21
+"LeafFocusNet (box crop, no mask)",alpha,background_removed,4,200,44.69,44.87,51.84,47.13,4.08
+"LeafFocusNet (box crop, no mask)",alpha,background_removed,7,200,39.72,39.78,45.03,41.51,3.05
+MobileNetV3-S + BroadRand,none,all,4,728,32.38,27.47,30.32,30.06,2.46
+MobileNetV3-S + BroadRand,none,all,7,728,30.93,26.17,25.86,27.65,2.84
+MobileNetV3-S + BroadRand,none,white_paper,4,528,32.67,25.81,29.43,29.31,3.43
+MobileNetV3-S + BroadRand,none,white_paper,7,528,31.09,23.91,24.06,26.35,4.1
+MobileNetV3-S + BroadRand,none,background_removed,4,200,28.29,27.23,27.42,27.65,0.56
+MobileNetV3-S + BroadRand,none,background_removed,7,200,26.68,27.16,23.41,25.75,2.04
+MobileNetV3-S + BroadRand,none,masks_disagree,4,4,50.0,13.33,13.33,25.56,21.17
+MobileNetV3-S + BroadRand,none,masks_disagree,7,4,50.0,13.33,16.67,26.67,20.28

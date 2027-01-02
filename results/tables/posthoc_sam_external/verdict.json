@@ -1,0 +1,20 @@
+{
+ "sam_auto fallback (%)": 0.0,
+ "fallback above 10 %: report sam_relaxed too": false,
+ "median IoU between sam_auto and threshold": 0.971,
+ "masks nearly the same (>= 0.90): weak test of mask quality": true,
+ "LabCrop + MobileNetV3-S": {
+  "E1 (SAM - threshold)": "includes 0",
+  "E1, seeds not paired": "includes 0",
+  "E2 (SAM - BroadRand)": "above 0",
+  "gap to the in-domain test score": 54.32,
+  "cross-dataset failure remains (gap > 20)": true
+ },
+ "LabCrop + MobileNetV3-L": {
+  "E1 (SAM - threshold)": "below 0",
+  "E1, seeds not paired": "below 0",
+  "E2 (SAM - BroadRand)": "above 0",
+  "gap to the in-domain test score": 56.46,
+  "cross-dataset failure remains (gap > 20)": true
+ }
+}
