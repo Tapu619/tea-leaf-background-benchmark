@@ -1,0 +1,37 @@
+source,comparison,metric,difference,se_image,se_seed,ci_lo,ci_hi
+stage5,LeafFocusNet - LabCrop + MobileNetV3-S,failed_mask,1.88,1.73,0.69,-1.79,5.55
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,worst of 5 sets,-11.39,2.33,1.42,-16.9,-5.88
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,failed_mask,-1.71,1.37,0.6,-4.68,1.26
+stage5,LeafFocusNet - LabCrop + MobileNetV3-L,worst of 5 sets,-4.2,1.28,1.25,-8.26,-0.14
+stage5,LeafFocusNet - LabCrop + MobileNetV3-S,worst of 5 sets,-0.36,1.52,1.24,-4.61,3.89
+stage5,MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,worst of 5 sets,7.19,2.04,0.75,2.9,11.48
+stage5,LeafFocusNet - m-EfficientNetB0-ECA (Lien & Lai),worst of 5 sets,20.4,2.55,2.24,13.27,27.53
+stage5,MobileNetV3-S + BroadRand - m-EfficientNetB0-ECA (Lien & Lai),worst of 5 sets,31.79,1.5,2.01,25.71,37.87
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,HS1_dtd,-14.82,1.82,1.56,-20.02,-9.62
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,HS2_dtd_tight,-10.06,1.97,1.97,-16.23,-3.89
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,HS3_stripes,-16.76,1.15,3.26,-27.85,-5.67
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,HS4_checker,-10.14,1.58,4.87,-28.31,8.03
+stage5,LeafFocusNet - MobileNetV3-S + BroadRand,HS5_noise,-31.39,3.7,2.3,-40.14,-22.64
+stage6,LeafFocusNet - MobileNetV3-S + BroadRand,test,0.39,0.37,0.11,-0.37,1.15
+stage6,MobileNetV3-S + BroadRand - LabCrop + MobileNetV3-L,test,-1.58,0.43,0.18,-2.5,-0.66
+stage6,LeafFocusNet - LabCrop + MobileNetV3-L,test,-1.19,0.38,0.19,-2.04,-0.34
+stage6,LeafFocusNet - m-EfficientNetB0-ECA (Lien & Lai),test,-1.71,0.39,0.11,-2.5,-0.92
+stage6,MobileNetV3-S + BroadRand - m-EfficientNetB0-ECA (Lien & Lai),test,-2.1,0.41,0.09,-2.91,-1.29
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,unseen worst case,2.5,1.33,1.11,-1.09,6.09
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,HS1_dtd,4.42,1.38,0.4,1.6,7.24
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,HS2_dtd_tight,2.5,1.32,1.11,-1.08,6.08
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,HS3_stripes,-14.72,1.35,2.43,-22.08,-7.36
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,HS4_checker,-11.61,1.05,2.95,-22.01,-1.21
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (10 epochs) - MobileNetV3-S + BroadRand,HS5_noise,-12.29,1.68,1.92,-17.88,-6.7
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,unseen worst case,4.79,1.49,2.93,-4.8,14.38
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,HS1_dtd,9.47,1.17,0.85,6.48,12.46
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,HS2_dtd_tight,7.66,1.19,1.05,4.36,10.96
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,HS3_stripes,-17.2,1.29,4.44,-33.46,-0.94
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,HS4_checker,-9.02,1.07,3.28,-20.89,2.85
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-S + BroadRand,HS5_noise,-10.25,1.39,2.47,-17.02,-3.48
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),unseen worst case,2.29,1.02,2.97,-7.81,12.39
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),HS1_dtd,5.05,0.68,0.77,2.59,7.51
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),HS2_dtd_tight,5.16,0.68,1.15,2.02,8.3
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),HS3_stripes,-2.48,0.8,4.89,-17.81,12.85
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),HS4_checker,2.59,0.68,4.32,-9.38,14.56
+posthoc_clothrand_3seeds,MobileNetV3-L + ClothRand (30 epochs) - MobileNetV3-L + ClothRand (10 epochs),HS5_noise,2.04,1.27,2.2,-4.27,8.35

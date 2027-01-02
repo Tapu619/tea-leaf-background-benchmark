@@ -30,5 +30,5 @@ date-released: "2026-12-12"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25115456"
-    description: "Zenodo archive of release v1.0.0 (submission version)"
+    description: "Zenodo archive of release v1.0.0 (before the external-set correction and notebooks 19-23)"
 # Optional: add "orcid: https://orcid.org/XXXX-XXXX-XXXX-XXXX" under any author.

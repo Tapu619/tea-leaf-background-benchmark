@@ -13,6 +13,8 @@ scikit-learn==1.6.1
 opencv-python==4.14.0.94
 pillow==13.0.0
 matplotlib==3.10.0
+transformers==5.20.2    # SAM masks (notebooks 22 and 23, January 2027)
 # Loaded at run time with torch.hub (no pip package):
 #   DINOv2 ViT-S/14  -> torch.hub.load("facebookresearch/dinov2", "dinov2_vits14")
+#   SAM ViT-H        -> transformers, "facebook/sam-vit-huge" from Hugging Face (notebooks 22 and 23)
 #   SSCD copy-detection descriptor (see notebooks/02_eda_part2b_duplicate_groups.ipynb)
